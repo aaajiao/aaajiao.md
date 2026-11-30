@@ -2,6 +2,17 @@
 
 All notable changes to the aaajiao skill are documented here.
 
+## 1.18.1 — 2026-11-30
+
+### Added
+
+- Two event pages in the euphoria and trance source ledger, at aaajiao's request of 2026-11-30: LUMA Arles's symposium *Tales of Superstition and Magic III* (announced for 4–6 December 2026) and KW Institute for Contemporary Art's *Undercurrents* (BPA// Exhibition 2026, announced for 5 December 2026 to 10 January 2027). Only the announcement pages were read, before either event. He did not state a link to the seed.
+- Two assistant-proposed notes in the seed's deposit: that a sought trance, as on the LUMA page, may be a third case beside collective euphoria and imposed trance; and that *Undercurrents* bears on the seed only indirectly. Both stay unconfirmed. Nothing enters Core.
+
+### Changed
+
+- Updated the index rows for the seed and its ledger. No Growth Log entry, no new file, no project dossier, and no concept card. Core, vocabulary, the Critical Lens, and the theoretical anchors are unchanged.
+
 ## 1.18.0 — 2026-11-24
 
 ### Added

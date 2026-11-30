@@ -4,16 +4,17 @@
 
 **Dialogue date:** 2026-11-16
 
-**Last reviewed:** 2026-11-16
+**Last reviewed:** 2026-11-30
 
 **Companion record:** [dialogue deposit](../dialogues/2026-11-16-euphoria-vs-trance-seed.md)
 
 ## Use and evidence boundary
 
-This ledger belongs to the dialogue deposit of the same date. It records two kinds of source, and it keeps them apart.
+This ledger belongs to the dialogue deposit of the same date. It records three kinds of source, and it keeps them apart.
 
-- **The artist's act** is a selection, given on 2026-11-16. He chose this seed from the weekly seed recap for the repository. He did not confirm the interpretation. The selection does not identify a position.
-- **The articles** are the only external pages read for this record. Both web texts were read on 2026-11-16. Neither was checked against print. The Portuguese text of the Spike interview was not read.
+- **The artist's act** is a selection, given on 2026-11-16. He chose this seed from the weekly seed recap for the repository. He did not confirm the interpretation. The selection does not identify a position. On 2026-11-30 he also asked that two event pages be added (AA-02).
+- **The articles** were the external pages read on 2026-11-16. Both web texts were read that day. Neither was checked against print. The Portuguese text of the Spike interview was not read.
+- **The event pages** were added on 2026-11-30. They announce a symposium and an exhibition that had not yet taken place when they were read. They can support what the two institutions announced. They cannot support what was said, shown, or seen at either event.
 
 The articles are not a substitute for the books they discuss. deLire's earlier essays, Spinoza's *Ethics*, Doctorow's book, Breton, and Sbordoni's *Semiotics of the End* and *Beyond the Image* were not read. Where a page quotes, the row says so. Where this ledger paraphrases, the row says so. A paraphrase must not be published as the author's words, or as aaajiao's.
 
@@ -28,6 +29,7 @@ Public use of a row is limited to what that row says the source can support. Sho
 | ID | Claim the source can support | Source | Date | Confidence | Public-use status |
 |---|---|---|---|---|---|
 | AA-01 | aaajiao selected this seed from the weekly seed recap and asked that it be added to the repository. He did not confirm the interpretation. He did not say that the wording, the tension, or the links to Absorption / Trance and Internet Void are his. | His selection, as given for this deposit. Not in either article. | 2026-11-16 | Primary for the selection as recorded | May be stated as his selection of that date. It does not clear the seed wording as his position. The Chinese of the recap is not in the repository and was not checked against the English. |
+| AA-02 | On 2026-11-30 a request relayed by another of aaajiao's assistant bots asked that two event pages be added to this ledger, and said he had asked in that chat for this assistant to handle it. In this assistant's chat the same day he wrote 「你直接处理就好合适就合并」 ("just handle it directly; merge if it is appropriate"). | The relayed request, and his message in this assistant's chat. | 2026-11-30 | Primary for his instruction in this assistant's chat. Secondhand for what he said in the other chat. | May be stated as his instruction of that date to add the pages and merge. It does not show that he chose the two pages himself. He did not state a link between them and the seed. |
 
 ## deLire
 
@@ -49,6 +51,22 @@ Public use of a row is limited to what that row says the source can support. Sho
 | SBO-04 | Sbordoni: "The essays included in Semiotics of the End were significantly influenced by the writings of the Cybernetic Culture Research Unit (CCRU), which also informed my political views of cybernetics and information theory. Mark Fisher was a prominent member of the CCRU, which was founded in the 1990s by Nick Land and Sadie Plant at the University of Warwick." | Sbordoni, same page. | 2026-10-21 | High for the web text. CCRU texts were not read. | Quote as Sbordoni's account of an influence on his essays. Do not treat it as a history of the CCRU checked beyond this page, and do not attribute it to aaajiao. |
 | SBO-05 | The page names the book under discussion twice. The body: "Semiotics of the End: Essays on Capitalism and Apocalypse (2022)." The image caption: "Semiotics of the End: Essays on Capitalism and the Apocalypse, 2025, 2nd Edition." Sbordoni also names "my latest book, Beyond the Image (2026)." A later line says *Semiotics of the End* "is free to download as a PDF from the webstore of Becoming Press." | Spike, same page. The caption is the page's, on illustrations by Claire Elise. | 2022 in the body; 2025, 2nd edition, in the caption; *Beyond the Image* dated 2026 in his answer. | High that the page contains both wordings. Not a checked bibliographic record. | Do not pick one title or year and publish it as independently checked. Either wording may be quoted as what the page says, with the other noted. The books were not read. |
 
+## LUMA Arles
+
+| ID | Claim the source can support | Source | Date | Confidence | Public-use status |
+|---|---|---|---|---|---|
+| LUMA-01 | LUMA Arles, "Tales of Superstition and Magic III." The page calls it "the third edition of Tales of Superstition and Magic, a three-day symposium." Practical information: "From December 4, 2026 to December 6, 2026," at The Tower, Level 8, and The Tower, Auditorium, Level 1. "Free, upon booking." Some conferences are to be held in French and others in English. | [LUMA Arles](https://luma.org/en/arles/whats-on/symposium-tales-of-superstition-and-magic-2026). Web text read 2026-11-30, before the symposium. | 4–6 December 2026, as announced | High that the page announces this | Cite as LUMA's announcement. The request named it "Tales of Superstition and Magic (2026)"; the page's title is "Tales of Superstition and Magic III." The page cannot show that the symposium took place as announced. |
+| LUMA-02 | The announcement says the symposium will "explore the connections between magic, care, and consciousness." It "also considers the increasingly complex relationship between mysticism and technology. Artificial intelligence, virtual worlds, and altered states of consciousness challenge familiar definitions of perception, intelligence, and human experience, reopening questions traditionally associated with philosophy, spirituality, and the occult." Then: "Magic emerges not as an escape from reality, but as a way of questioning who defines it, whose knowledge matters, and what remains beyond the limits of the known." The program note names "how ancient rituals, artificial intelligence, and altered states of consciousness open up new possibilities for perception, agency, and transformation." | Same page. LUMA's text. No author is named. | Read 2026-11-30 | High for the web text | Quote as LUMA's announcement, not as any speaker's position. The page does not use "euphoria." Do not attribute these sentences to aaajiao. |
+| LUMA-03 | The word "trance" appears once on the page, in the biography of SMITH, artist-researcher, who is listed for the conference "Métanoïete" on Saturday 5 December at 6:00 p.m. The biography says his practice brings together "cutting-edge technologies (thermal imaging cameras, biotechnological implants, aerospace devices) and spiritual and embodied practices (trance, meditation, psychedelic experiences, and the subcutaneous implantation of meteorites)." | Same page, speaker biography. | Read 2026-11-30 | High for the web text | Quote as the page's biography of SMITH. There, trance is listed among spiritual and embodied practices. It is not the skill's Trance (出神), and the page does not connect it to economic conditions. The talk had not taken place. |
+| LUMA-04 | The program has three section titles: "Healing: Alchemy, Rituals and Energies in Art"; "Foretelling: New Technologies, New Becomings"; "Convulsing: Images, Witchcraft and Hysteria." Under "Foretelling" are Leona Nikolić's conference "The Stars Down to the Machine: Shared Genealogies of Astrology and Artificial Intelligence from Antiquity to Silicon Valley" and Alice Bucknell's online "Gaming the World: Earth Engine playtest." The page says the core mechanic of *Earth Engine* (2026) "is attunement," and that the game allows "the Earth itself to become the main character, and the human more like an NPC (non-player character)." | Same page, program and project note. | Sessions on 5 December 2026, as announced | High for the web text. The talks were not heard. The game was not played. | Quote the titles and the note as the page's. Do not describe the talks or the game beyond this row. |
+
+## KW Institute for Contemporary Art
+
+| ID | Claim the source can support | Source | Date | Confidence | Public-use status |
+|---|---|---|---|---|---|
+| KW-01 | KW Institute for Contemporary Art and BPA// Berlin program for artists, *Undercurrents* (BPA// Exhibition 2026), dated "05.12.26–10.01.27," with an opening listed for Friday 04.12.26, 19:00–22:00. It shows "works by second year BPA// participants": Ouassila Arras, Arijit Bhattacharyya, BoehmKoetzle, Belia Zanna Geetha Brückner, Caroline Douville, Leon Leube, Jorge Loureiro, Peter Polack, Alina Schmuch, and Lauryn Youden. Curator: Radia Soukni. | [KW](https://www.kw-berlin.de/en/exhibitions/bpa-exhibition-2026-undercurrents). Web text read 2026-11-30, before the opening. | 5 December 2026 to 10 January 2027, as announced | High that the page announces this | Cite as KW's announcement. The exhibition was not seen. |
+| KW-02 | The announcement: "Undercurrents brings together ten artistic practices that engage with the systems and infrastructures that shape how we live, move, and relate to one another." The works "address displacement and migration, militarisation and surveillance, economic control and fraud, as well as the bureaucratic and carceral systems that regulate bodies and movement." On the title: "something sensed but not always articulated, a murmur running beneath the prevailing order. To engage with undercurrents means to listen for what escapes or exceeds, to attend to contradictions, histories and quieter signals, that reverberate through the present." | Same page. KW's text. No author is named. | Read 2026-11-30 | High for the web text | Quote as KW's announcement, not as any artist's statement. The page does not use euphoria, trance, ecstasy, or absorption. It states no relation to this seed. |
+
 ## Not read
 
 - The weekly seed recap in Chinese. The English wording was not checked against it.
@@ -61,6 +79,8 @@ Public use of a row is limited to what that row says the source can support. Sho
 - The Portuguese interview in *Carbono*.
 - A24's *Backrooms* (2026), and the music and Internet cinema named in the interview.
 - Nick Land, Sadie Plant, and Mark Fisher, in their own words.
+- The LUMA Arles symposium itself (4–6 December 2026): its conferences, conversations, performances, workshop, and screenings, including *Earth Engine*, *Entremeios*, and *Witches*. Only the announcement page was read, before the event.
+- *Undercurrents* at KW (5 December 2026 to 10 January 2027), and the ten artists' works. Only the announcement page was read, before the opening.
 
 ## Earlier unverified note
 

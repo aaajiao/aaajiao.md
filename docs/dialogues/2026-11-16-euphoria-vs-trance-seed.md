@@ -38,6 +38,18 @@ The weekly recap's Chinese text is not in this repository. The seed wording belo
 
 The same deLire URL was named on 2026-10-19 as NL-12, unread, in the [newsletter source ledger](../research/2026-10-19-newsletter-readings-source-ledger.md). That row still describes what the notes said that day. This deposit does not edit it, and it does not adopt the notes' "collective ecstasy." The page's words are euphoria, collective creativity, and collective utopian thinking.
 
+## Added 2026-11-30: two event pages
+
+On 2026-11-30 aaajiao asked that two event pages be added to the source ledger, and that the change be merged if appropriate. He did not say what he sees in them. He did not state a link to the seed. Neither event had taken place that day; only the announcement pages were read. The rows are LUMA-01 to LUMA-04 and KW-01 to KW-02 in the [source ledger](../research/2026-11-16-euphoria-vs-trance-source-ledger.md).
+
+- LUMA Arles, *Tales of Superstition and Magic III*, a symposium announced for 4–6 December 2026. The announcement says: "Artificial intelligence, virtual worlds, and altered states of consciousness challenge familiar definitions of perception, intelligence, and human experience." The word "trance" appears once, in a speaker's biography, among "spiritual and embodied practices."
+- KW Institute for Contemporary Art, *Undercurrents* (BPA// Exhibition 2026), announced for 5 December 2026 to 10 January 2027. The announcement concerns "the systems and infrastructures that shape how we live, move, and relate to one another," and reads the title as "a murmur running beneath the prevailing order." It does not use euphoria or trance.
+
+**Assistant-proposed, unconfirmed by aaajiao.**
+
+5. **Assistant-proposed.** On the LUMA page, trance is listed beside meditation as a spiritual and embodied practice. That is nearer to a state someone seeks than to the trance the seed calls imposed under economic contraction. If the reading holds, it is a third case for the seed, not an instance of either side. The page does not draw this distinction. The assistant does.
+6. **Assistant-proposed.** *Undercurrents* bears on the seed indirectly, if at all. Its subject is the systems that regulate bodies and movement, including "economic control." In the seed, those are conditions under which trance is imposed. They are not the trance. The title's "murmur running beneath the prevailing order" is close in image to Internet Void as overlooked behavior beneath screen content. That nearness is the assistant's reading. The page does not use the term.
+
 ## Relation to practice
 
 No work, exhibition, or project was named. No dossier is changed, and none is invented. The terms the proposals point at already exist in the skill: Trance (出神) under economic contraction, Absorption (入神) as the focused state it must not be confused with, and Internet Void as overlooked behavior rather than screen content. The grazing deposits already hold an exit question. Pointing at them records where a later return could start. It does not add euphoria to the vocabulary, and it does not rewrite those terms.
@@ -49,6 +61,7 @@ These stay **Seeds / 待验证的种子**. They are not Core.
 - Whether aaajiao would keep, revise, or drop the distinction between the euphoria of collective invention and imposed trance.
 - What separates them, if anything: an exit channel, future time, or something else.
 - Whether "looking the same on a screen" is a test of Internet Void, or only a resemblance.
+- Whether a trance that is sought, as in a ritual or meditative practice, is a third case beside collective euphoria and imposed trance. Raised on 2026-11-30 as an assistant proposal.
 
 ## Update actions
 
@@ -58,7 +71,8 @@ These stay **Seeds / 待验证的种子**. They are not Core.
 - [x] `docs/INDEX.md` indexes this deposit and the source ledger.
 - [x] [Source ledger](../research/2026-11-16-euphoria-vs-trance-source-ledger.md) written.
 - [x] No concept card. This is not a Concept Return. Euphoria is not yet a concept with a history in the works.
+- [x] 2026-11-30: two event pages added to the source ledger (LUMA-01 to LUMA-04, KW-01 to KW-02). `CHANGELOG.md` updated to 1.18.1. No Growth Log entry. Core is unchanged.
 
 ## Source note
 
-This is a curated deposit, not a verbatim transcript. The confirmed selection, the seed wording, the two articles, and the assistant's proposals are kept apart. Dialogue produces candidate knowledge. Only what has been returned to, tested, and still holds can enter Core. Claims about deLire, Sbordoni, Cardozo, Spinoza, and Doctorow rest on the web pages as read on 2026-11-16; see the [source ledger](../research/2026-11-16-euphoria-vs-trance-source-ledger.md).
+This is a curated deposit, not a verbatim transcript. The confirmed selection, the seed wording, the two articles, and the assistant's proposals are kept apart. Dialogue produces candidate knowledge. Only what has been returned to, tested, and still holds can enter Core. Claims about deLire, Sbordoni, Cardozo, Spinoza, and Doctorow rest on the web pages as read on 2026-11-16. Claims about the LUMA Arles symposium and the KW exhibition rest on their announcement pages as read on 2026-11-30, before either event. See the [source ledger](../research/2026-11-16-euphoria-vs-trance-source-ledger.md).

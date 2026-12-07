@@ -50,7 +50,7 @@ export function SkillTab() {
 //   core stances, voice rules, 19 key works,
 //   critical lens checklist
 //
-// docs/ — the knowledge base (141 files)
+// docs/ — the knowledge base (143 files)
 //   interview/     5 records (podcast, Ocula, written)
 //   project/       The Eve of Parasitism dossier
 //   dialogues/     dated deposits + written outcomes

@@ -2,6 +2,18 @@
 
 All notable changes to the aaajiao skill are documented here.
 
+## 1.19.0 — 2026-12-07
+
+### Added
+
+- An emerging seed, filed as a dialogue deposit, on readymade worlds and built worlds. It contrasts artists working inside *Grand Theft Auto V* — the painter Mathew Zefeldt and the modding duo 2girls1comp — with aaajiao's own built worlds, *Deep Simulator* and *1bit*. aaajiao approved adding it as a Seed on 2026-12-07. He did not confirm the insight. It is attached to the 2026-10-19 open question of whether the instant opened in play can be carried back into reality. Nothing enters Core.
+- A source ledger separating his approval from two private readings with no public link (a 2026-11-30 joint reading and the 2026-12-06/07 newsletter digest). It also covers the public pages read on 2026-12-07: the *Artsy* article of 27 November 2026, 2girls1comp's site, the Ars Electronica archive, the Milan Machinima Festival interview, Gamescenes, and Gropius Bau's announcement of the symposium *Playing as Method* (working title, 2 July 2027). Nobody played the mods or saw the paintings, and the symposium has not taken place.
+
+### Changed
+
+- Added a Growth Log entry, and a one-line dated pointer under the open question in the 2026-10-19 grazing deposit. That deposit's content is unchanged. Indexed the new deposit and ledger. No project dossier and no concept card. Core, vocabulary, Key Works, the Critical Lens, and the theoretical anchors are unchanged.
+- The site skill tab now counts ~4900 words and 143 files in `docs/`.
+
 ## 1.18.1 — 2026-11-30
 
 ### Added

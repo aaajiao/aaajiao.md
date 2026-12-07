@@ -9,7 +9,7 @@ description: >
   "double helix", "absorption", "trance", "deflation export".
 license: MIT
 metadata:
-  version: "1.18.1"
+  version: "1.19.0"
 ---
 
 # aaajiao
@@ -155,6 +155,16 @@ A written interview on *Deep Simulator* asked what changed between the room at C
 **Records:** [Written interview](../../docs/interview/2026_deep-simulator_written-interview_en.md); [dialogue deposit](../../docs/dialogues/2026-11-24-deep-simulator-room-and-release.md); [source ledger](../../docs/research/2026-11-24-deep-simulator-source-ledger.md).
 
 **Open question:** Is keeping the traces of making a method beyond this metagame?
+
+#### 2026-12-07 — Readymade worlds and built worlds
+
+**Status:** emerging
+
+aaajiao approved adding this assistant-proposed seed on 2026-12-07 and did not confirm the insight. It contrasts artists working inside *Grand Theft Auto V* (Zefeldt, 2girls1comp) with his own built worlds. Nothing enters Core.
+
+**Records:** [Dialogue deposit](../../docs/dialogues/2026-12-07-readymade-vs-built-worlds-seed.md); [source ledger](../../docs/research/2026-12-07-readymade-vs-built-worlds-source-ledger.md).
+
+**Open question:** Does the instant opened in play travel back differently when the world is borrowed rather than built?
 
 ## Who
 

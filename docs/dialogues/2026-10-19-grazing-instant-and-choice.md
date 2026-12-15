@@ -23,6 +23,7 @@ The bullet-hell game in *The Eve of Parasitism*; grazing as the Void's temporary
 ## What remains open
 
 - Can the instant opened in play be carried back into reality, or does it stay inside the game?
+  - 2026-12-07: an assistant-proposed seed asks whether this differs when the world is borrowed rather than built. See [Readymade worlds and built worlds](2026-12-07-readymade-vs-built-worlds-seed.md). This question is not answered there.
 - Is grazing a rehearsal of courage, or a substitute that spends it? (raised by the assistant, not answered)
 - If death is only a number, what kind of courage is practiced where there is no real cost?
 

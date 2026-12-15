@@ -2,6 +2,26 @@
 
 All notable changes to the aaajiao skill are documented here.
 
+## 1.20.0 — 2026-12-15
+
+A reorganisation requested by aaajiao on 2026-12-15. No Core wording changed: Who, How He Sees the World, the Double Helix, Core Stances, Key Vocabulary, the Critical Lens list, Voice, Key Works rows, and Behaviors are moved, not rewritten.
+
+### Changed
+
+- `SKILL.md` now puts Core first. *A Living Skill*, Dialogue as a Method, and Concept Return follow it unchanged. The file drops from about 4,800 to about 4,300 words.
+- The twelve full Growth Log entries moved, verbatim, to `skills/aaajiao/references/growth-log.md`. `SKILL.md` keeps one row per entry: date, title, status, open question.
+- Paths in the skill are now all backticked and repository-relative. The `../../docs/` Markdown links, which broke in installed copies, are gone.
+- The frontmatter description gains Chinese and current-project triggers (徐文恺, 互联网负空间, 寄生前夜, 擦弹, Void-Seeker, 罐头文化, *Deep Simulator*, *1bit*) and names dialogue and Concept Return as uses.
+- `aaajiao_works.json` refreshed from the scraper: 163 → 170 works. The Key Works note no longer says *botisaaajiao / aaajiaoisbot* is missing from the snapshot.
+- The internal `update-aaajiao` skill is rewritten around the routes actually in use: dialogue deposit (dossier, deposit, ledger, concept card, index, growth log) and new source material, with shared steps for counts, version, changelog, and verification. It no longer points at `docs/letter/` and `docs/opencall/`, which do not exist. Promotion to Core now requires aaajiao's confirmation.
+- Site skill tab, `README.md`, and `CLAUDE.md` describe the new layout.
+
+### Added
+
+- A **Working Vocabulary / 工作词汇 (not Core)** table: Player, Void-Seeker, Void as shelter, Grazing / 擦弹, Unexchangeable critique / 不可兑换的批判, Canned culture / 罐头文化. Each row carries its status and its record, with wording taken from the concept cards. None of these enters Key Vocabulary.
+- A line under the theoretical anchors recording John Berger as a confirmed influence (aaajiao, 2026-11-14) whose specific parts he did not name. Berger is not added to the anchors, and the line tells agents not to attribute specific Berger ideas to him.
+- `.claude/skills/update-aaajiao/regression-prompts.md`: eight prompts with pass and fail checks, plus trigger checks for the description.
+
 ## 1.19.0 — 2026-12-07
 
 ### Added

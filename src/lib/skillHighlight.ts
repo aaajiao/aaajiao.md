@@ -16,7 +16,7 @@ export function highlightSkill(text: string): string {
         )
         // File paths and extensions
         highlighted = highlighted.replace(
-          /\b(SKILL\.md|docs\/|aaajiao_works\.json|interviews\/|letter\/|opencall\/|project\/|media\/)\b/g,
+          /\b(SKILL\.md|docs\/|aaajiao_works\.json|references\/growth-log\.md|interview\/|dialogues\/|concepts\/|research\/|archive\/|project\/|media\/)\b/g,
           '<span class="json-str">$1</span>'
         )
         // Tool names

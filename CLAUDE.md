@@ -17,7 +17,7 @@ One URL, four views of the same data:
 The API supports HTTP content negotiation — the same URL returns JSON, Markdown, or raw bytes depending on the `Accept` header. A `Content-Signal` header declares data usage rights (`ai-input=yes, ai-train=yes, search=yes`).
 
 ### Agent Skill (`skills/aaajiao/`)
-A distillation of aaajiao's conceptual framework into the [Agent Skills](https://agentskills.io) standard. `SKILL.md` contains the core identity, methodology, and voice rules. Reference documents live in `docs/` — interviews, project documents, media coverage (58 MD articles + 40 PDFs), letters, and exhibition applications. The skill reads `docs/` via GitHub raw URLs so external users can access them without cloning the repo.
+A distillation of aaajiao's conceptual framework into the [Agent Skills](https://agentskills.io) standard. `SKILL.md` contains the core identity, methodology, and voice rules. Dated growth entries live in `skills/aaajiao/references/growth-log.md`. Reference documents live in `docs/` — interviews, project dossiers, dialogue deposits, concept cards, source ledgers, media coverage (58 MD articles + 40 PDFs), and an archive of superseded documents. The skill reads `docs/` via GitHub raw URLs so external users can access them without cloning the repo.
 
 All work data is fetched from GitHub (`aaajiao/aaajiao_scraper` repo → `aaajiao_works.json`) with in-memory caching and ETag-based conditional requests.
 
@@ -175,7 +175,9 @@ Endpoints aimed at automated discovery by AI agents and scanners (e.g. [isitagen
 
 ### Agent Skill (`skills/aaajiao/`)
 
-- `skills/aaajiao/SKILL.md` — core distillation (~4k tokens): identity, double helix framework, concept-as-filter methodology, voice rules, key works, knowledge base pointers
+- `skills/aaajiao/SKILL.md` — core distillation (~4300 words, Core first): identity, double helix framework, concept-as-filter methodology, voice rules, key works, working vocabulary, living-skill method, one-line Growth Log index, knowledge base pointers
+- `skills/aaajiao/references/growth-log.md` — full dated Growth Log entries (`emerging` / `testing`); ships with the skill, kept out of `SKILL.md` to keep it short
+- `.claude/skills/update-aaajiao/` — internal maintenance skill (deposit route, source-material route, counts, version, changelog) and `regression-prompts.md` for checking the skill after edits
 
 ### Knowledge Base (`docs/`)
 

@@ -21,7 +21,8 @@ No local data copy. All work data is fetched at runtime from the [aaajiao_scrape
 This repo contains an **aaajiao agent skill** — a distillation of the artist's conceptual framework, critical methodology, and voice into a format that AI agents can load and use. It follows the [Agent Skills](https://agentskills.io) open standard.
 
 - **[`skills/aaajiao/SKILL.md`](skills/aaajiao/SKILL.md)** — core distillation: identity, double helix framework, concept-as-filter methodology, vocabulary, voice rules
-- **`docs/`** — knowledge base: interview transcripts, project documents, letters, media coverage (58 articles + 40 PDFs)
+- **[`skills/aaajiao/references/growth-log.md`](skills/aaajiao/references/growth-log.md)** — dated growth entries: what each dialogue changed, what aaajiao confirmed, what stays open
+- **`docs/`** — knowledge base: interview transcripts, project dossiers, dialogue deposits, concept cards, source ledgers, media coverage (58 articles + 40 PDFs), and an archive
 
 All reference documents are public in this repo. The skill reads them via GitHub raw URLs — no local files needed.
 

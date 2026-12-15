@@ -44,11 +44,14 @@ export function SkillTab() {
       label: 'What It Contains',
       description: '内容 / Distillation + knowledge base',
       command: `curl -s ${rawUrl} | head -20`,
-      content: `// SKILL.md — the distillation (~4900 words)
-//   Growth log, identity, double helix,
+      content: `// SKILL.md — the distillation (~4300 words)
+//   Identity, double helix,
 //   concept-as-filter methodology,
 //   core stances, voice rules, 19 key works,
-//   critical lens checklist
+//   critical lens checklist, working vocabulary,
+//   growth log index
+//
+// references/growth-log.md — dated entries in full
 //
 // docs/ — the knowledge base (143 files)
 //   interview/     5 records (podcast, Ocula, written)
@@ -59,7 +62,7 @@ export function SkillTab() {
 //   archive/       letter, application, superseded docs
 //   media/         58 articles (MD) + 40 PDFs
 //
-// aaajiao_works.json — 163-work snapshot`,
+// aaajiao_works.json — 170-work snapshot`,
     },
     {
       label: 'Update',

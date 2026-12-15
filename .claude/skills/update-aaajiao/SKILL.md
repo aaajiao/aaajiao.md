@@ -1,147 +1,86 @@
 ---
 name: update-aaajiao
 description: >
-  Update the aaajiao agent skill after new content is added to docs/.
-  Use when new interviews, project documents, letters, media articles, or works data
-  are added to the repository and the aaajiao SKILL.md needs to reflect them.
-  Triggers: "update skill", "update aaajiao skill", "new content added", "refresh skill".
+  Maintain the aaajiao agent skill in this repository. Use after a meaningful dialogue with
+  aaajiao that should be deposited, after a Concept Return, or when new interviews, project
+  documents, media articles, or works data are added and skills/aaajiao/ needs to reflect them.
+  Triggers: "update skill", "update aaajiao skill", "deposit this dialogue", "沉淀这次对谈",
+  "更新 skill", "new content added", "refresh skill", "concept return", "概念回访".
 ---
 
 # Update aaajiao Skill
 
-When new content is added to `docs/` or `aaajiao_works.json`, follow this process to update `skills/aaajiao/SKILL.md`.
+The skill has three parts that must stay in step:
 
-## Step 0: Sync works database
+| Part | Path | Holds |
+|---|---|---|
+| Core distillation | `skills/aaajiao/SKILL.md` | Core, Working Vocabulary, method, one-line Growth Log index, Knowledge Base pointers |
+| Growth log | `skills/aaajiao/references/growth-log.md` | Full dated entries (`emerging` / `testing` / `settled`) |
+| Memory | `docs/` | Dossiers, deposits, concept cards, ledgers, interviews, media, archive; status in `docs/INDEX.md` |
 
-The works database is maintained by a scraper in a separate repo. Pull the latest:
+**Rule: `SKILL.md` is the distillation, `docs/` is the memory. If it is not structural, it stays in `docs/`.**
 
-```bash
-curl -s https://raw.githubusercontent.com/aaajiao/aaajiao_scraper/main/aaajiao_works.json -o aaajiao_works.json
-```
+First decide which route applies. Most updates are Route A.
 
-New docs (interviews, letters, project documents, media) are added directly to `docs/` in this repo. There is no external docs source — `woshiaaajiao` has been archived.
+## Route A — A dialogue, seed, or Concept Return
 
-## Step 1: Identify what changed
+Ask first: **what did this conversation change?** If nothing, change nothing.
 
-```bash
-git diff --name-only HEAD~5  # or however many commits back
-```
+1. **Separate voices.** List what aaajiao said or confirmed (quote the original language where it matters) and what the assistant proposed. Unconfirmed readings are recorded as `assistant-proposed`, never as his position.
+2. **Dossier first.** If the dialogue changes an active project, update `docs/project/<project>.md` before anything else. A topic-based dialogue does not need a project.
+3. **Deposit.** Write `docs/dialogues/YYYY-MM-DD-<slug>.md` from `docs/dialogues/_template.md`: starting situation, what changed, status, relations, next open question. A fuller edited exchange goes in a separate `-conversation.md` file; a written outcome (essay, proposal) in its own file.
+4. **Source ledger.** If the deposit leans on outside sources or makes public, historical, or legal claims, write `docs/research/YYYY-MM-DD-<slug>-source-ledger.md`: source, date read, claim supported, confidence, public-use status, and what was *not* read.
+5. **Concept card.** If a recurring concept changed materially, run a Concept Return and update or create its card in `docs/concepts/` from `docs/concepts/_template.md`. Keep earlier formulations beside the dated response.
+6. **Index.** Add or update rows in `docs/INDEX.md` (Active, Sources, or Archive). A superseded document moves to `docs/archive/` with its replacement named.
+7. **Growth log.** Add the full entry to `skills/aaajiao/references/growth-log.md` (heading `## YYYY-MM-DD — Title`, `**Status:**`, summary, `**Records:**`, `**Open question:**`) and one row to the Growth Log table in `SKILL.md`. A small addition to an existing deposit needs no new entry.
+8. **Unconfirmed readings.** If the entry carries an assistant-proposed reading, fill the **Unconfirmed** column (`whole reading`, `one part`, or `one sentence`) and set **Revisit by** to three calendar months after the entry or its last dated addition (use the last day of the month if needed). Add the matching `**Unconfirmed (...):**` and `**Revisit by:**` lines to the full entry. When aaajiao confirms, corrects or rejects a reading, record his response in the deposit. Update both the index and full entry, clear the resolved flag and date, and note the outcome in the changelog. Leave any unresolved readings flagged.
+9. **Lapsed readings.** On every update, check the Revisit by column against today's date. Check later deposits for his response to the specific reading, not just its subject. For each date that has passed without a return by aaajiao, apply the lapse rule in `SKILL.md` (*Unconfirmed Readings and Revisit Dates*): mark a whole interpretation `lapsed`; only after aaajiao approves the move, archive its deposit and ledger in `docs/archive/` and mark the row `archived`; mark a partial one `lapsed` in its deposit and drop the sentence from the skill. Keep confirmed facts and other sources intact. Update both log files and `docs/INDEX.md`, clear handled dates, repair inbound and relative links, and tell aaajiao what lapsed. Do not delete anything.
+10. **Working Vocabulary.** If a new term is now in repeated use, add a row to the Working Vocabulary table in `SKILL.md` with its status and record. Do not add it to Key Vocabulary.
+11. Continue with **Finish** below.
 
-Check which categories were added or modified:
-- `docs/interview/` — new interviews or podcasts
-- `docs/letter/` — new personal writing
-- `docs/opencall/` — new exhibition applications
-- `docs/project/` — new or updated project documents
-- `docs/media/articles/` — new media coverage
-- `docs/media/pdf/` — new print media
-- `aaajiao_works.json` — new artworks
+### Promotion to Core
 
-## Step 2: Check works database
+A deposit joins Core only after it has been returned to, tested through work or reality, still holds, **and aaajiao confirms the promotion**. Then: set its status to `settled` in the growth log and index, move the term from Working Vocabulary to Key Vocabulary (or add the stance, lens, or anchor), and say so in the changelog. Never promote on the assistant's own judgment.
 
-Compare `aaajiao_works.json` against the Key Works table in SKILL.md:
+## Route B — New source material
 
-```bash
-# Count total works
-python3 -c "import json; works=json.load(open('aaajiao_works.json')); print(f'{len(works)} works')"
+For new interviews (`docs/interview/`), project documents (`docs/project/`), media (`docs/media/`), or works data.
 
-# List works from last 2 years not yet in SKILL.md
-python3 -c "
-import json, datetime
-works = json.load(open('aaajiao_works.json'))
-cutoff = datetime.date.today().year - 1
-for w in works:
-    y = w.get('year','')
-    parts = y.split('-')
-    try: end = int(parts[-1])
-    except: end = 0
-    if end >= cutoff:
-        print(f\"{y:12} | {w['title']:40} | {w['type']:20}\")
-"
-```
+1. **Works.** Refresh the snapshot and compare with the Key Works table:
 
-For each new work, ask: **does it introduce a new concept, method, or critical position?** If yes, add to Key Works. If it extends an existing pattern (e.g. another installation in the same series), skip.
-
-## Step 3: Read the new docs
-
-Read each new file thoroughly. While reading, extract:
-
-1. **New concepts or vocabulary** — terms aaajiao uses that aren't in the Key Vocabulary table
-2. **New stances or positions** — views that refine or extend the Core Stances section
-3. **New works** — artworks from docs that demonstrate new thinking (cross-reference with Step 2)
-4. **Voice samples** — quotes that capture how aaajiao thinks and speaks (for the Voice section)
-5. **Methodology refinements** — new articulations of the concept-as-filter method or critical lens
-
-## Step 4: Decide what to update
-
-The SKILL.md has a strict economy. Not everything goes in. Apply these filters:
-
-| Add to SKILL.md | Keep only in docs/ |
-|------------------|--------------------|
-| Structural concepts (new filters, new vocabulary) | Specific arguments or examples |
-| Core stances that shape ALL future thinking | Positions on specific topics |
-| Works that demonstrate a new methodology | Works that extend existing patterns |
-| Quotes that define voice or method | Quotes that illustrate existing patterns |
-
-**Rule: SKILL.md is the distillation. docs/ is the memory. If it's not structural, it stays in docs/.**
-
-## Step 5: Update SKILL.md sections
-
-For each finding, update the appropriate section:
-
-### New vocabulary → Key Vocabulary table
-```markdown
-| Term | Chinese | Meaning |
-```
-Keep entries concise. One line per term.
-
-### New stance → Core Stances section
-Only add if it's a genuinely new position, not a restatement. Each stance should follow the pattern: **Bold name** — what it means, why it matters, one concrete example.
-
-### New work → Key Works table
-```markdown
-| Work | Year | Medium | Core Concept |
-```
-Only add works that introduce a new concept or method. Not every new work needs to be listed.
-
-### New critical lens → Critical Lens list
-Only add if it's a genuinely new analytical question, not covered by existing checks.
-
-### New voice insight → Voice section
-Only add rules that would change how an agent writes as aaajiao.
-
-## Step 6: Update Knowledge Base references
-
-Add new files to the appropriate table in the Knowledge Base section:
-
-```markdown
-| Document | Path | Content |
-```
-
-Include a one-line description of what the document contains and why an agent would read it.
-
-## Step 7: Sync media indexes and file counts
-
-If anything was added under `docs/media/`:
-
-1. Add an entry to the matching index — `docs/media/online-index.md` for articles,
-   `docs/media/print-index.md` for PDFs. Every entry lists the original source URL plus
-   a `Repo:` line with the in-repo path:
-
-   ```markdown
-   ## Article Title - source, Month Year
-   Repo: `docs/media/articles/2026-01_source_slug.md`
-
-   https://original-source-url
+   ```bash
+   curl -s https://raw.githubusercontent.com/aaajiao/aaajiao_scraper/main/aaajiao_works.json -o aaajiao_works.json
+   python3 -c "
+   import json, datetime
+   works = json.load(open('aaajiao_works.json')); print(len(works), 'works')
+   cutoff = datetime.date.today().year - 1
+   for w in works:
+       y = w.get('year', '')
+       try: end = int(y.split('-')[-1])
+       except ValueError: end = 0
+       if end >= cutoff: print(f\"{y:12} | {w['title']:40} | {w.get('type', '')}\")
+   "
    ```
 
-2. Verify full index coverage — every file in `articles/` and `pdf/` must be referenced
-   by an index:
+   Add a work to Key Works only if it introduces a new concept, method, or critical position.
+
+2. **Read each new document fully.** Extract new vocabulary, stances, works, voice samples, and method refinements, then filter:
+
+   | Add to SKILL.md | Keep only in docs/ |
+   |---|---|
+   | Structural concepts (new filters, new vocabulary) | Specific arguments or examples |
+   | Stances that shape all future thinking | Positions on specific topics |
+   | Works that demonstrate a new methodology | Works that extend existing patterns |
+   | Quotes that define voice or method | Quotes that illustrate existing patterns |
+
+3. **Knowledge Base.** Add the file to the matching table in `SKILL.md` with one line on why an agent would read it, and to `docs/INDEX.md`.
+
+4. **Media.** For anything under `docs/media/`, add an entry to `docs/media/online-index.md` (articles) or `docs/media/print-index.md` (PDFs) with the source URL and a `Repo:` line, then check coverage:
 
    ```bash
    python3 -c "
    import os, unicodedata
-   body = open('docs/media/online-index.md').read() + open('docs/media/print-index.md').read()
-   body = unicodedata.normalize('NFC', body)
+   body = unicodedata.normalize('NFC', open('docs/media/online-index.md').read() + open('docs/media/print-index.md').read())
    for sub in ['articles', 'pdf']:
        missing = [f for f in os.listdir(f'docs/media/{sub}')
                   if not f.startswith('.') and unicodedata.normalize('NFC', f) not in body]
@@ -149,36 +88,48 @@ If anything was added under `docs/media/`:
    "
    ```
 
-   (The NFC normalization matters: macOS lists accented filenames like `Numéro` in NFD,
-   while git and the index text use NFC.)
+   (NFC matters: macOS lists accented filenames such as `Numéro` in NFD.)
 
-3. Update the hardcoded file counts wherever they appear. Currently "58 articles + 40 PDFs"
-   and "docs/ (108 files)" live in:
-   - `skills/aaajiao/SKILL.md` — Critical Reception table
-   - `README.md` — repo structure section
-   - `src/components/SkillTab.tsx` — "What It Contains" card (also the works count and SKILL.md word count)
-   - `public/llms.txt` — media links
-   - `CLAUDE.md` — Knowledge Base section
+## Finish (both routes)
 
-## Step 8: Verify
+1. **Counts.** Recompute and update wherever they appear:
 
-After editing, check:
-- [ ] SKILL.md is still under ~5k tokens (run `wc -w skills/aaajiao/SKILL.md` — target < 3500 words)
-- [ ] No duplicate entries in vocabulary or works tables
-- [ ] All file paths in Knowledge Base match actual files in the repo
-- [ ] New GitHub raw URLs are correct: `https://raw.githubusercontent.com/aaajiao/aaajiao.md/main/` + path
-- [ ] Media index coverage check (Step 7.2) passes
-- [ ] `metadata.version` in the SKILL.md frontmatter is bumped (the discovery endpoint parses name/description/version from this frontmatter and exposes them at `/.well-known/agent-skills/index.json`)
+   ```bash
+   wc -w skills/aaajiao/SKILL.md                      # word count
+   find docs -type f | wc -l                          # docs/ file count
+   ls docs/media/articles | wc -l; ls docs/media/pdf | wc -l
+   python3 -c "import json; print(len(json.load(open('aaajiao_works.json'))))"
+   grep -c '^| ' <(sed -n '/^## Key Works/,/^Not every/p' skills/aaajiao/SKILL.md)   # minus 1 header = key works
+   ```
 
-## Step 9: Commit
+   - `src/components/SkillTab.tsx` — "What It Contains" card: word count, key-works count, docs file count, interview count, media counts, snapshot size
+   - `skills/aaajiao/SKILL.md` — Critical Reception table (media counts)
+   - `README.md`, `public/llms.txt`, `CLAUDE.md` — media counts
 
-Commit both the new docs and the updated SKILL.md together, so the skill and its references stay in sync.
+2. **Version and changelog.** Bump `metadata.version` in the `SKILL.md` frontmatter (the discovery endpoint `/.well-known/agent-skills/index.json` reads name, description, and version from it): patch for an addition to an existing record, minor for a new deposit or structural change. Add a `CHANGELOG.md` entry with *Added* / *Changed*, stating what was confirmed by aaajiao, what stays assistant-proposed, and that "nothing enters Core" when that is the case.
 
-## What NOT to change
+3. **Verify.**
+   - [ ] `SKILL.md` stays under ~4800 words; full growth entries are in `references/growth-log.md`, not in `SKILL.md`
+   - [ ] Every Growth Log row in `SKILL.md` has a full entry in `references/growth-log.md`, and the reverse
+   - [ ] No Revisit by date in the Growth Log table is in the past without having been handled
+   - [ ] No duplicate rows in the vocabulary or works tables; no term in both Key and Working Vocabulary
+   - [ ] Every backticked `docs/...` path in `skills/aaajiao/` exists:
 
-- The **Who** section — only update if biographical facts change
-- The **How He Sees the World** section — only update if the methodology fundamentally evolves
-- The **Double Helix** diagram — only update if the framework structure changes
-- The **Behaviors DO/DON'T** — only update if a new pattern of misuse is discovered
+     ```bash
+     grep -rhoE '`docs/[^`]+`' skills/aaajiao | tr -d '`' | sort -u | while read p; do [ -e "$p" ] || echo "MISSING $p"; done
+     ```
 
-These sections are the stable core. They change rarely.
+   - [ ] Paths in `skills/aaajiao/` are backticked and repository-relative, not `../` Markdown links (the skill is also read from installed copies and raw URLs)
+   - [ ] Media index coverage check passes (if media changed)
+   - [ ] Regression prompts in `regression-prompts.md` (beside this file) still get answers that pass their checks. Run them when Core, Voice, Behaviors, or the description changed
+
+4. **Commit** the docs, the skill, the changelog, and the counts together.
+
+## What NOT to change without aaajiao's confirmation
+
+- **Who** — only when biographical facts change
+- **How He Sees the World**, the **Double Helix** diagram, **Core Stances**, **Key Vocabulary**, **Critical Lens** — only through a promotion to Core
+- **Voice** and **Behaviors DO / DO NOT** — only when a new pattern of misuse is found
+- The wording of anything aaajiao said. Quote, do not polish
+
+Moving text between sections or files without changing it is maintenance and does not need confirmation; say so in the changelog.

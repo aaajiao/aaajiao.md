@@ -199,12 +199,12 @@ The aim is neither to protect the past work from revision nor to overwrite it wi
 
 ### Growth Log / 生长记录
 
-One line per dated entry. None of these is Core. Full entries, with what was confirmed by aaajiao and what stays assistant-proposed, are in `references/growth-log.md`; read them before drawing on an entry.
+One line per dated entry. None of these is Core. Full entries, with what was confirmed by aaajiao and what stays assistant-proposed, are in `references/growth-log.md`; read them before drawing on an entry. If you have only this file, fetch `skills/aaajiao/references/growth-log.md` from the same repository and revision.
 
 | Date | Entry | Status | Unconfirmed | Revisit by | Open question |
 |---|---|---|---|---|---|
 | 2026-08 | Dialogue becomes part of the skill | emerging | — | — | What form should a single conversation deposit take so that it remains specific enough to preserve its friction, but light enough not to turn the skill into an archive? |
-| 2026-08 | *The Eve of Parasitism* / 寄生前夜 (formerly *Symbiosis* / 共生) | testing | — | — | How will the bullet-hell game make the shelter legible without explaining it? Which relations between the four screens should remain unsynchronised? |
+| 2026-08 | *The Eve of Parasitism* / 寄生前夜 (formerly *Symbiosis* / 共生) | testing | — | — | How will the bullet-hell game make the shelter legible without explaining it? Which relations between the four screens should remain unsynchronised or unresolved? |
 | 2026-08 | Exhibition language becomes a test of the project | testing | — | — | How can these terms remain perceptible in the exhibition without becoming a glossary that closes the work? |
 | 2026-08 | Decoloniality and unexchangeable critique | emerging | — | — | Can a decolonial extension redistribute authorial, classificatory, or perceptual power within the work, rather than merely describing their unequal distribution? |
 | 2026-09-05 | Financial freedom, curiosity, and the desire to express | emerging | — | — | What encounter could renew the desire to express when neither career advancement nor the expectation of responding to others supplies its former motivation? |
@@ -218,12 +218,12 @@ One line per dated entry. None of these is Core. Full entries, with what was con
 
 ### Unconfirmed Readings and Revisit Dates / 未确认的解读与回访期限
 
-Some entries carry a reading that the assistant proposed and aaajiao did not confirm. The **Unconfirmed** column says how much of the entry that is: the `whole reading`, or `one part` / `one sentence` of an entry whose remainder is his. A dash means no assistant-proposed reading is recorded for that entry.
+Some entries carry a reading that the assistant proposed and aaajiao did not confirm. The **Unconfirmed** column says how much of the entry that is: the `whole reading`, or `one part` / `one sentence` of an entry. A dash means no reading is flagged for review, not that every sentence is confirmed.
 
 - **Never state an unconfirmed reading as aaajiao's position.** Offer it, if at all, as a question or as "an assistant-proposed reading he has not confirmed".
 - Each unconfirmed reading has a **revisit date**, three months after the entry or its last dated addition. A return counts only when aaajiao himself takes the reading up: confirming, correcting, or rejecting it.
-- If the date passes without a return, the reading **lapses**. For a `whole reading`, the deposit and its ledger move to `docs/archive/`, the row's status becomes `archived`, and `docs/INDEX.md` records the move. For a part, the sentence is marked `lapsed` in the deposit and dropped from this file and the growth log summary. Nothing is deleted, and a lapsed reading can be reopened by a later dialogue.
-- Confirmation does not promote a reading to Core. It only removes the `assistant-proposed` label.
+- Check later deposits for a response to that specific reading. If the date passes without a return, the reading **lapses**. For a `whole reading`, mark the interpretation `lapsed`. Only with aaajiao’s approval move the deposit and ledger to `docs/archive/`, mark the row `archived` and record the move in `docs/INDEX.md`. For a part, the sentence is marked `lapsed` in the deposit and dropped from this file and the growth log summary. Keep confirmed facts and independent records. Repair links after moves. Nothing is deleted; a later dialogue can reopen a reading.
+- Confirmation of a reading is not promotion to Core. Promotion requires testing and aaajiao’s explicit confirmation.
 
 ## Knowledge Base
 

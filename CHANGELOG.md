@@ -8,8 +8,8 @@ A reorganisation requested by aaajiao on 2026-12-15. No Core wording changed: Wh
 
 ### Changed
 
-- `SKILL.md` now puts Core first. *A Living Skill*, Dialogue as a Method, and Concept Return follow it unchanged. The file drops from about 4,800 to about 4,500 words.
-- The twelve full Growth Log entries moved, verbatim, to `skills/aaajiao/references/growth-log.md`. `SKILL.md` keeps one row per entry: date, title, status, open question.
+- `SKILL.md` now puts Core first. *A Living Skill*, Dialogue as a Method, and Concept Return follow it unchanged. The file drops from about 4,900 to about 4,700 words.
+- The twelve Growth Log entries moved to `skills/aaajiao/references/growth-log.md` with their original summaries and open questions, updated paths and new review notes. `SKILL.md` keeps a one-line index and a fallback path for single-file readers.
 - Paths in the skill are now all backticked and repository-relative. The `../../docs/` Markdown links, which broke in installed copies, are gone.
 - The frontmatter description gains Chinese and current-project triggers (徐文恺, 互联网负空间, 寄生前夜, 擦弹, Void-Seeker, 罐头文化, *Deep Simulator*, *1bit*) and names dialogue and Concept Return as uses.
 - `aaajiao_works.json` refreshed from the scraper: 163 → 170 works. The Key Works note no longer says *botisaaajiao / aaajiaoisbot* is missing from the snapshot.
@@ -20,7 +20,7 @@ A reorganisation requested by aaajiao on 2026-12-15. No Core wording changed: Wh
 
 - A **Working Vocabulary / 工作词汇 (not Core)** table: Player, Void-Seeker, Void as shelter, Grazing / 擦弹, Unexchangeable critique / 不可兑换的批判, Canned culture / 罐头文化. Each row carries its status and its record, with wording taken from the concept cards. None of these enters Key Vocabulary.
 - A line under the theoretical anchors recording John Berger as a confirmed influence (aaajiao, 2026-11-14) whose specific parts he did not name. Berger is not added to the anchors, and the line tells agents not to attribute specific Berger ideas to him.
-- A rule for unconfirmed readings, requested by aaajiao on 2026-12-15. The Growth Log table gains **Unconfirmed** and **Revisit by** columns. Three entries are marked as wholly assistant-proposed (2026-09-24 bunker and grazing, 2026-11-16 euphoria and trance, 2026-12-07 readymade and built worlds) and three as partly so (2026-10-19, 2026-11-14, 2026-11-24). Each has a revisit date three months after the entry or its last addition; the earliest is 2026-12-24. A reading he has not taken up by its date lapses: a whole reading's deposit and ledger move to `docs/archive/`, a partial one is marked `lapsed` and dropped from the skill. Nothing is deleted. No entry is archived in this version, and no deposit's content is changed.
+- A three-month review rule for unconfirmed readings. The Growth Log table gains **Unconfirmed** and **Revisit by** columns. Three entries flag a whole assistant-proposed reading (2026-09-24 bunker and grazing, 2026-11-16 euphoria and trance, 2026-12-07 readymade and built worlds) and three flag only part of an entry (2026-10-19, 2026-11-14, 2026-11-24). Each has a revisit date three months after the entry or its last addition; the earliest is 2026-12-24. If he has not taken up a reading by its date, only that interpretation lapses. Moving a whole reading’s deposit and ledger to `docs/archive/` requires aaajiao’s approval. For a partial reading, only the unconfirmed part is marked `lapsed` in the deposit and dropped from the skill. Nothing is deleted. No entry is archived in this version, and no deposit's content is changed.
 - `.claude/skills/update-aaajiao/regression-prompts.md`: eight prompts with pass and fail checks, plus trigger checks for the description.
 
 ## 1.19.0 — 2026-12-07

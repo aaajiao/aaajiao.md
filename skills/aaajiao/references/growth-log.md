@@ -50,7 +50,7 @@ The dialogue corrected two premature readings: livelihood can shape a person's c
 
 **Status:** emerging
 
-**Unconfirmed (whole reading):** The contrast of the elite bunker (shelter by exit) with grazing (shelter by *doikayt* / hereness), and the other connections proposed in that exchange. aaajiao asked for the exchange to be deposited and did not choose among them.
+**Unconfirmed (whole reading):** The contrast of the elite bunker (shelter by exit) with grazing (shelter by *doikayt* / hereness), and the other connections proposed in that exchange. aaajiao asked for the exchange to be deposited and did not choose among them. On 2026-10-19 he returned to the choice to stay, not to the bunker analogy itself.
 
 **Revisit by:** 2026-12-24. If aaajiao has not taken it up by then, it lapses under the rule in `SKILL.md`.
 
@@ -74,7 +74,7 @@ The question shifted from who may inherit a tradition to why a person today choo
 
 **Status:** emerging
 
-**Unconfirmed (one sentence):** The comparison of the immersion of play with Absorption / 入神 rather than Trance / 出神. The rest of the entry is his position.
+**Unconfirmed (one sentence):** The comparison of the immersion of play with Absorption / 入神 rather than Trance / 出神. His account of choosing to stay while exit is possible is separate from this comparison.
 
 **Revisit by:** 2027-01-19. If aaajiao has not taken it up by then, it lapses under the rule in `SKILL.md`.
 

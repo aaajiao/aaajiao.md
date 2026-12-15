@@ -33,8 +33,10 @@ Ask first: **what did this conversation change?** If nothing, change nothing.
 5. **Concept card.** If a recurring concept changed materially, run a Concept Return and update or create its card in `docs/concepts/` from `docs/concepts/_template.md`. Keep earlier formulations beside the dated response.
 6. **Index.** Add or update rows in `docs/INDEX.md` (Active, Sources, or Archive). A superseded document moves to `docs/archive/` with its replacement named.
 7. **Growth log.** Add the full entry to `skills/aaajiao/references/growth-log.md` (heading `## YYYY-MM-DD — Title`, `**Status:**`, summary, `**Records:**`, `**Open question:**`) and one row to the Growth Log table in `SKILL.md`. A small addition to an existing deposit needs no new entry.
-8. **Working Vocabulary.** If a new term is now in repeated use, add a row to the Working Vocabulary table in `SKILL.md` with its status and record. Do not add it to Key Vocabulary.
-9. Continue with **Finish** below.
+8. **Unconfirmed readings.** If the entry carries an assistant-proposed reading, fill the **Unconfirmed** column (`whole reading`, `one part`, or `one sentence`) and set **Revisit by** to three months after the entry. Add the matching `**Unconfirmed (...):**` and `**Revisit by:**` lines to the full entry. When aaajiao takes a reading up, record what he said in the deposit, clear the column, and say so in the changelog.
+9. **Lapsed readings.** On every update, check the Revisit by column against today's date. For each date that has passed without a return by aaajiao, apply the lapse rule in `SKILL.md` (*Unconfirmed Readings and Revisit Dates*): archive a whole reading's deposit and ledger to `docs/archive/` and mark the row `archived`; mark a partial one `lapsed` in its deposit and drop the sentence from the skill. Tell aaajiao which readings lapsed. Do not delete anything.
+10. **Working Vocabulary.** If a new term is now in repeated use, add a row to the Working Vocabulary table in `SKILL.md` with its status and record. Do not add it to Key Vocabulary.
+11. Continue with **Finish** below.
 
 ### Promotion to Core
 
@@ -107,8 +109,9 @@ For new interviews (`docs/interview/`), project documents (`docs/project/`), med
 2. **Version and changelog.** Bump `metadata.version` in the `SKILL.md` frontmatter (the discovery endpoint `/.well-known/agent-skills/index.json` reads name, description, and version from it): patch for an addition to an existing record, minor for a new deposit or structural change. Add a `CHANGELOG.md` entry with *Added* / *Changed*, stating what was confirmed by aaajiao, what stays assistant-proposed, and that "nothing enters Core" when that is the case.
 
 3. **Verify.**
-   - [ ] `SKILL.md` stays under ~4500 words; full growth entries are in `references/growth-log.md`, not in `SKILL.md`
+   - [ ] `SKILL.md` stays under ~4800 words; full growth entries are in `references/growth-log.md`, not in `SKILL.md`
    - [ ] Every Growth Log row in `SKILL.md` has a full entry in `references/growth-log.md`, and the reverse
+   - [ ] No Revisit by date in the Growth Log table is in the past without having been handled
    - [ ] No duplicate rows in the vocabulary or works tables; no term in both Key and Working Vocabulary
    - [ ] Every backticked `docs/...` path in `skills/aaajiao/` exists:
 

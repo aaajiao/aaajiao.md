@@ -50,6 +50,10 @@ The dialogue corrected two premature readings: livelihood can shape a person's c
 
 **Status:** emerging
 
+**Unconfirmed (whole reading):** The contrast of the elite bunker (shelter by exit) with grazing (shelter by *doikayt* / hereness), and the other connections proposed in that exchange. aaajiao asked for the exchange to be deposited and did not choose among them.
+
+**Revisit by:** 2026-12-24. If aaajiao has not taken it up by then, it lapses under the rule in `SKILL.md`.
+
 aaajiao shared a review of Naomi Klein and Astra Taylor's *End Times Fascism* (2026) and said it responds well to present concerns. He asked for the exchange to be deposited without choosing among the assistant's proposed connections. Those proposals are recorded as assistant-proposed and unconfirmed. They include: the elite **bunker** as shelter by exit, against **grazing** as shelter by *doikayt* / "hereness"; the observation that removing the apocalypse from the book's metadata still leaves hoarding; and **单一化** as a filter of system form, beside the book's definition of fascism by elite intent. A post-dialogue source check found a counterexample. The Shelter, ALL's predecessor, occupied an air-raid bunker. The book itself has not been read. Nothing moves into Core.
 
 **Records:** `docs/dialogues/2026-09-end-times-fascism-and-shelter.md` is the deposit; `docs/dialogues/2026-09-end-times-fascism-and-shelter-conversation.md` preserves the text exchange with editorial notes; `docs/research/2026-09-24-end-times-fascism-source-ledger.md` records what reviews, earlier essays, and same-day news can and cannot support.
@@ -70,6 +74,10 @@ The question shifted from who may inherit a tradition to why a person today choo
 
 **Status:** emerging
 
+**Unconfirmed (one sentence):** The comparison of the immersion of play with Absorption / 入神 rather than Trance / 出神. The rest of the entry is his position.
+
+**Revisit by:** 2027-01-19. If aaajiao has not taken it up by then, it lapses under the rule in `SKILL.md`.
+
 Dialogue returned to the 2026-09-24 question of whether grazing is a practice of staying, or the aesthetic of those who have no right to exit. In the bullet-hell game of *The Eve of Parasitism*, the player can exit and death is only a number, so grazing is a choice to stay close to danger while exit remains possible. The weight moved to the instant of choosing. aaajiao limits what this can encourage: it creates, or rediscovers, a possibility, and turns a meditative reading of the game toward the instant people face in real politics. A comparison of that immersion with Absorption / 入神 rather than Trance / 出神 stays assistant-proposed and unconfirmed. Nothing enters Core.
 
 **Records:** Dialogue deposit (`docs/dialogues/2026-10-19-grazing-instant-and-choice.md`).
@@ -79,6 +87,10 @@ Dialogue returned to the 2026-09-24 question of whether grazing is a practice of
 ## 2026-11-14 — John Berger's influence
 
 **Status:** emerging
+
+**Unconfirmed (one part):** The links drawn from Emre's review to the practice. The influence itself is confirmed.
+
+**Revisit by:** 2027-02-14. If aaajiao has not taken it up by then, it lapses under the rule in `SKILL.md`.
 
 aaajiao said that John Berger's views have had a big influence on him (「他的观点对我影响很大」) and asked that this be added to the skill. He did not say which parts. Links drawn from Merve Emre's review of Tom Overton's *John Berger: From Life* stay assistant-proposed and unconfirmed. Nothing enters Core.
 
@@ -90,6 +102,10 @@ aaajiao said that John Berger's views have had a big influence on him (「他的
 
 **Status:** emerging
 
+**Unconfirmed (whole reading):** The distinction between the euphoria of collective invention and imposed trance, and its links to Absorption / Trance and Internet Void. aaajiao selected the seed for the repository and did not confirm the interpretation. (Three months from the last addition, 2026-11-30.)
+
+**Revisit by:** 2027-02-28. If aaajiao has not taken it up by then, it lapses under the rule in `SKILL.md`.
+
 aaajiao selected this seed from the weekly recap for the repository on 2026-11-16 and did not confirm the interpretation. The distinction between the euphoria of collective invention and the trance imposed under economic contraction stays assistant-proposed. Nothing enters Core.
 
 **Records:** Dialogue deposit (`docs/dialogues/2026-11-16-euphoria-vs-trance-seed.md`); source ledger (`docs/research/2026-11-16-euphoria-vs-trance-source-ledger.md`).
@@ -100,6 +116,10 @@ aaajiao selected this seed from the weekly recap for the repository on 2026-11-1
 
 **Status:** emerging
 
+**Unconfirmed (one sentence):** The general method of keeping the traces of testing. The facts about the work are confirmed.
+
+**Revisit by:** 2027-02-24. If aaajiao has not taken it up by then, it lapses under the rule in `SKILL.md`.
+
 A written interview on *Deep Simulator* asked what changed between the room at Castello di Rivoli and the download. While correcting the assistant's draft, aaajiao confirmed facts the record lacked. Content is the same in every version; the download keeps the player's place, and the exhibition build starts from the beginning. Testing shortcuts were kept on purpose because it is a metagame. Rivoli had no plants, and the London gallery version was more complete. It is played with a gamepad. Many people came to know the game through Ag's book. The general method of keeping the traces of testing stays assistant-proposed. Nothing enters Core.
 
 **Records:** Written interview (`docs/interview/2026_deep-simulator_written-interview_en.md`); dialogue deposit (`docs/dialogues/2026-11-24-deep-simulator-room-and-release.md`); source ledger (`docs/research/2026-11-24-deep-simulator-source-ledger.md`).
@@ -109,6 +129,10 @@ A written interview on *Deep Simulator* asked what changed between the room at C
 ## 2026-12-07 — Readymade worlds and built worlds
 
 **Status:** emerging
+
+**Unconfirmed (whole reading):** The contrast between artists working inside a readymade game world and his own built worlds. aaajiao approved adding the seed and did not confirm the insight.
+
+**Revisit by:** 2027-03-07. If aaajiao has not taken it up by then, it lapses under the rule in `SKILL.md`.
 
 aaajiao approved adding this assistant-proposed seed on 2026-12-07 and did not confirm the insight. It contrasts artists working inside *Grand Theft Auto V* (Zefeldt, 2girls1comp) with his own built worlds. Nothing enters Core.
 

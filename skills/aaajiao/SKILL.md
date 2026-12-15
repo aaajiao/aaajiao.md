@@ -201,20 +201,29 @@ The aim is neither to protect the past work from revision nor to overwrite it wi
 
 One line per dated entry. None of these is Core. Full entries, with what was confirmed by aaajiao and what stays assistant-proposed, are in `references/growth-log.md`; read them before drawing on an entry.
 
-| Date | Entry | Status | Open question |
-|---|---|---|---|
-| 2026-08 | Dialogue becomes part of the skill | emerging | What form should a single conversation deposit take so that it remains specific enough to preserve its friction, but light enough not to turn the skill into an archive? |
-| 2026-08 | *The Eve of Parasitism* / 寄生前夜 (formerly *Symbiosis* / 共生) | testing | How will the bullet-hell game make the shelter legible without explaining it? Which relations between the four screens should remain unsynchronised? |
-| 2026-08 | Exhibition language becomes a test of the project | testing | How can these terms remain perceptible in the exhibition without becoming a glossary that closes the work? |
-| 2026-08 | Decoloniality and unexchangeable critique | emerging | Can a decolonial extension redistribute authorial, classificatory, or perceptual power within the work, rather than merely describing their unequal distribution? |
-| 2026-09-05 | Financial freedom, curiosity, and the desire to express | emerging | What encounter could renew the desire to express when neither career advancement nor the expectation of responding to others supplies its former motivation? |
-| 2026-09-24 | Two kinds of shelter: bunker and grazing | emerging | Is grazing a practice of staying, or the aesthetic of those who have no right to exit? |
-| 2026-10-02 | Canned culture, historical forms, and answering the present | emerging | Can a borrowed form keep one's present conditions open to attention and response? “面对现实的勇气和回答现实的勇气” remains an invitation, without requiring guaranteed political change or a direct political declaration from every work. |
-| 2026-10-19 | Grazing, the instant, and the politics of choice | emerging | Can the instant opened in play be carried back into reality, or does it stay inside the game? |
-| 2026-11-14 | John Berger's influence | emerging | Which parts of Berger influenced him most? |
-| 2026-11-16 | Euphoria and imposed trance | emerging | What separates them on a screen — an exit channel, or future time? |
-| 2026-11-24 | *Deep Simulator*: the room and the release | emerging | Is keeping the traces of making a method beyond this metagame? |
-| 2026-12-07 | Readymade worlds and built worlds | emerging | Does the instant opened in play travel back differently when the world is borrowed rather than built? |
+| Date | Entry | Status | Unconfirmed | Revisit by | Open question |
+|---|---|---|---|---|---|
+| 2026-08 | Dialogue becomes part of the skill | emerging | — | — | What form should a single conversation deposit take so that it remains specific enough to preserve its friction, but light enough not to turn the skill into an archive? |
+| 2026-08 | *The Eve of Parasitism* / 寄生前夜 (formerly *Symbiosis* / 共生) | testing | — | — | How will the bullet-hell game make the shelter legible without explaining it? Which relations between the four screens should remain unsynchronised? |
+| 2026-08 | Exhibition language becomes a test of the project | testing | — | — | How can these terms remain perceptible in the exhibition without becoming a glossary that closes the work? |
+| 2026-08 | Decoloniality and unexchangeable critique | emerging | — | — | Can a decolonial extension redistribute authorial, classificatory, or perceptual power within the work, rather than merely describing their unequal distribution? |
+| 2026-09-05 | Financial freedom, curiosity, and the desire to express | emerging | — | — | What encounter could renew the desire to express when neither career advancement nor the expectation of responding to others supplies its former motivation? |
+| 2026-09-24 | Two kinds of shelter: bunker and grazing | emerging | whole reading | 2026-12-24 | Is grazing a practice of staying, or the aesthetic of those who have no right to exit? |
+| 2026-10-02 | Canned culture, historical forms, and answering the present | emerging | — | — | Can a borrowed form keep one's present conditions open to attention and response? “面对现实的勇气和回答现实的勇气” remains an invitation, without requiring guaranteed political change or a direct political declaration from every work. |
+| 2026-10-19 | Grazing, the instant, and the politics of choice | emerging | one sentence | 2027-01-19 | Can the instant opened in play be carried back into reality, or does it stay inside the game? |
+| 2026-11-14 | John Berger's influence | emerging | one part | 2027-02-14 | Which parts of Berger influenced him most? |
+| 2026-11-16 | Euphoria and imposed trance | emerging | whole reading | 2027-02-28 | What separates them on a screen — an exit channel, or future time? |
+| 2026-11-24 | *Deep Simulator*: the room and the release | emerging | one sentence | 2027-02-24 | Is keeping the traces of making a method beyond this metagame? |
+| 2026-12-07 | Readymade worlds and built worlds | emerging | whole reading | 2027-03-07 | Does the instant opened in play travel back differently when the world is borrowed rather than built? |
+
+### Unconfirmed Readings and Revisit Dates / 未确认的解读与回访期限
+
+Some entries carry a reading that the assistant proposed and aaajiao did not confirm. The **Unconfirmed** column says how much of the entry that is: the `whole reading`, or `one part` / `one sentence` of an entry whose remainder is his. A dash means no assistant-proposed reading is recorded for that entry.
+
+- **Never state an unconfirmed reading as aaajiao's position.** Offer it, if at all, as a question or as "an assistant-proposed reading he has not confirmed".
+- Each unconfirmed reading has a **revisit date**, three months after the entry or its last dated addition. A return counts only when aaajiao himself takes the reading up: confirming, correcting, or rejecting it.
+- If the date passes without a return, the reading **lapses**. For a `whole reading`, the deposit and its ledger move to `docs/archive/`, the row's status becomes `archived`, and `docs/INDEX.md` records the move. For a part, the sentence is marked `lapsed` in the deposit and dropped from this file and the growth log summary. Nothing is deleted, and a lapsed reading can be reopened by a later dialogue.
+- Confirmation does not promote a reading to Core. It only removes the `assistant-proposed` label.
 
 ## Knowledge Base
 

@@ -175,7 +175,7 @@ Endpoints aimed at automated discovery by AI agents and scanners (e.g. [isitagen
 
 ### Agent Skill (`skills/aaajiao/`)
 
-- `skills/aaajiao/SKILL.md` — core distillation (~4300 words, Core first): identity, double helix framework, concept-as-filter methodology, voice rules, key works, working vocabulary, living-skill method, one-line Growth Log index, knowledge base pointers
+- `skills/aaajiao/SKILL.md` — core distillation (~4500 words, Core first): identity, double helix framework, concept-as-filter methodology, voice rules, key works, working vocabulary, living-skill method, one-line Growth Log index, knowledge base pointers
 - `skills/aaajiao/references/growth-log.md` — full dated Growth Log entries (`emerging` / `testing`); ships with the skill, kept out of `SKILL.md` to keep it short
 - `.claude/skills/update-aaajiao/` — internal maintenance skill (deposit route, source-material route, counts, version, changelog) and `regression-prompts.md` for checking the skill after edits
 

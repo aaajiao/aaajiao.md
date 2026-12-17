@@ -1,5 +1,6 @@
 import { useState, useEffect, useRef, useCallback } from 'react'
 import type { FieldRegion } from '../lib/byteOffsetMap'
+import { usePrefersReducedMotion } from './usePrefersReducedMotion'
 
 export interface BreathingState {
   region: FieldRegion
@@ -21,6 +22,9 @@ export function useBreathingDecode(
   getVisibleRange?: () => { startByte: number; endByte: number } | null,
 ) {
   const [state, setState] = useState<BreathingState | null>(null)
+  // The decode plays by itself and never ends, so it stays off for readers
+  // who ask for reduced motion. Hover and tap still decode a field.
+  const reducedMotion = usePrefersReducedMotion()
   const pausedRef = useRef(false)
   const pauseAtRef = useRef(0)
   const prevRegionRef = useRef<FieldRegion | null>(null)
@@ -106,9 +110,13 @@ export function useBreathingDecode(
     prevRegionRef.current = null
     pauseAtRef.current = 0
     lastEmittedRef.current = { region: null, progress: 0 }
+    if (reducedMotion) {
+      setState(null)
+      return
+    }
     rafRef.current = requestAnimationFrame(tick)
     return () => cancelAnimationFrame(rafRef.current)
-  }, [tick, regions])
+  }, [tick, regions, reducedMotion])
 
   const pause = useCallback(() => {
     if (pausedRef.current) return

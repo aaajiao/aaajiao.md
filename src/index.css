@@ -98,6 +98,16 @@ body {
   to { opacity: 1; transform: translateY(0); }
 }
 
+/* For readers who ask for reduced motion: new chunks appear without sliding
+   in and the loading text holds still. The bin tab's breathing decode is
+   switched off in useBreathingDecode, the pinned bar's slide in PinnedBar. */
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in,
+  .animate-pulse-soft {
+    animation: none;
+  }
+}
+
 /* ===== Streamdown / Prose Overrides ===== */
 
 .prose {

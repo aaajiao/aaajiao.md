@@ -1,7 +1,7 @@
 import { Streamdown } from 'streamdown/core'
 import { useChunkedWorks } from '../hooks/useChunkedWorks'
 import { headerMarkdown } from '../lib/jsonToMarkdown'
-import { LINK_SAFETY } from '../lib/streamdown'
+import { COMPONENTS, LINK_SAFETY } from '../lib/streamdown'
 import { WorkLayered } from './WorkLayered'
 import type { Work } from '../../shared/types'
 
@@ -17,7 +17,7 @@ export function Portfolio({ works, showJson }: PortfolioProps) {
   return (
     <div>
       <div className="prose max-w-none">
-        <Streamdown mode="static" linkSafety={LINK_SAFETY}>{headerMarkdown()}</Streamdown>
+        <Streamdown mode="static" linkSafety={LINK_SAFETY} components={COMPONENTS}>{headerMarkdown()}</Streamdown>
         {chunks.map((chunk, i) => (
           <div
             key={i}

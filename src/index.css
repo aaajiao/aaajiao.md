@@ -155,6 +155,15 @@ body {
   margin-bottom: 0.35rem;
 }
 
+/* Running text stops at about 80 Latin characters (40 Chinese) a line. The
+   full column is some 120, too long to find the next line easily. Titles,
+   rules and images keep the full width; a work's images are paragraphs too,
+   hence :has(). */
+.prose p:not(:has(img)),
+.prose li {
+  max-width: 35rem;
+}
+
 .prose p strong {
   font-family: var(--font-family-display);
   font-size: 0.78rem;

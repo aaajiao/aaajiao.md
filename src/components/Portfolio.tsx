@@ -1,4 +1,4 @@
-import { Streamdown } from 'streamdown'
+import { Streamdown } from 'streamdown/core'
 import { useChunkedWorks } from '../hooks/useChunkedWorks'
 import { headerMarkdown } from '../lib/jsonToMarkdown'
 import { LINK_SAFETY } from '../lib/streamdown'

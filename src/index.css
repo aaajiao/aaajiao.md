@@ -11,7 +11,10 @@
   --bg-elevated: #FFFEFA;
   --text-primary: #1A1A1A;
   --text-secondary: #6B6B6B;
-  --text-tertiary: #9E9E9E;
+  /* The faint grey of labels, inactive tabs and captions. It has to reach
+     4.5:1 on --bg and on --code-bg, and on this paper tone that leaves no
+     room for a grey lighter than --text-secondary. The dark theme has one. */
+  --text-tertiary: #696969;
   --border: #D4D0C8;
   --accent: #0046FF;
   --accent-hover: #0035CC;
@@ -23,7 +26,7 @@
   --bg-elevated: #1A1A1A;
   --text-primary: #E8E6E1;
   --text-secondary: #8A8A8A;
-  --text-tertiary: #5A5A5A;
+  --text-tertiary: #828282;
   --border: #2A2A2A;
   --accent: #4D7FFF;
   --accent-hover: #6B96FF;
@@ -43,8 +46,10 @@
   --color-accent-hover: var(--accent-hover);
   --color-code: var(--code-bg);
 
-  --font-family-display: 'DM Mono', ui-monospace, monospace;
-  --font-family-body: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  /* Tailwind's font utilities come from --font-*: these two give the
+     `font-display` and `font-body` classes. */
+  --font-display: 'DM Mono', ui-monospace, monospace;
+  --font-body: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
 
   --animate-pulse-soft: pulse 2s ease-in-out infinite;
   --animate-fade-in: fadeSlideIn 0.4s ease-out both;
@@ -54,10 +59,22 @@
 
 html {
   transition: background-color 0.3s ease, color 0.3s ease;
+  /* Room for the pinned bar: jumps to a year and keyboard focus land below
+     it. Matches SCROLL_OFFSET in src/lib/layout.ts. */
+  scroll-padding-top: 4rem;
+}
+
+/* The year select's native list follows the site theme, not the system's. */
+select {
+  color-scheme: light;
+}
+
+[data-theme="dark"] select {
+  color-scheme: dark;
 }
 
 body {
-  font-family: var(--font-family-body);
+  font-family: var(--font-body);
   background-color: var(--bg);
   color: var(--text-primary);
   -webkit-font-smoothing: antialiased;
@@ -83,6 +100,16 @@ body {
   to { opacity: 1; transform: translateY(0); }
 }
 
+/* For readers who ask for reduced motion: new chunks appear without sliding
+   in and the loading text holds still. The bin tab's breathing decode is
+   switched off in useBreathingDecode, the pinned bar's slide in PinnedBar. */
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in,
+  .animate-pulse-soft {
+    animation: none;
+  }
+}
+
 /* ===== Streamdown / Prose Overrides ===== */
 
 .prose {
@@ -96,7 +123,7 @@ body {
 }
 
 .prose h1 {
-  font-family: var(--font-family-display);
+  font-family: var(--font-display);
   font-size: 1.5rem;
   font-weight: 500;
   letter-spacing: -0.01em;
@@ -105,7 +132,7 @@ body {
 }
 
 .prose h2 {
-  font-family: var(--font-family-display);
+  font-family: var(--font-display);
   font-size: 1.1rem;
   font-weight: 500;
   letter-spacing: -0.01em;
@@ -117,7 +144,7 @@ body {
 }
 
 .prose h3 {
-  font-family: var(--font-family-display);
+  font-family: var(--font-display);
   font-size: 0.85rem;
   font-weight: 400;
   letter-spacing: 0.04em;
@@ -140,8 +167,20 @@ body {
   margin-bottom: 0.35rem;
 }
 
-.prose p strong {
-  font-family: var(--font-family-display);
+/* Running text stops at about 80 Latin characters (40 Chinese) a line. The
+   full column is some 120, too long to find the next line easily. Titles,
+   rules and images keep the full width; a work's images are paragraphs too,
+   hence :has(). */
+.prose p:not(:has(img)),
+.prose li {
+  max-width: 35rem;
+}
+
+/* The field labels ("Year", "Type", …). Streamdown renders Markdown bold as
+   span[data-streamdown="strong"], not <strong>. */
+.prose p strong,
+.prose p [data-streamdown="strong"] {
+  font-family: var(--font-display);
   font-size: 0.78rem;
   font-weight: 400;
   letter-spacing: 0.02em;
@@ -178,7 +217,7 @@ body {
 }
 
 .prose code {
-  font-family: var(--font-family-display);
+  font-family: var(--font-display);
   font-size: 0.82rem;
   background: var(--code-bg);
   padding: 0.15em 0.4em;
@@ -187,36 +226,33 @@ body {
 
 /* ===== JSON Syntax Highlights ===== */
 
-.json-key  { color: #8B5CF6; }
-.json-str  { color: #059669; }
-.json-num  { color: #D97706; }
-.json-bool { color: #DC2626; }
-.json-null { color: #9E9E9E; }
+/* Light-theme hues are dark enough for 4.5:1 on --bg and --bg-elevated. */
+.json-key  { color: #7C3AED; }
+.json-str  { color: #047857; }
+.json-num  { color: #B45309; }
+.json-bool { color: #B91C1C; }
+.json-null { color: var(--text-tertiary); }
 
 [data-theme="dark"] .json-key  { color: #A78BFA; }
 [data-theme="dark"] .json-str  { color: #34D399; }
 [data-theme="dark"] .json-num  { color: #FBBF24; }
 [data-theme="dark"] .json-bool { color: #F87171; }
-[data-theme="dark"] .json-null { color: #6B7280; }
 
 /* ===== Markdown Syntax Highlights ===== */
 
-.md-heading      { color: #8B5CF6; }
+.md-heading      { color: #7C3AED; }
 .md-bold         { color: #1A1A1A; }
-.md-hr           { color: #9E9E9E; }
-.md-meta-key     { color: #D97706; }
-.md-meta-val     { color: #059669; }
-.md-link-bracket { color: #9E9E9E; }
+.md-hr           { color: var(--text-tertiary); }
+.md-meta-key     { color: #B45309; }
+.md-meta-val     { color: #047857; }
+.md-link-bracket { color: var(--text-tertiary); }
 .md-link-text    { color: #0046FF; }
-.md-link-url     { color: #059669; }
-.md-comment      { color: #9E9E9E; font-style: italic; }
+.md-link-url     { color: #047857; }
+.md-comment      { color: var(--text-tertiary); font-style: italic; }
 
 [data-theme="dark"] .md-heading      { color: #A78BFA; }
 [data-theme="dark"] .md-bold         { color: #E8E6E1; }
-[data-theme="dark"] .md-hr           { color: #6B7280; }
 [data-theme="dark"] .md-meta-key     { color: #FBBF24; }
 [data-theme="dark"] .md-meta-val     { color: #34D399; }
-[data-theme="dark"] .md-link-bracket { color: #6B7280; }
 [data-theme="dark"] .md-link-text    { color: #4D7FFF; }
 [data-theme="dark"] .md-link-url     { color: #34D399; }
-[data-theme="dark"] .md-comment      { color: #6B7280; font-style: italic; }

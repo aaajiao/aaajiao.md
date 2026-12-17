@@ -3,6 +3,7 @@ import { prepareWithSegments } from '@chenglou/pretext'
 import type { FieldRegion } from '../lib/byteOffsetMap'
 import { findRegion } from '../lib/byteOffsetMap'
 import { useContainerWidth } from '../hooks/useContainerWidth'
+import { PINNED_BAR_HEIGHT } from '../lib/layout'
 import type { BreathingState } from '../hooks/useBreathingDecode'
 
 interface BitGridProps {
@@ -44,6 +45,11 @@ interface OverlayCard {
 // bitmap that would cover the site header and tab buttons, so it goes below.
 const CARD_FLIP_BELOW = 190
 
+// Further down the page the bar pinned to the top of the viewport would cover
+// the card instead. A field needs this much room under the bar for the card
+// to fit above it: the tallest card (about 200px on a phone) and its gap.
+const CARD_ROOM_ABOVE = 220
+
 // A tap is followed by emulated mouse events. React registers touch listeners
 // as passive, so they can't be cancelled; the mouse handlers skip them instead.
 const TOUCH_GHOST_MS = 700
@@ -68,6 +74,8 @@ export function BitGrid({ bytes, regions, theme, breathingState, onInteractionCh
   const [flowRect, setFlowRect] = useState<{ top: number; height: number } | null>(null)
   const touchRef = useRef<{ x: number; y: number; moved: boolean } | null>(null)
   const lastTouchRef = useRef(0)
+  // Where the bitmap's top edge sits in the viewport, kept current on scroll
+  const viewportTopRef = useRef(0)
 
   const targetPixelSize = containerWidth >= 640 ? 3 : 2
   const columnsPerRow =
@@ -117,8 +125,11 @@ export function BitGrid({ bytes, regions, theme, breathingState, onInteractionCh
       const el = containerRef.current
       if (!el) return
       const rect = el.getBoundingClientRect()
+      viewportTopRef.current = rect.top
       const ps = rect.width / columnsPerRow
-      const viewTop = Math.max(0, -rect.top)
+      // Rows under the pinned bar are not visible. The bar shows exactly
+      // when the bitmap's top edge is above its lower edge.
+      const viewTop = Math.max(0, PINNED_BAR_HEIGHT - rect.top)
       const viewBottom = Math.min(rect.height, window.innerHeight - rect.top)
       if (viewBottom <= viewTop) return
       const startByte = Math.floor((Math.floor(viewTop / ps) * columnsPerRow) / 8)
@@ -335,7 +346,8 @@ export function BitGrid({ bytes, regions, theme, breathingState, onInteractionCh
       belowY = flowRect ? flowRect.top + flowRect.height : posY + pixelSize
     }
 
-    const below = posY < CARD_FLIP_BELOW
+    const below =
+      posY < CARD_FLIP_BELOW || viewportTopRef.current + posY < PINNED_BAR_HEIGHT + CARD_ROOM_ABOVE
     const margin = 140
     return {
       path: `works${region.path}`,

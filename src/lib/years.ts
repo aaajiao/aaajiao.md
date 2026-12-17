@@ -1,10 +1,8 @@
 import { slugFromUrl } from '../../shared/slug'
+import { endYear } from '../../shared/years'
 import type { Work } from '../../shared/types'
 
-/** Works carry `"2024"` or `"2018-2021"`; the archive is ordered by the end year. */
-export function endYear(year: string): number {
-  return parseInt(year.split('-').pop()!) || 0
-}
+export { endYear }
 
 export interface YearIndex {
   /** End years that have works, in the order the works are listed */

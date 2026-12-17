@@ -10,7 +10,7 @@ This site is the canonical works archive plus a portable agent skill. The same U
 - [All works (JSON)](https://aaajiao.md/api/works): default `Accept: application/json`
 - [All works (Markdown)](https://aaajiao.md/api/works): use `Accept: text/markdown`
 - [Single work](https://aaajiao.md/api/works/guard-i): pattern is `/api/works/{slug}` where slug is the last segment of the work URL, lowercased
-- Filters: append `?year=2024` or `?type=Installation` to `/api/works`
+- Filters: append `?year=2024` (works finished that year; a work of `2023-2024` counts for 2024 only) or `?type=Installation` to `/api/works`
 
 ## Agent skill
 

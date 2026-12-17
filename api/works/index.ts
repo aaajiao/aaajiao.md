@@ -2,6 +2,7 @@ import type { ApiRequest, ApiResponse } from '../../shared/http.js'
 import type { Work } from '../../shared/types.js'
 import { fetchWorks } from '../../shared/fetchWorks.js'
 import { sendNegotiated, handleOptions } from '../../shared/respond.js'
+import { endYear } from '../../shared/years.js'
 
 export default async function handler(req: ApiRequest, res: ApiResponse) {
   if (handleOptions(req, res)) return
@@ -11,9 +12,11 @@ export default async function handler(req: ApiRequest, res: ApiResponse) {
 
     // Filter by query params (Vercel gives string | string[] for repeated params)
     const { year, type } = req.query
+    // By the year a work was finished, as the site groups the archive: a
+    // work of "2017-2019" is in 2019 only
     if (year) {
-      const y = Array.isArray(year) ? year[0] : year
-      works = works.filter((w) => w.year.includes(y))
+      const y = Number(Array.isArray(year) ? year[0] : year)
+      works = works.filter((w) => endYear(w.year) === y)
     }
     if (type) {
       const t = (Array.isArray(type) ? type[0] : type).toLowerCase()

@@ -71,7 +71,7 @@ curl https://aaajiao.md/api
 # All works (JSON, default)
 curl https://aaajiao.md/api/works
 
-# Filter by year or type
+# Filter by year (the year a work was finished) or type
 curl "https://aaajiao.md/api/works?year=2024"
 curl "https://aaajiao.md/api/works?type=Installation"
 

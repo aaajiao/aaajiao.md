@@ -1,12 +1,10 @@
-import { useEffect, useLayoutEffect, useRef } from 'react'
-import { Streamdown } from 'streamdown/core'
+import { Fragment, useEffect, useLayoutEffect, useRef } from 'react'
 import { useChunkedWorks } from '../hooks/useChunkedWorks'
-import { headerMarkdown } from '../lib/jsonToMarkdown'
 import { scrollToAndHold } from '../lib/scrollHold'
-import { COMPONENTS, LINK_SAFETY } from '../lib/streamdown'
 import { resolveYear, yearAnchorId } from '../lib/years'
 import type { YearIndex } from '../lib/years'
 import { WorkLayered } from './WorkLayered'
+import { YearHeading } from './YearHeading'
 import type { Work } from '../../shared/types'
 
 interface PortfolioProps {
@@ -44,20 +42,22 @@ export function Portfolio({ works, showJson, yearIndex, jumpYear, jumpSeq }: Por
   return (
     <div>
       <div className="prose max-w-none">
-        <Streamdown mode="static" linkSafety={LINK_SAFETY} components={COMPONENTS}>{headerMarkdown()}</Streamdown>
         {chunks.map((chunk, i) => (
           <div
             key={i}
             className={animateLatest && i === latestChunkIndex && i > 0 ? 'animate-fade-in' : ''}
           >
-            {chunk.map((work) => (
-              <WorkLayered
-                key={work.url}
-                work={work}
-                showJson={showJson}
-                anchorYear={yearIndex.anchorByUrl.get(work.url)}
-              />
-            ))}
+            {chunk.map((work) => {
+              const year = yearIndex.anchorByUrl.get(work.url)
+              return (
+                <Fragment key={work.url}>
+                  {year !== undefined && (
+                    <YearHeading year={year} count={yearIndex.counts.get(year) ?? 0} first={year === yearIndex.years[0]} />
+                  )}
+                  <WorkLayered work={work} showJson={showJson} />
+                </Fragment>
+              )
+            })}
           </div>
         ))}
       </div>

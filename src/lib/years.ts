@@ -12,6 +12,8 @@ export interface YearIndex {
   firstIndex: Map<number, number>
   /** The first work of each year, by its `url`, for marking the jump targets */
   anchorByUrl: Map<string, number>
+  /** How many works each year has */
+  counts: Map<number, number>
 }
 
 /** `works` must already be sorted newest first. */
@@ -19,14 +21,17 @@ export function buildYearIndex(works: Work[]): YearIndex {
   const years: number[] = []
   const firstIndex = new Map<number, number>()
   const anchorByUrl = new Map<string, number>()
+  const counts = new Map<number, number>()
   works.forEach((work, i) => {
     const year = endYear(work.year)
-    if (year === 0 || firstIndex.has(year)) return
+    if (year === 0) return
+    counts.set(year, (counts.get(year) ?? 0) + 1)
+    if (firstIndex.has(year)) return
     years.push(year)
     firstIndex.set(year, i)
     anchorByUrl.set(work.url, year)
   })
-  return { years, firstIndex, anchorByUrl }
+  return { years, firstIndex, anchorByUrl, counts }
 }
 
 /**

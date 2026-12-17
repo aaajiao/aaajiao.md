@@ -143,6 +143,21 @@ body {
   color: var(--text-primary);
 }
 
+/* The heading that starts each year (YearHeading): the year in the display
+   face, between the wordmark and a work title in size. It sits inside
+   .prose, so it undoes the work-title rule above. */
+.prose .year-heading h2 {
+  font-family: var(--font-display);
+  font-size: 1.75rem;
+  font-weight: 500;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  color: var(--text-primary);
+}
+
 .prose h3 {
   font-family: var(--font-display);
   font-size: 0.85rem;

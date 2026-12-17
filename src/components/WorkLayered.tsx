@@ -3,25 +3,18 @@ import { Streamdown } from 'streamdown/core'
 import { workToMarkdown } from '../lib/jsonToMarkdown'
 import { highlightJson } from '../lib/jsonHighlight'
 import { COMPONENTS, LINK_SAFETY } from '../lib/streamdown'
-import { yearAnchorId } from '../lib/years'
 import type { Work } from '../../shared/types'
 
 interface WorkLayeredProps {
   work: Work
   showJson: boolean
-  /** Set on the first work of a year: it becomes the `#2019` jump target */
-  anchorYear?: number
 }
 
-export const WorkLayered = memo(function WorkLayered({ work, showJson, anchorYear }: WorkLayeredProps) {
+export const WorkLayered = memo(function WorkLayered({ work, showJson }: WorkLayeredProps) {
   const jsonHtml = useMemo(() => showJson ? highlightJson(work) : '', [work, showJson])
 
   return (
-    <div
-      className="relative"
-      id={anchorYear === undefined ? undefined : yearAnchorId(anchorYear)}
-      data-year-anchor={anchorYear}
-    >
+    <div className="relative">
       {showJson && (
         <div className="absolute inset-0 overflow-hidden z-0 opacity-[0.22] pointer-events-none" aria-hidden="true">
           <pre

@@ -3,7 +3,7 @@ import { yearAnchorId } from '../lib/years'
 interface YearHeadingProps {
   year: number
   count: number
-  /** The newest year, right under the year chart, needs less room above it */
+  /** The newest year, right under the year index, needs less room above it */
   first: boolean
 }
 

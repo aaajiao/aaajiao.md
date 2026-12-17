@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Portfolio } from './Portfolio'
-import { YearChart } from './YearChart'
+import { YearContents } from './YearContents'
 import type { Route } from '../lib/route'
 import type { YearIndex } from '../lib/years'
 import type { Work } from '../../shared/types'
@@ -66,7 +66,7 @@ export function MdTab({ works, yearIndex, jumpYear, jumpWork, jumpSeq, jumping, 
             </button>
           </div>
         </div>
-        <YearChart yearIndex={yearIndex} jumping={jumping} onNavigate={onNavigate} />
+        <YearContents yearIndex={yearIndex} jumping={jumping} onNavigate={onNavigate} />
       </div>
       <Portfolio works={works} showJson={showJson} yearIndex={yearIndex} jumpYear={jumpYear} jumpWork={jumpWork} jumpSeq={jumpSeq} />
     </div>

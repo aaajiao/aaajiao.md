@@ -2,7 +2,7 @@ import { memo, useMemo } from 'react'
 import { Streamdown } from 'streamdown/core'
 import { workToMarkdown } from '../lib/jsonToMarkdown'
 import { highlightJson } from '../lib/jsonHighlight'
-import { LINK_SAFETY } from '../lib/streamdown'
+import { COMPONENTS, LINK_SAFETY } from '../lib/streamdown'
 import type { Work } from '../../shared/types'
 
 interface WorkLayeredProps {
@@ -24,7 +24,7 @@ export const WorkLayered = memo(function WorkLayered({ work, showJson }: WorkLay
         </div>
       )}
       <div className="relative z-[1] mix-blend-multiply dark:mix-blend-screen">
-        <Streamdown mode="static" linkSafety={LINK_SAFETY}>
+        <Streamdown mode="static" linkSafety={LINK_SAFETY} components={COMPONENTS}>
           {workToMarkdown(work)}
         </Streamdown>
       </div>

@@ -64,6 +64,13 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* A keyboard focus ring in the text colour. The browser default follows each
+   control's own colour, which is the faint tertiary grey on most buttons. */
+:focus-visible {
+  outline: 2px solid var(--text-primary);
+  outline-offset: 2px;
+}
+
 /* ===== Animations ===== */
 
 @keyframes pulse {

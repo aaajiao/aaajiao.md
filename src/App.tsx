@@ -32,10 +32,12 @@ export default function App() {
   const { route, seq, pending, navigate, noteYear } = useRoute()
   const activeTab = route.tab
   const yearIndex = useMemo(() => buildYearIndex(works), [works])
-  const currentYear = useCurrentYear(activeTab === '.md' && works.length > 0, noteYear)
 
   // A work the archive has; any other `#word` is the `.md` view from the top
   const jumpWork = route.work != null && yearIndex.bySlug.has(route.work) ? route.work : null
+  const workIndex = jumpWork !== null ? yearIndex.bySlug.get(jumpWork) : undefined
+  const workYear = workIndex !== undefined ? endYear(works[workIndex].year) : null
+  const currentYear = useCurrentYear(activeTab === '.md' && works.length > 0, (year) => noteYear(year, workYear))
 
   // Every navigation without a year or a work starts its view from the top.
   // Those two are scrolled to by Portfolio, once their works are rendered.

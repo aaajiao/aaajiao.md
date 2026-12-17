@@ -63,20 +63,14 @@ export function useRoute() {
 
   /**
    * Record the year being read in the URL without navigating anywhere. After
-   * a jump to a work its fragment stays until the reader leaves its year. A
-   * work's route that came from the URL has no year yet: the first year
-   * reported after its jump is the work's own.
+   * a jump to a work its fragment stays until the reader leaves the work's
+   * year, which the caller passes as `workYear` (a work's route that came
+   * from the URL does not carry its year).
    */
-  const noteYear = useCallback((year: number | null) => {
+  const noteYear = useCallback((year: number | null, workYear: number | null = null) => {
     const current = routeRef.current
     if (current.tab !== '.md') return
-    if (current.work) {
-      if (current.year === null) {
-        routeRef.current = { ...current, year }
-        return
-      }
-      if (current.year === year) return
-    }
+    if (current.work && (current.year ?? workYear) === year) return
     routeRef.current = { tab: '.md', year }
     writeRoute(routeRef.current, false)
     hashRef.current = window.location.hash

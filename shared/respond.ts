@@ -1,4 +1,4 @@
-import type { VercelRequest, VercelResponse } from '@vercel/node'
+import type { ApiRequest, ApiResponse } from './http.js'
 import type { Work } from './types.js'
 import type { Format } from './negotiate.js'
 import { negotiateFormat } from './negotiate.js'
@@ -12,7 +12,7 @@ const CONTENT_SIGNAL = 'ai-input=yes, ai-train=yes, search=yes'
 
 // Short-circuits CORS preflight requests. Call first in every handler;
 // returns true if the request was an OPTIONS preflight (already responded to).
-export function handleOptions(req: VercelRequest, res: VercelResponse): boolean {
+export function handleOptions(req: ApiRequest, res: ApiResponse): boolean {
   if (req.method !== 'OPTIONS') return false
   res.setHeader('Access-Control-Allow-Origin', '*')
   res.setHeader('Access-Control-Allow-Methods', 'GET, HEAD, OPTIONS')
@@ -21,7 +21,7 @@ export function handleOptions(req: VercelRequest, res: VercelResponse): boolean 
   return true
 }
 
-function setCommonHeaders(res: VercelResponse) {
+function setCommonHeaders(res: ApiResponse) {
   res.setHeader('Access-Control-Allow-Origin', '*')
   res.setHeader('Cache-Control', 's-maxage=300, stale-while-revalidate=600')
   res.setHeader('Content-Signal', CONTENT_SIGNAL)
@@ -36,7 +36,7 @@ function toMarkdown(data: Work | Work[]): string {
 }
 
 interface SendOptions {
-  res: VercelResponse
+  res: ApiResponse
   acceptHeader: string | null | undefined
   data: Work | Work[]
 }

@@ -1,4 +1,4 @@
-import type { VercelRequest, VercelResponse } from '@vercel/node'
+import type { ApiRequest, ApiResponse } from '../shared/http.js'
 import { createHash } from 'node:crypto'
 import { handleOptions } from '../shared/respond.js'
 
@@ -56,7 +56,7 @@ async function getSkillMeta(): Promise<CacheEntry> {
   return cache
 }
 
-export default async function handler(req: VercelRequest, res: VercelResponse) {
+export default async function handler(req: ApiRequest, res: ApiResponse) {
   if (handleOptions(req, res)) return
 
   res.setHeader('Access-Control-Allow-Origin', '*')

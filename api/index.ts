@@ -1,9 +1,9 @@
-import type { VercelRequest, VercelResponse } from '@vercel/node'
+import type { ApiRequest, ApiResponse } from '../shared/http.js'
 import { handleOptions } from '../shared/respond.js'
 
 if (process.env.VERCEL === '1') console.info(`[runtime] node=${process.version}`)
 
-export default function handler(req: VercelRequest, res: VercelResponse) {
+export default function handler(req: ApiRequest, res: ApiResponse) {
   if (handleOptions(req, res)) return
 
   res.setHeader('Content-Type', 'application/json')

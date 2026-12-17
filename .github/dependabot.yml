@@ -21,7 +21,8 @@ updates:
       # Pinned on purpose: releases after 0.0.6 change how the bin tab's
       # breathing decode is segmented (see the Pretext gotcha in CLAUDE.md).
       - dependency-name: "@chenglou/pretext"
-      # Types only, pinned for TypeScript 7, and published as a new major
-      # every few days.
-      - dependency-name: "@vercel/node"
-      - dependency-name: "@vercel/build-utils"
+      # The Node types follow the Node.js baseline in package.json's
+      # `engines`, so a new major waits for a runtime upgrade.
+      - dependency-name: "@types/node"
+        update-types:
+          - "version-update:semver-major"

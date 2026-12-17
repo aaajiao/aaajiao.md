@@ -1,9 +1,9 @@
-import type { VercelRequest, VercelResponse } from '@vercel/node'
+import type { ApiRequest, ApiResponse } from '../../shared/http.js'
 import type { Work } from '../../shared/types.js'
 import { fetchWorks } from '../../shared/fetchWorks.js'
 import { sendNegotiated, handleOptions } from '../../shared/respond.js'
 
-export default async function handler(req: VercelRequest, res: VercelResponse) {
+export default async function handler(req: ApiRequest, res: ApiResponse) {
   if (handleOptions(req, res)) return
 
   try {

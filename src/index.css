@@ -46,8 +46,10 @@
   --color-accent-hover: var(--accent-hover);
   --color-code: var(--code-bg);
 
-  --font-family-display: 'DM Mono', ui-monospace, monospace;
-  --font-family-body: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
+  /* Tailwind's font utilities come from --font-*: these two give the
+     `font-display` and `font-body` classes. */
+  --font-display: 'DM Mono', ui-monospace, monospace;
+  --font-body: 'IBM Plex Sans', system-ui, -apple-system, sans-serif;
 
   --animate-pulse-soft: pulse 2s ease-in-out infinite;
   --animate-fade-in: fadeSlideIn 0.4s ease-out both;
@@ -72,7 +74,7 @@ select {
 }
 
 body {
-  font-family: var(--font-family-body);
+  font-family: var(--font-body);
   background-color: var(--bg);
   color: var(--text-primary);
   -webkit-font-smoothing: antialiased;
@@ -121,7 +123,7 @@ body {
 }
 
 .prose h1 {
-  font-family: var(--font-family-display);
+  font-family: var(--font-display);
   font-size: 1.5rem;
   font-weight: 500;
   letter-spacing: -0.01em;
@@ -130,7 +132,7 @@ body {
 }
 
 .prose h2 {
-  font-family: var(--font-family-display);
+  font-family: var(--font-display);
   font-size: 1.1rem;
   font-weight: 500;
   letter-spacing: -0.01em;
@@ -142,7 +144,7 @@ body {
 }
 
 .prose h3 {
-  font-family: var(--font-family-display);
+  font-family: var(--font-display);
   font-size: 0.85rem;
   font-weight: 400;
   letter-spacing: 0.04em;
@@ -174,8 +176,11 @@ body {
   max-width: 35rem;
 }
 
-.prose p strong {
-  font-family: var(--font-family-display);
+/* The field labels ("Year", "Type", …). Streamdown renders Markdown bold as
+   span[data-streamdown="strong"], not <strong>. */
+.prose p strong,
+.prose p [data-streamdown="strong"] {
+  font-family: var(--font-display);
   font-size: 0.78rem;
   font-weight: 400;
   letter-spacing: 0.02em;
@@ -212,7 +217,7 @@ body {
 }
 
 .prose code {
-  font-family: var(--font-family-display);
+  font-family: var(--font-display);
   font-size: 0.82rem;
   background: var(--code-bg);
   padding: 0.15em 0.4em;

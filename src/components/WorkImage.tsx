@@ -1,9 +1,32 @@
 import { createContext, useContext, useState } from 'react'
 import type { ReactNode } from 'react'
 import { downloadImage } from '../lib/downloadImage'
+import { PINNED_BAR_HEIGHT } from '../lib/layout'
 
 // True inside ImageLink, which supplies the image's wrapper itself.
 const InImageLink = createContext(false)
+
+// After a jump to a year, the images above the viewport load as the reader
+// scrolls back up, and each one grows from its placeholder to its real
+// height. Browsers with scroll anchoring keep the page still through that.
+// Safari before 27 has none and the text would jump down by every image, so
+// there the page is scrolled by the same amount, in the frame the image grows.
+const heights = new WeakMap<Element, number>()
+const growthObserver =
+  typeof ResizeObserver !== 'undefined' && typeof CSS !== 'undefined' && !CSS.supports('overflow-anchor', 'auto')
+    ? new ResizeObserver((entries) => {
+        let shift = 0
+        for (const entry of entries) {
+          const height = entry.borderBoxSize?.[0]?.blockSize ?? entry.contentRect.height
+          const before = heights.get(entry.target)
+          heights.set(entry.target, height)
+          if (before === undefined || before === height) continue
+          // Only an image that ended above what the reader can see
+          if (entry.target.getBoundingClientRect().top + before <= PINNED_BAR_HEIGHT) shift += height - before
+        }
+        if (shift !== 0) window.scrollBy(0, shift)
+      })
+    : null
 
 /**
  * A plain lazy-loaded image. Until it has loaded it has no height of its own,
@@ -26,7 +49,10 @@ export function LazyImage({ src, alt }: { src?: string; alt?: string }) {
       onLoad={settle}
       onError={settle}
       ref={(el) => {
-        if (el?.complete && el.naturalWidth > 0) settle()
+        if (!el) return
+        if (el.complete && el.naturalWidth > 0) settle()
+        growthObserver?.observe(el)
+        return () => growthObserver?.unobserve(el)
       }}
     />
   )

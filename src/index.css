@@ -54,6 +54,18 @@
 
 html {
   transition: background-color 0.3s ease, color 0.3s ease;
+  /* Room for the pinned bar: jumps to a year and keyboard focus land below
+     it. Matches SCROLL_OFFSET in src/lib/layout.ts. */
+  scroll-padding-top: 4rem;
+}
+
+/* The year select's native list follows the site theme, not the system's. */
+select {
+  color-scheme: light;
+}
+
+[data-theme="dark"] select {
+  color-scheme: dark;
 }
 
 body {

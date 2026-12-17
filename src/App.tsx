@@ -3,6 +3,7 @@ import type { Work } from './lib/jsonToMarkdown'
 import { jsonToMarkdown } from './lib/jsonToMarkdown'
 import { MdTab } from './components/MdTab'
 import { SiteHeader } from './components/SiteHeader'
+import type { TabId } from './components/SiteHeader'
 import { useTheme } from './hooks/useTheme'
 
 const CurlTab = lazy(() => import('./components/CurlTab').then((m) => ({ default: m.CurlTab })))
@@ -24,7 +25,8 @@ export default function App() {
   const [works, setWorks] = useState<Work[]>([])
   const [loading, setLoading] = useState(true)
   const [error, setError] = useState<string | null>(null)
-  const [activeTab, setActiveTab] = useState<'.md' | 'curl' | 'bin' | 'skill'>('.md')
+  const [activeTab, setActiveTab] = useState<TabId>('.md')
+  const [attempt, setAttempt] = useState(0)
   const { theme, toggleTheme } = useTheme()
 
   useEffect(() => {
@@ -45,7 +47,13 @@ export default function App() {
         setError(err.message)
         setLoading(false)
       })
-  }, [])
+  }, [attempt])
+
+  const retry = () => {
+    setError(null)
+    setLoading(true)
+    setAttempt((n) => n + 1)
+  }
 
   if (loading) {
     return (
@@ -57,8 +65,14 @@ export default function App() {
 
   if (error) {
     return (
-      <div className="flex flex-col items-center justify-center min-h-screen bg-surface font-display text-[#D44] text-[0.9rem]">
-        Error: {error}
+      <div className="flex flex-col items-center justify-center gap-4 min-h-screen bg-surface font-display text-[0.9rem]">
+        <p className="text-[#D44]" role="alert">Error: {error}</p>
+        <button
+          className="text-[0.75rem] tracking-[0.04em] px-[0.7rem] py-[0.4rem] border border-border rounded-sm bg-transparent text-muted cursor-pointer transition-colors duration-200 hover:text-foreground hover:border-foreground"
+          onClick={retry}
+        >
+          retry
+        </button>
       </div>
     )
   }
@@ -72,12 +86,14 @@ export default function App() {
           activeTab={activeTab}
           onTabChange={setActiveTab}
         />
-        {activeTab === '.md' && <MdTab works={works} onDownload={() => downloadMarkdown(works)} />}
-        <Suspense fallback={<div className="font-display text-[0.75rem] text-subtle">&hellip;</div>}>
-          {activeTab === 'curl' && <CurlTab works={works} />}
-          {activeTab === 'bin' && <BinTab works={works} theme={theme} />}
-          {activeTab === 'skill' && <SkillTab />}
-        </Suspense>
+        <main>
+          {activeTab === '.md' && <MdTab works={works} onDownload={() => downloadMarkdown(works)} />}
+          <Suspense fallback={<div className="font-display text-[0.75rem] text-subtle">&hellip;</div>}>
+            {activeTab === 'curl' && <CurlTab works={works} />}
+            {activeTab === 'bin' && <BinTab works={works} theme={theme} />}
+            {activeTab === 'skill' && <SkillTab />}
+          </Suspense>
+        </main>
       </div>
     </div>
   )

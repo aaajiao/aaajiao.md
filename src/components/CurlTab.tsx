@@ -133,12 +133,12 @@ export function CurlTab({ works }: CurlTabProps) {
               </button>
             </div>
             {ep.acceptHeader === 'application/octet-stream' ? (
-              <pre className="font-display text-[0.72rem] leading-[1.5] text-muted px-[0.9rem] py-[0.8rem] m-0 max-h-80 overflow-y-auto whitespace-pre-wrap break-all">
+              <pre className="font-display text-[0.72rem] leading-[1.5] text-muted px-[0.9rem] py-[0.8rem] m-0 max-h-80 overflow-y-auto whitespace-pre-wrap wrap-anywhere">
                 {responses[key] ?? '// loading...'}
               </pre>
             ) : (
               <pre
-                className="font-display text-[0.72rem] leading-[1.5] text-muted px-[0.9rem] py-[0.8rem] m-0 max-h-80 overflow-y-auto whitespace-pre-wrap break-all"
+                className="font-display text-[0.72rem] leading-[1.5] text-muted px-[0.9rem] py-[0.8rem] m-0 max-h-80 overflow-y-auto whitespace-pre-wrap wrap-anywhere"
                 dangerouslySetInnerHTML={{ __html: responses[key] ?? '// loading...' }}
               />
             )}

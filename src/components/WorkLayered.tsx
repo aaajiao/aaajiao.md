@@ -1,5 +1,5 @@
 import { memo, useMemo } from 'react'
-import { Streamdown } from 'streamdown'
+import { Streamdown } from 'streamdown/core'
 import { workToMarkdown } from '../lib/jsonToMarkdown'
 import { highlightJson } from '../lib/jsonHighlight'
 import { LINK_SAFETY } from '../lib/streamdown'

@@ -37,7 +37,17 @@ interface OverlayCard {
   byteIndex: number
   region: FieldRegion
   displayValue: string
+  below: boolean
 }
+
+// The card sits above its field. Within this many pixels of the top of the
+// bitmap that would cover the site header and tab buttons, so it goes below.
+const CARD_FLIP_BELOW = 190
+
+// A tap is followed by emulated mouse events. React registers touch listeners
+// as passive, so they can't be cancelled; the mouse handlers skip them instead.
+const TOUCH_GHOST_MS = 700
+const TOUCH_MOVE_TOLERANCE = 10
 
 export function BitGrid({ bytes, regions, theme, breathingState, onInteractionChange, onVisibleRangeChange }: BitGridProps) {
   const [containerRef, containerWidth] = useContainerWidth()
@@ -54,6 +64,10 @@ export function BitGrid({ bytes, regions, theme, breathingState, onInteractionCh
 
   const [hoverState, setHoverState] = useState<InteractionState | null>(null)
   const [lockState, setLockState] = useState<InteractionState | null>(null)
+  // Where the breathing flow canvas sits, so its card can be placed below it
+  const [flowRect, setFlowRect] = useState<{ top: number; height: number } | null>(null)
+  const touchRef = useRef<{ x: number; y: number; moved: boolean } | null>(null)
+  const lastTouchRef = useRef(0)
 
   const targetPixelSize = containerWidth >= 640 ? 3 : 2
   const columnsPerRow =
@@ -274,6 +288,11 @@ export function BitGrid({ bytes, regions, theme, breathingState, onInteractionCh
     canvas.style.width = `${containerWidth}px`
     canvas.style.height = `${contentHeight}px`
     canvas.style.opacity = '1'
+    setFlowRect((prev) =>
+      prev && prev.top === canvasTopCss && prev.height === contentHeight
+        ? prev
+        : { top: canvasTopCss, height: contentHeight },
+    )
 
     const ctx = canvas.getContext('2d')!
     ctx.setTransform(1, 0, 0, 1, 0, 0)
@@ -298,7 +317,7 @@ export function BitGrid({ bytes, regions, theme, breathingState, onInteractionCh
     const byteIndex = active?.byteIndex ?? region.start
     const displayValue = region.value.length > 80 ? region.value.slice(0, 77) + '...' : region.value
 
-    let posX: number, posY: number
+    let posX: number, posY: number, belowY: number
     if (active) {
       // Derive from the byte offset + CURRENT layout so the tooltip tracks the
       // highlight rectangle when the container resizes (both recompute together).
@@ -307,22 +326,25 @@ export function BitGrid({ bytes, regions, theme, breathingState, onInteractionCh
       const row = Math.floor(bit / columnsPerRow)
       posX = col * pixelSize + pixelSize / 2
       posY = row * pixelSize
+      belowY = posY + pixelSize + 6
     } else {
       const startBit = region.start * 8
       const startRow = Math.floor(startBit / columnsPerRow)
       posX = containerWidth / 2
       posY = startRow * pixelSize
+      belowY = flowRect ? flowRect.top + flowRect.height : posY + pixelSize
     }
 
+    const below = posY < CARD_FLIP_BELOW
     const margin = 140
     return {
       path: `works${region.path}`,
       left: Math.max(margin, Math.min(posX, containerWidth - margin)),
-      top: posY - 8,
+      top: below ? belowY + 8 : posY - 8,
       opacity: active ? 1 : breathing?.progress ?? 0,
-      locked: !!lockState, byteIndex, region, displayValue,
+      locked: !!lockState, byteIndex, region, displayValue, below,
     }
-  }, [hoverState, lockState, breathingState, containerWidth, columnsPerRow, pixelSize])
+  }, [hoverState, lockState, breathingState, flowRect, containerWidth, columnsPerRow, pixelSize])
 
   // Decode rows for card
   const decodeRows = useMemo(() => {
@@ -367,6 +389,7 @@ export function BitGrid({ bytes, regions, theme, breathingState, onInteractionCh
 
   const handleMouseMove = useCallback((e: React.MouseEvent<HTMLDivElement>) => {
     if (lockState) return
+    if (Date.now() - lastTouchRef.current < TOUCH_GHOST_MS) return
     cancelAnimationFrame(rafRef.current)
     const rect = e.currentTarget.getBoundingClientRect()
     const { clientX, clientY } = e
@@ -379,19 +402,44 @@ export function BitGrid({ bytes, regions, theme, breathingState, onInteractionCh
   }, [lockState])
 
   const handleClick = useCallback((e: React.MouseEvent<HTMLDivElement>) => {
+    if (Date.now() - lastTouchRef.current < TOUCH_GHOST_MS) return
     if (lockState) { setLockState(null); setHoverState(null); return }
     const rect = e.currentTarget.getBoundingClientRect()
     const hit = hitTest(e.clientX, e.clientY, rect)
     if (hit) setLockState(hit)
   }, [hitTest, lockState])
 
+  // Touch: a tap locks or unlocks a field, a swipe scrolls the page and
+  // leaves the lock alone. The decision waits for touchend so the two can be
+  // told apart.
   const handleTouchStart = useCallback((e: React.TouchEvent<HTMLDivElement>) => {
-    const touch = e.touches[0]; if (!touch) return
-    const rect = e.currentTarget.getBoundingClientRect()
-    const hit = hitTest(touch.clientX, touch.clientY, rect)
+    const touch = e.touches.length === 1 ? e.touches[0] : null
+    touchRef.current = touch ? { x: touch.clientX, y: touch.clientY, moved: false } : null
+  }, [])
+
+  const handleTouchMove = useCallback((e: React.TouchEvent<HTMLDivElement>) => {
+    const start = touchRef.current; const touch = e.touches[0]
+    if (!start || !touch) return
+    if (
+      Math.abs(touch.clientX - start.x) > TOUCH_MOVE_TOLERANCE ||
+      Math.abs(touch.clientY - start.y) > TOUCH_MOVE_TOLERANCE
+    ) start.moved = true
+  }, [])
+
+  const handleTouchEnd = useCallback((e: React.TouchEvent<HTMLDivElement>) => {
+    const start = touchRef.current
+    touchRef.current = null
+    lastTouchRef.current = Date.now()
+    if (!start || start.moved) return
     if (lockState) { setLockState(null); setHoverState(null); return }
-    if (hit) { e.preventDefault(); setLockState(hit) }
+    const hit = hitTest(start.x, start.y, e.currentTarget.getBoundingClientRect())
+    if (hit) setLockState(hit)
   }, [hitTest, lockState])
+
+  const handleTouchCancel = useCallback(() => {
+    touchRef.current = null
+    lastTouchRef.current = Date.now()
+  }, [])
 
   useEffect(() => {
     if (!lockState) return
@@ -408,16 +456,24 @@ export function BitGrid({ bytes, regions, theme, breathingState, onInteractionCh
 
   return (
     <div ref={containerRef} className="relative mt-4 select-none">
-      <canvas ref={baseCanvasRef} className="block" style={canvasStyle} />
+      <canvas
+        ref={baseCanvasRef}
+        className="block"
+        style={canvasStyle}
+        role="img"
+        aria-label="The works archive as a bitmap: every bit of its JSON is one pixel. Hover or tap a field to decode it."
+      />
       <canvas
         ref={overlayCanvasRef}
         className="absolute top-0 left-0"
         style={{ ...canvasStyle, pointerEvents: 'none' }}
+        aria-hidden="true"
       />
       <canvas
         ref={flowCanvasRef}
         className="absolute left-0 pointer-events-none"
         style={{ opacity: 0 }}
+        aria-hidden="true"
       />
       <div
         className="absolute top-0 left-0 w-full cursor-crosshair"
@@ -426,6 +482,9 @@ export function BitGrid({ bytes, regions, theme, breathingState, onInteractionCh
         onMouseLeave={handleMouseLeave}
         onClick={handleClick}
         onTouchStart={handleTouchStart}
+        onTouchMove={handleTouchMove}
+        onTouchEnd={handleTouchEnd}
+        onTouchCancel={handleTouchCancel}
       />
       {overlayCard && decodeRows && (
         <div
@@ -433,7 +492,7 @@ export function BitGrid({ bytes, regions, theme, breathingState, onInteractionCh
           style={{
             left: overlayCard.left, top: overlayCard.top,
             opacity: overlayCard.opacity,
-            transform: 'translate(-50%, -100%)', maxWidth: 340,
+            transform: overlayCard.below ? 'translate(-50%, 0)' : 'translate(-50%, -100%)', maxWidth: 340,
           }}
         >
           <div

@@ -74,7 +74,7 @@ export default function App() {
   if (error) {
     return (
       <div className="flex flex-col items-center justify-center gap-4 min-h-screen bg-surface font-display text-[0.9rem]">
-        <p className="text-[#D44]" role="alert">Error: {error}</p>
+        <p className="text-[#B91C1C] dark:text-[#F87171]" role="alert">Error: {error}</p>
         <button
           className="text-[0.75rem] tracking-[0.04em] px-[0.7rem] py-[0.4rem] border border-border rounded-sm bg-transparent text-muted cursor-pointer transition-colors duration-200 hover:text-foreground hover:border-foreground"
           onClick={retry}

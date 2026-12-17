@@ -11,7 +11,10 @@
   --bg-elevated: #FFFEFA;
   --text-primary: #1A1A1A;
   --text-secondary: #6B6B6B;
-  --text-tertiary: #9E9E9E;
+  /* The faint grey of labels, inactive tabs and captions. It has to reach
+     4.5:1 on --bg and on --code-bg, and on this paper tone that leaves no
+     room for a grey lighter than --text-secondary. The dark theme has one. */
+  --text-tertiary: #696969;
   --border: #D4D0C8;
   --accent: #0046FF;
   --accent-hover: #0035CC;
@@ -23,7 +26,7 @@
   --bg-elevated: #1A1A1A;
   --text-primary: #E8E6E1;
   --text-secondary: #8A8A8A;
-  --text-tertiary: #5A5A5A;
+  --text-tertiary: #828282;
   --border: #2A2A2A;
   --accent: #4D7FFF;
   --accent-hover: #6B96FF;
@@ -199,36 +202,33 @@ body {
 
 /* ===== JSON Syntax Highlights ===== */
 
-.json-key  { color: #8B5CF6; }
-.json-str  { color: #059669; }
-.json-num  { color: #D97706; }
-.json-bool { color: #DC2626; }
-.json-null { color: #9E9E9E; }
+/* Light-theme hues are dark enough for 4.5:1 on --bg and --bg-elevated. */
+.json-key  { color: #7C3AED; }
+.json-str  { color: #047857; }
+.json-num  { color: #B45309; }
+.json-bool { color: #B91C1C; }
+.json-null { color: var(--text-tertiary); }
 
 [data-theme="dark"] .json-key  { color: #A78BFA; }
 [data-theme="dark"] .json-str  { color: #34D399; }
 [data-theme="dark"] .json-num  { color: #FBBF24; }
 [data-theme="dark"] .json-bool { color: #F87171; }
-[data-theme="dark"] .json-null { color: #6B7280; }
 
 /* ===== Markdown Syntax Highlights ===== */
 
-.md-heading      { color: #8B5CF6; }
+.md-heading      { color: #7C3AED; }
 .md-bold         { color: #1A1A1A; }
-.md-hr           { color: #9E9E9E; }
-.md-meta-key     { color: #D97706; }
-.md-meta-val     { color: #059669; }
-.md-link-bracket { color: #9E9E9E; }
+.md-hr           { color: var(--text-tertiary); }
+.md-meta-key     { color: #B45309; }
+.md-meta-val     { color: #047857; }
+.md-link-bracket { color: var(--text-tertiary); }
 .md-link-text    { color: #0046FF; }
-.md-link-url     { color: #059669; }
-.md-comment      { color: #9E9E9E; font-style: italic; }
+.md-link-url     { color: #047857; }
+.md-comment      { color: var(--text-tertiary); font-style: italic; }
 
 [data-theme="dark"] .md-heading      { color: #A78BFA; }
 [data-theme="dark"] .md-bold         { color: #E8E6E1; }
-[data-theme="dark"] .md-hr           { color: #6B7280; }
 [data-theme="dark"] .md-meta-key     { color: #FBBF24; }
 [data-theme="dark"] .md-meta-val     { color: #34D399; }
-[data-theme="dark"] .md-link-bracket { color: #6B7280; }
 [data-theme="dark"] .md-link-text    { color: #4D7FFF; }
 [data-theme="dark"] .md-link-url     { color: #34D399; }
-[data-theme="dark"] .md-comment      { color: #6B7280; font-style: italic; }

@@ -1,4 +1,4 @@
-import type { VercelRequest, VercelResponse } from '@vercel/node'
+import type { ApiRequest, ApiResponse } from '../../shared/http.js'
 import { fetchWorks } from '../../shared/fetchWorks.js'
 import { sendNegotiated, handleOptions } from '../../shared/respond.js'
 
@@ -7,7 +7,7 @@ function slugFromUrl(url: string): string {
   return parts[parts.length - 1].toLowerCase()
 }
 
-export default async function handler(req: VercelRequest, res: VercelResponse) {
+export default async function handler(req: ApiRequest, res: ApiResponse) {
   if (handleOptions(req, res)) return
 
   res.setHeader('Access-Control-Allow-Origin', '*')

@@ -1,0 +1,27 @@
+# Weekly dependency updates for the site (Bun lockfile).
+# Minor and patch releases arrive as one grouped pull request; majors arrive
+# one by one.
+version: 2
+updates:
+  - package-ecosystem: "bun"
+    directory: "/"
+    schedule:
+      interval: "weekly"
+      day: "monday"
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        update-types:
+          - "minor"
+          - "patch"
+        exclude-patterns:
+          # Compiler upgrades are validated on their own (see CLAUDE.md).
+          - "typescript"
+    ignore:
+      # Pinned on purpose: releases after 0.0.6 change how the bin tab's
+      # breathing decode is segmented (see the Pretext gotcha in CLAUDE.md).
+      - dependency-name: "@chenglou/pretext"
+      # Types only, pinned for TypeScript 7, and published as a new major
+      # every few days.
+      - dependency-name: "@vercel/node"
+      - dependency-name: "@vercel/build-utils"

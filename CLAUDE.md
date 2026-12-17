@@ -34,6 +34,8 @@ No test runner or linter is configured.
 
 Use Node.js 24.24.0 or newer within 24.x for Node tooling and Vercel functions; `.nvmrc`, `.node-version`, and `engines.node` define this security baseline. Bun remains the package manager. Do not change global runtimes during repository maintenance. Vercel manages deployed patch versions, so verify deployment separately.
 
+Dependency updates: `.github/dependabot.yml` asks Dependabot for weekly Bun updates (minor and patch grouped, majors and TypeScript one by one). `@chenglou/pretext`, `@vercel/node`, and `@vercel/build-utils` are ignored there on purpose — see Gotchas. GitHub's dependency graph does not read `bun.lock`, so Dependabot alerts stay empty; run `bun audit` to check advisories.
+
 ## Architecture
 
 ```

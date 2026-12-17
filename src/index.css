@@ -158,6 +158,20 @@ body {
   color: var(--text-primary);
 }
 
+/* Its work count links to the same year in the API. Quieter than a link in
+   a work: the faint grey, underlined in the colour of the rules. */
+.prose .year-heading a {
+  color: var(--text-tertiary);
+  text-decoration: underline;
+  text-decoration-color: var(--border);
+  text-underline-offset: 0.25em;
+}
+
+.prose .year-heading a:hover {
+  color: var(--text-primary);
+  text-decoration-color: currentColor;
+}
+
 .prose h3 {
   font-family: var(--font-display);
   font-size: 0.85rem;

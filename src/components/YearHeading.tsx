@@ -9,7 +9,8 @@ interface YearHeadingProps {
 
 /**
  * Where a year starts in the archive: the year, a rule, and how many works it
- * has. It is the `#2019` jump target, and what `useCurrentYear` reads.
+ * has, linked to the same year in the API. It is the `#2019` jump target, and
+ * what `useCurrentYear` reads.
  */
 export function YearHeading({ year, count, first }: YearHeadingProps) {
   return (
@@ -20,9 +21,16 @@ export function YearHeading({ year, count, first }: YearHeadingProps) {
     >
       <h2>{year}</h2>
       <span className="h-px flex-1 -translate-y-[0.45rem] bg-border" aria-hidden="true" />
-      <span className="text-[0.75rem] tracking-[0.02em] text-subtle">
+      {/* The same year as a query: /api/works?year= returns exactly these works */}
+      <a
+        href={`/api/works?year=${year}`}
+        target="_blank"
+        rel="noopener noreferrer"
+        title={`/api/works?year=${year}`}
+        className="text-[0.75rem] tracking-[0.02em]"
+      >
         {count} {count === 1 ? 'work' : 'works'}
-      </span>
+      </a>
     </div>
   )
 }

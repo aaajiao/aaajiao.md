@@ -120,10 +120,16 @@ body {
   margin-bottom: 0.5rem;
 }
 
-.prose p {
+/* Streamdown 2.8 renders tight list items without an inner <p>, so list
+   text needs the same body styling as paragraphs. */
+.prose p,
+.prose li {
   font-size: 0.9rem;
   line-height: 1.65;
   color: var(--text-secondary);
+}
+
+.prose p {
   margin-bottom: 0.35rem;
 }
 

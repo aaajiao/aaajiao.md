@@ -1,9 +1,8 @@
+import { slugFromUrl } from '../../shared/slug'
+import { endYear } from '../../shared/years'
 import type { Work } from '../../shared/types'
 
-/** Works carry `"2024"` or `"2018-2021"`; the archive is ordered by the end year. */
-export function endYear(year: string): number {
-  return parseInt(year.split('-').pop()!) || 0
-}
+export { endYear }
 
 export interface YearIndex {
   /** End years that have works, in the order the works are listed */
@@ -12,6 +11,10 @@ export interface YearIndex {
   firstIndex: Map<number, number>
   /** The first work of each year, by its `url`, for marking the jump targets */
   anchorByUrl: Map<string, number>
+  /** Each year's works, in the order they are listed */
+  worksByYear: Map<number, Work[]>
+  /** Position in `works` of each work, by its slug (`#guard-i`) */
+  bySlug: Map<string, number>
 }
 
 /** `works` must already be sorted newest first. */
@@ -19,14 +22,24 @@ export function buildYearIndex(works: Work[]): YearIndex {
   const years: number[] = []
   const firstIndex = new Map<number, number>()
   const anchorByUrl = new Map<string, number>()
+  const worksByYear = new Map<number, Work[]>()
+  const bySlug = new Map<string, number>()
   works.forEach((work, i) => {
+    const slug = slugFromUrl(work.url)
+    if (!bySlug.has(slug)) bySlug.set(slug, i)
     const year = endYear(work.year)
-    if (year === 0 || firstIndex.has(year)) return
+    if (year === 0) return
+    const ofYear = worksByYear.get(year)
+    if (ofYear) {
+      ofYear.push(work)
+      return
+    }
+    worksByYear.set(year, [work])
     years.push(year)
     firstIndex.set(year, i)
     anchorByUrl.set(work.url, year)
   })
-  return { years, firstIndex, anchorByUrl }
+  return { years, firstIndex, anchorByUrl, worksByYear, bySlug }
 }
 
 /**

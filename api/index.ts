@@ -19,6 +19,10 @@ export default function handler(req: ApiRequest, res: ApiResponse) {
       single_work: '/api/works/{slug}',
       search: '/api/works?year=2024&type=Installation',
     },
+    filters: {
+      year: 'Works finished that year: the end of a range such as "2017-2019" counts, the start does not',
+      type: 'Works of that type, case-insensitive',
+    },
     llms_txt: {
       description: 'AI-friendly site index following the llmstxt.org standard',
       index: '/llms.txt',

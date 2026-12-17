@@ -1,11 +1,7 @@
 import type { ApiRequest, ApiResponse } from '../../shared/http.js'
 import { fetchWorks } from '../../shared/fetchWorks.js'
 import { sendNegotiated, handleOptions } from '../../shared/respond.js'
-
-function slugFromUrl(url: string): string {
-  const parts = url.replace(/\/$/, '').split('/')
-  return parts[parts.length - 1].toLowerCase()
-}
+import { slugFromUrl } from '../../shared/slug.js'
 
 export default async function handler(req: ApiRequest, res: ApiResponse) {
   if (handleOptions(req, res)) return

@@ -56,15 +56,23 @@ export function useRoute() {
     hashRef.current = window.location.hash
     routeRef.current = route
     const update = () => setState((s) => ({ route, seq: s.seq + 1 }))
-    // Only year jumps: a tab switch should show its loading state at once.
-    if (sameTab && route.year !== null) startTransition(update)
+    // Only jumps within the view: a tab switch should show its loading state at once.
+    if (sameTab && (route.year !== null || route.work)) startTransition(update)
     else update()
   }, [])
 
-  /** Record the year being read in the URL without navigating anywhere. */
-  const noteYear = useCallback((year: number | null) => {
-    if (routeRef.current.tab !== '.md') return
-    writeRoute({ tab: '.md', year }, false)
+  /**
+   * Record the year being read in the URL without navigating anywhere. After
+   * a jump to a work its fragment stays until the reader leaves the work's
+   * year, which the caller passes as `workYear` (a work's route that came
+   * from the URL does not carry its year).
+   */
+  const noteYear = useCallback((year: number | null, workYear: number | null = null) => {
+    const current = routeRef.current
+    if (current.tab !== '.md') return
+    if (current.work && (current.year ?? workYear) === year) return
+    routeRef.current = { tab: '.md', year }
+    writeRoute(routeRef.current, false)
     hashRef.current = window.location.hash
   }, [])
 

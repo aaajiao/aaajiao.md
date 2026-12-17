@@ -8,8 +8,9 @@ import type { Work } from '../../shared/types'
 interface MdTabProps {
   works: Work[]
   yearIndex: YearIndex
-  /** The year the URL asks for, and a counter that goes up each time it is asked */
+  /** The year or the work the URL asks for, and a counter that goes up each time it is asked */
   jumpYear: number | null
+  jumpWork: string | null
   jumpSeq: number
   /** True while a jump's works are being rendered */
   jumping: boolean
@@ -20,7 +21,7 @@ interface MdTabProps {
 // survives tab-switch unmount/remount, same pattern as useChunkedWorks
 let persistedShowJson = false
 
-export function MdTab({ works, yearIndex, jumpYear, jumpSeq, jumping, onNavigate, onDownload }: MdTabProps) {
+export function MdTab({ works, yearIndex, jumpYear, jumpWork, jumpSeq, jumping, onNavigate, onDownload }: MdTabProps) {
   const [showJson, setShowJson] = useState(persistedShowJson)
 
   const { years } = yearIndex
@@ -67,7 +68,7 @@ export function MdTab({ works, yearIndex, jumpYear, jumpSeq, jumping, onNavigate
         </div>
         <YearChart yearIndex={yearIndex} jumping={jumping} onNavigate={onNavigate} />
       </div>
-      <Portfolio works={works} showJson={showJson} yearIndex={yearIndex} jumpYear={jumpYear} jumpSeq={jumpSeq} />
+      <Portfolio works={works} showJson={showJson} yearIndex={yearIndex} jumpYear={jumpYear} jumpWork={jumpWork} jumpSeq={jumpSeq} />
     </div>
   )
 }

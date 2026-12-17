@@ -12,6 +12,8 @@ interface PortfolioProps {
   showJson: boolean
   yearIndex: YearIndex
   jumpYear: number | null
+  /** A work the archive has, by its slug. It wins over `jumpYear`. */
+  jumpWork: string | null
   jumpSeq: number
 }
 
@@ -19,23 +21,33 @@ interface PortfolioProps {
 // the same request, which must not scroll the page again.
 let handledJumpSeq = -1
 
-export function Portfolio({ works, showJson, yearIndex, jumpYear, jumpSeq }: PortfolioProps) {
-  // The year the URL asks for, as the year that has works and its first work
-  const targetYear = jumpYear === null ? null : resolveYear(yearIndex, jumpYear)
-  const targetIndex = targetYear === null ? null : (yearIndex.firstIndex.get(targetYear) ?? null)
+export function Portfolio({ works, showJson, yearIndex, jumpYear, jumpWork, jumpSeq }: PortfolioProps) {
+  // Where the URL asks to go: a work, or the heading of a year that has works
+  let targetId: string | null = null
+  let targetIndex: number | null = null
+  if (jumpWork !== null) {
+    targetId = jumpWork
+    targetIndex = yearIndex.bySlug.get(jumpWork) ?? null
+  } else if (jumpYear !== null) {
+    const year = resolveYear(yearIndex, jumpYear)
+    if (year !== null) {
+      targetId = yearAnchorId(year)
+      targetIndex = yearIndex.firstIndex.get(year) ?? null
+    }
+  }
   const { chunks, hasMore, sentinelRef, latestChunkIndex, animateLatest } = useChunkedWorks(works, targetIndex)
   const releaseRef = useRef<(() => void) | null>(null)
 
   // The chunks down to the target were rendered with this commit; scroll to
   // it before the browser paints, so the page never shows the old position.
   useLayoutEffect(() => {
-    if (targetYear === null || jumpSeq === handledJumpSeq) return
-    const el = document.getElementById(yearAnchorId(targetYear))
+    if (targetId === null || jumpSeq === handledJumpSeq) return
+    const el = document.getElementById(targetId)
     if (!el) return
     handledJumpSeq = jumpSeq
     releaseRef.current?.()
     releaseRef.current = scrollToAndHold(el)
-  }, [targetYear, jumpSeq])
+  }, [targetId, jumpSeq])
 
   useEffect(() => () => releaseRef.current?.(), [])
 
@@ -52,7 +64,7 @@ export function Portfolio({ works, showJson, yearIndex, jumpYear, jumpSeq }: Por
               return (
                 <Fragment key={work.url}>
                   {year !== undefined && (
-                    <YearHeading year={year} count={yearIndex.counts.get(year) ?? 0} first={year === yearIndex.years[0]} />
+                    <YearHeading year={year} count={yearIndex.worksByYear.get(year)?.length ?? 0} first={year === yearIndex.years[0]} />
                   )}
                   <WorkLayered work={work} showJson={showJson} />
                 </Fragment>

@@ -3,6 +3,7 @@ import { Streamdown } from 'streamdown/core'
 import { workToMarkdown } from '../lib/jsonToMarkdown'
 import { highlightJson } from '../lib/jsonHighlight'
 import { COMPONENTS, LINK_SAFETY } from '../lib/streamdown'
+import { slugFromUrl } from '../../shared/slug'
 import type { Work } from '../../shared/types'
 
 interface WorkLayeredProps {
@@ -14,7 +15,8 @@ export const WorkLayered = memo(function WorkLayered({ work, showJson }: WorkLay
   const jsonHtml = useMemo(() => showJson ? highlightJson(work) : '', [work, showJson])
 
   return (
-    <div className="relative">
+    // The id is the work's slug, so `#guard-i` is a real anchor
+    <div className="relative" id={slugFromUrl(work.url)}>
       {showJson && (
         <div className="absolute inset-0 overflow-hidden z-0 opacity-[0.22] pointer-events-none" aria-hidden="true">
           <pre

@@ -2,6 +2,7 @@ import { useState, useEffect, useCallback } from 'react'
 import { highlightJson } from '../lib/jsonHighlight'
 import { highlightMarkdown } from '../lib/mdHighlight'
 import { copyToClipboard } from '../lib/clipboard'
+import { slugFromUrl } from '../../shared/slug'
 import type { Work } from '../../shared/types'
 
 interface Endpoint {
@@ -22,9 +23,7 @@ const responseCache = new Map<string, string>()
 
 export function CurlTab({ works }: CurlTabProps) {
   const origin = window.location.origin
-  const slug = works.length > 0
-    ? works[0].url.split('/').pop()!.toLowerCase()
-    : 'example-slug'
+  const slug = works.length > 0 ? slugFromUrl(works[0].url) : 'example-slug'
 
   const endpoints: Endpoint[] = [
     { label: 'API Index', description: '导航 / Navigation', path: '/api' },

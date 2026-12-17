@@ -34,11 +34,14 @@ export default function App() {
   const yearIndex = useMemo(() => buildYearIndex(works), [works])
   const currentYear = useCurrentYear(activeTab === '.md' && works.length > 0, noteYear)
 
-  // Every navigation without a year starts its view from the top. A year is
-  // scrolled to by Portfolio, once its works are rendered.
+  // A work the archive has; any other `#word` is the `.md` view from the top
+  const jumpWork = route.work != null && yearIndex.bySlug.has(route.work) ? route.work : null
+
+  // Every navigation without a year or a work starts its view from the top.
+  // Those two are scrolled to by Portfolio, once their works are rendered.
   useLayoutEffect(() => {
-    if (seq > 0 && route.year === null) window.scrollTo(0, 0)
-  }, [seq, route.year])
+    if (seq > 0 && route.year === null && jumpWork === null) window.scrollTo(0, 0)
+  }, [seq, route.year, jumpWork])
 
   useEffect(() => {
     fetch('/api/works')
@@ -103,6 +106,7 @@ export default function App() {
               works={works}
               yearIndex={yearIndex}
               jumpYear={route.year}
+              jumpWork={jumpWork}
               jumpSeq={seq}
               jumping={pending}
               onNavigate={navigate}

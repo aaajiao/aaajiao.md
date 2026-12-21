@@ -12,7 +12,7 @@ description: >
   "Void-Seeker", "canned culture", "罐头文化", "Deep Simulator", "1bit".
 license: MIT
 metadata:
-  version: "1.23.0"
+  version: "1.23.1"
 ---
 
 # aaajiao

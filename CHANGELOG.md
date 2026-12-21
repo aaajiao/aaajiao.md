@@ -2,6 +2,13 @@
 
 All notable changes to the aaajiao skill are documented here.
 
+## 1.23.1 — 2026-12-22
+
+### Changed
+
+- Checked the five sources of the 2026-12-21 canned-culture seed against their pages and corrected the source ledger. The 1.23.0 ledger, and the 1.23.0 entry below, gave the dates of the notes in the knowledge base. The publication dates are: 032c, 12 October 2026; İKSV, 1 December 2026; e-flux, 17 December 2026; Monopol, 17 December 2026; ArtReview, 24 July 2026. Authors and exact titles are added, the 032c link now goes to the page itself, and the date of the one source the seed does not use is corrected too.
+- The deposit has a dated source check. It says which parts of the seed the pages support, which terms are the recap's own ("collage", "scarcity"), and that the e-flux review points the other way. The seed wording, its unconfirmed status and the revisit date (2027-03-21) are unchanged. Nothing enters Core.
+
 ## 1.23.0 — 2026-12-21
 
 ### Added

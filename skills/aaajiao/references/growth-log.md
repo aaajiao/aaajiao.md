@@ -148,7 +148,7 @@ aaajiao approved adding this assistant-proposed seed on 2026-12-07 and did not c
 
 **Revisit by:** 2027-03-21. If aaajiao has not taken it up by then, it lapses under the rule in `SKILL.md`.
 
-aaajiao confirmed on 2026-12-21 that this assistant-proposed seed, from the assistant's weekly recap, should go in as a pull request. Imperfection, laborious making, and local craft may be packaged as scarcity or circulating style; removing verification and production friction may let collage and regurgitation pass as "research art" and anti-consumption themes without real resistance. The five sources are read only as the recap reads them. Nothing enters Core.
+aaajiao confirmed on 2026-12-21 that this assistant-proposed seed, from the assistant's weekly recap, should go in as a pull request. Imperfection, laborious making, and local craft may be packaged as scarcity or circulating style; removing verification and production friction may let collage and regurgitation pass as "research art" and anti-consumption themes without real resistance. The seed reads the five sources as the recap does. On 2026-12-22 the pages were checked and their dates corrected; the deposit notes which of the seed's terms the pages support. Nothing enters Core.
 
 **Records:** Dialogue deposit (`docs/dialogues/2026-12-21-canned-culture-craft-and-frictionless-research-seed.md`); source ledger (`docs/research/2026-12-21-canned-culture-craft-and-frictionless-research-source-ledger.md`); concept card (`docs/concepts/canned-culture.md`), dated addition.
 

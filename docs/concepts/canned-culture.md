@@ -2,7 +2,7 @@
 
 **Status:** `revising`
 
-**Last reviewed:** 2026-12-21
+**Last reviewed:** 2026-12-22
 
 **Current response maturity:** `emerging` — 待回访的比喻与研究问题，未进入 Core
 
@@ -36,7 +36,7 @@
 > 在 2026-10-02「借来的历史形式如何保持对现实敞开」之外，近期阅读里「罐头化」呈现出两种新路径：一是对 AI 光滑感的反感本身被回收——不完美、费工制作过程与在地手艺被包装成稀缺定价或可流通的展览风格（032c / Monopol / 香港离岛艺术节）；二是把核实与生产的摩擦删掉后，拼贴与反刍倒灌进机构，变成外观完整但失去现实阻力的「研究型艺术」与反消费议题（ArtReview《The End of Research》/ 伊斯坦布尔双年展）。
 > **开放问题**：当「手工 / 入神」和「研究 / 批判」都可以被快速封装成风格或稀缺标签时，作品里什么样的摩擦才不容易被立即兑换成外观？
 
-第一条路径延伸了下方已有的张力：手工、旧物、社区参与可被封装成展览风格。五个来源及其边界见[种子沉淀](../dialogues/2026-12-21-canned-culture-craft-and-frictionless-research-seed.md)与[来源账本](../research/2026-12-21-canned-culture-craft-and-frictionless-research-source-ledger.md)；页面内容本次未重读，只记录回顾中的读法。
+第一条路径延伸了下方已有的张力：手工、旧物、社区参与可被封装成展览风格。五个来源及其边界见[种子沉淀](../dialogues/2026-12-21-canned-culture-craft-and-frictionless-research-seed.md)与[来源账本](../research/2026-12-21-canned-culture-craft-and-frictionless-research-source-ledger.md)；引文保留回顾中的读法。2026-12-22 已核对五个来源的页面，更正了发表日期，并在沉淀里记下哪些说法有原文支持、哪些只是回顾的推论。
 
 ## Tensions and counterexamples
 

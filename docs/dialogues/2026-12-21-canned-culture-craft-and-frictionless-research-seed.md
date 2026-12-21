@@ -28,10 +28,16 @@ The seed extends a question already on record. The [2026-10-02 deposit](2026-10-
 > Beyond the 2026-10-02 question of how a borrowed historical form stays open to reality, recent readings show two new paths of canning. First, the aversion to AI smoothness is itself recuperated: imperfection, laborious making, and local craft are packaged as scarcity pricing or as a circulating exhibition style (032c / Monopol / the Hong Kong outlying islands festival). Second, once the friction of verification and production is removed, collage and regurgitation flow back into institutions as "research art" and anti-consumption themes that look complete but have lost the resistance of reality (ArtReview, *The End of Research* / the Istanbul Biennial).
 > **Open question:** when both "craft / absorption" and "research / critique" can be quickly packaged as a style or a scarcity label, what kind of friction in a work resists being converted at once into appearance?
 
-**What the recap says each source contributes.** These are the recap's one-line readings, not checked against the pages for this record. Rows are in the [source ledger](../research/2026-12-21-canned-culture-craft-and-frictionless-research-source-ledger.md).
+**What the recap says each source contributes.** These are the recap's one-line readings, written before the pages were checked; see the source check below. Rows are in the [source ledger](../research/2026-12-21-canned-culture-craft-and-frictionless-research-source-ledger.md).
 
 - **Path one, recuperated craft.** Monopol, on luxury brands' Christmas campaigns made without AI: in the recap's reading, craft and 「入神」 are recuperated by luxury as scarcity pricing. e-flux, Stephanie Bailey on the Hong Kong outlying islands festival *ArchipelaGO!GO!*: folk ritual and craft enter an art festival, and the recap asks whether this slides into 「在地罐头」. The 032c piece with Lara Violetta is cited by its title only, "The more AI I see, the more I crave imperfection".
 - **Path two, frictionless research.** ArtReview, *The End of Research*: in the recap's reading, once the friction of verification is removed, collage and regurgitation flow back into institutions with the appearance of "research art". The recap also names "knowledgemaxxing" beside it. The 19th Istanbul Biennial's announcement of its title and conceptual framework is cited by its title only.
+
+**Source check, 2026-12-22.** The five pages were opened for their dates, titles, authors and main claims. The seed wording above is unchanged. What the check adds:
+
+- The pages support part of each path. Monopol writes that handwork still has the highest value, in an article on luxury brands making their Christmas campaigns by hand. ArtReview argues that unverified, "regurgitated" information flows from the internet into institutions, and that research needs friction.
+- Some of the seed's terms are the recap's own. Monopol speaks of price, not scarcity. "Collage" is not in the ArtReview essay. No passage on price or scarcity was found in the 032c interview. İKSV's page does not discuss research or friction; it names contemporary art's "entanglement with the logic of consumption" as something the biennial will examine.
+- One source points the other way. Bailey writes that the Hong Kong festival "approached the islands as places through which art could take form, rather than spaces where art is placed." Whether it slides into 「在地罐头」 is the recap's question, not hers.
 
 ## Relation to practice
 
@@ -63,4 +69,4 @@ These stay **Seeds / 待验证的种子**. They are not Core.
 
 ## Source note
 
-This is a curated deposit, not a verbatim transcript. The confirmation, the seed wording, the recap's readings of the sources, and the assistant's proposals are kept apart. The seed wording and the source readings come from the assistant's weekly recap of 2026-12-21; the five public pages were not re-read for this record. Dialogue produces candidate knowledge. Only what has been returned to, tested, and still holds can enter Core.
+This is a curated deposit, not a verbatim transcript. The confirmation, the seed wording, the recap's readings of the sources, and the assistant's proposals are kept apart. The seed wording and the source readings come from the assistant's weekly recap of 2026-12-21; the five public pages were not read when it was written, and were checked on 2026-12-22. Dialogue produces candidate knowledge. Only what has been returned to, tested, and still holds can enter Core.

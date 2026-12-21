@@ -2,7 +2,7 @@
 
 **Status:** `revising`
 
-**Last reviewed:** 2026-10-02
+**Last reviewed:** 2026-12-21
 
 **Current response maturity:** `emerging` — 待回访的比喻与研究问题，未进入 Core
 
@@ -28,6 +28,16 @@
 
 批评也进入当代艺术：冲突可被加工成风格，由品位与身份消费、稀缺性与收藏进入估值。原句“当文化死亡成为一个罐头的时候，就有了价格”把“死亡”用作经验封装的比喻，不判断所有有价格的作品都已死去。开放方向是“面对现实的勇气和回答现实的勇气”，不以改变制度的能力或政治宣言作为每件作品的门槛。
 
+### Dated addition — 2026-12-21 (`emerging`, assistant-proposed Seed)
+
+**助手提出的种子，aaajiao 尚未确认为理论。** 2026-12-21 他确认这份沉淀草稿以 PR 进入仓库；这只是同意收录，不确认下列解读。本段不改变上方 2026-10-02 的回应及其成熟度，不进入 Core。回访期限：**2027-03-21**；到期未经 aaajiao 本人回应，按 `SKILL.md` 的规则失效。措辞出自助手 2026-12-21 的每周种子回顾，原文保留：
+
+> **罐头文化的新变体：反 AI 的手工与无摩擦的「研究」（助手提出，待 aaajiao 确认）**
+> 在 2026-10-02「借来的历史形式如何保持对现实敞开」之外，近期阅读里「罐头化」呈现出两种新路径：一是对 AI 光滑感的反感本身被回收——不完美、费工制作过程与在地手艺被包装成稀缺定价或可流通的展览风格（032c / Monopol / 香港离岛艺术节）；二是把核实与生产的摩擦删掉后，拼贴与反刍倒灌进机构，变成外观完整但失去现实阻力的「研究型艺术」与反消费议题（ArtReview《The End of Research》/ 伊斯坦布尔双年展）。
+> **开放问题**：当「手工 / 入神」和「研究 / 批判」都可以被快速封装成风格或稀缺标签时，作品里什么样的摩擦才不容易被立即兑换成外观？
+
+第一条路径延伸了下方已有的张力：手工、旧物、社区参与可被封装成展览风格。五个来源及其边界见[种子沉淀](../dialogues/2026-12-21-canned-culture-craft-and-frictionless-research-seed.md)与[来源账本](../research/2026-12-21-canned-culture-craft-and-frictionless-research-source-ledger.md)；页面内容本次未重读，只记录回顾中的读法。
+
 ## Tensions and counterexamples
 
 - 再造不是自动虚假，语言本身是文化；消费、安慰可以通向学习与创作。形式安全或外观反叛都不能预先决定其实际关系。
@@ -40,9 +50,12 @@
 - 哪个具体使用者能讲清寻找、学习、展示与改写历史形式的过程，改变我们对继承和断裂的判断？
 - 哪个动作、词语或关系让“隐约有脉络”变得可以辨认，同时保留无法说明的部分？
 - 当作品被定价、收藏和传播，哪些现实关系还能够继续改变解释？如何辨认，而不靠题材或价格先下结论？
+- 当「手工 / 入神」和「研究 / 批判」都可以被快速封装成风格或稀缺标签时，作品里什么样的摩擦才不容易被立即兑换成外观？（2026-12-21 助手提出，待回访）
 
 ## Linked deposits
 
 - [2026-10-02 对谈沉淀](../dialogues/2026-10-02-canned-culture-tradition-and-present.md)
 - [作者确认长文](../dialogues/2026-10-02-canned-culture-article.md)
 - [来源账本与发布记录](../research/2026-10-02-canned-culture-source-ledger.md)
+- [2026-12-21 种子沉淀：反 AI 的手工与无摩擦的「研究」](../dialogues/2026-12-21-canned-culture-craft-and-frictionless-research-seed.md)（助手提出，未确认）
+- [2026-12-21 来源账本](../research/2026-12-21-canned-culture-craft-and-frictionless-research-source-ledger.md)

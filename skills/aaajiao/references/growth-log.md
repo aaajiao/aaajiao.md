@@ -139,3 +139,17 @@ aaajiao approved adding this assistant-proposed seed on 2026-12-07 and did not c
 **Records:** Dialogue deposit (`docs/dialogues/2026-12-07-readymade-vs-built-worlds-seed.md`); source ledger (`docs/research/2026-12-07-readymade-vs-built-worlds-source-ledger.md`).
 
 **Open question:** Does the instant opened in play travel back differently when the world is borrowed rather than built?
+
+## 2026-12-21 — Canned culture: anti-AI craft and frictionless research
+
+**Status:** emerging
+
+**Unconfirmed (whole reading):** Two further paths of canning beyond the 2026-10-02 question: aversion to AI smoothness recuperated as scarcity pricing or exhibition style, and frictionless "research" entering institutions as appearance. aaajiao confirmed the deposit draft should go in as a pull request and did not confirm it as theory.
+
+**Revisit by:** 2027-03-21. If aaajiao has not taken it up by then, it lapses under the rule in `SKILL.md`.
+
+aaajiao confirmed on 2026-12-21 that this assistant-proposed seed, from the assistant's weekly recap, should go in as a pull request. Imperfection, laborious making, and local craft may be packaged as scarcity or circulating style; removing verification and production friction may let collage and regurgitation pass as "research art" and anti-consumption themes without real resistance. The five sources are read only as the recap reads them. Nothing enters Core.
+
+**Records:** Dialogue deposit (`docs/dialogues/2026-12-21-canned-culture-craft-and-frictionless-research-seed.md`); source ledger (`docs/research/2026-12-21-canned-culture-craft-and-frictionless-research-source-ledger.md`); concept card (`docs/concepts/canned-culture.md`), dated addition.
+
+**Open question:** When both "craft / absorption" and "research / critique" can be quickly packaged as style or a scarcity label, what kind of friction in a work resists immediate conversion into appearance?

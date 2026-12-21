@@ -1,5 +1,7 @@
 # "Remnants of an Electronic Past": Chinese new media artist aaajiao - in conversation
 
+> [逐页稿](../transcripts/2016-09_art-radar-remnants.md) · [PDF](../pdf/AAAJIAO_Art-Radar_Remnants-of-an-Electronic-Past-Chinese-new-media-artist-aaajiao-%E2%80%93-in-conversation-_2017_EN.pdf) · 两版末两问次序不同。
+
 **Source:** Art Radar Journal
 **Original URL:** http://artradarjournal.com/2016/09/16/remnants-of-an-electronic-past-chinese-new-media-artist-aaajiao-in-conversation/
 **Archive URL:** https://web.archive.org/web/20161013054516/http://artradarjournal.com/2016/09/16/remnants-of-an-electronic-past-chinese-new-media-artist-aaajiao-in-conversation/

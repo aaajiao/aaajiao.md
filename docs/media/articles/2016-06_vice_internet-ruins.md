@@ -1,5 +1,7 @@
 # AAAJIAO 创造了一个被消费后的网络废墟
 
+> [逐页稿](../transcripts/2016-07_vice-ruins.md) · [PDF](../pdf/aaajiao_Vice_aaajiao-Created-a-Consumed-Internet-ruins_July2016_EN.pdf)
+
 **来源**: VICE中国 (转载自每日头条 kknews.cc)
 **日期**: 2016-07-15
 **原始链接**: https://kknews.cc/zh-hk/news/y6j522n.html

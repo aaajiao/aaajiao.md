@@ -1,5 +1,7 @@
 # aaajiao: 我们这代人最大的特点就是怂
 
+> [同题异稿](../transcripts/2017-06_wkly-generation.md) · [PDF](../pdf/AAAJIAO_WKLY_Aaajiao-The-biggest-characteristic-of-our-generation-is-cowardice_2017_EN4.pdf) · 这份五问旧稿与宋敏 2017 年的 17 问内容不同。旧稿出处未核，请勿作为逐字引文。
+
 **来源**: WeChat (微信)
 **作者**: 未署名
 **日期**: 2016年6月

@@ -1,5 +1,7 @@
 # 20 Chinese Emerging Artists You Should Know
 
+> [逐页稿](../transcripts/2016-07_artsy-emerging.md) · [PDF](../pdf/aaajiao_Artsy_20-Chinese-Emerging-Artists-You-Should-Know_By-Fances-Arnold_2016-July_EN.pdf) · PDF 仅收部分内容，保留此处较长的网页版本。
+
 **Original URL:** https://www.artsy.net/article/artsy-editorial-20-chinese-emerging-artists-you-should-know
 
 **Author:** Frances Arnold

@@ -2,6 +2,19 @@
 
 All notable changes to the aaajiao skill are documented here.
 
+## 1.21.0 — 2026-12-21
+
+### Added
+
+- A [guide to interviews and works](skills/aaajiao/references/media-guide.md) connects questions to specific pages, authors and editions. Twelve editorial notes give sources for previously external-only entries.
+- The [PDF index](docs/media/print-index.md) pairs 43 documents with 43 paginated Markdown files. These cover 167 PDF pages, including image-only pages. A local check verifies the pairs and warns about missing material.
+
+### Changed
+
+- Recovered 21 files that were empty at first import from the original gallery URLs. Kept the other 19 PDFs. Rebuilt a broken cross-reference table in the LEAP conference clipping and removed a personal sharing URL from the last page of WKLY. Added the ArtAsiaPacific studio visit, the Art-Ba-Ba conversation and the Art New England scan.
+- Distinguished the 2017 WKLY interview from an unverified five-question record and linked the original questions in the Art-Ba-Ba conversation. The Ocula English record matches the published introduction and 17 exchanges. The [online index](docs/media/online-index.md) flags excerpts, duplicates and gaps.
+- Updated source navigation in the skill, site and documentation. These are editorial findings. No new position was confirmed by aaajiao. Core, Voice and Growth Log entries are unchanged.
+
 ## 1.20.0 — 2026-12-15
 
 A reorganisation requested by aaajiao on 2026-12-15. No Core wording changed: Who, How He Sees the World, the Double Helix, Core Stances, Key Vocabulary, the Critical Lens list, Voice, Key Works rows, and Behaviors are moved, not rewritten.

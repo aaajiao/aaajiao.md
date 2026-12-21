@@ -1,5 +1,7 @@
 # aaajiao (徐文恺)：电子遗留物
 
+> [逐页稿](../transcripts/2016-07_artforum-remnants.md) · [PDF](../pdf/aaajiao_Artforum_Remnants-of-an-Electronic-Past_July2016_EN.pdf)
+
 **来源**: Artforum 艺术论坛中文网
 **作者**: 朱赫
 **日期**: 2016年6月-9月

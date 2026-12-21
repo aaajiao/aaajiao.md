@@ -52,15 +52,17 @@ export function SkillTab() {
 //   growth log index
 //
 // references/growth-log.md — dated entries in full
+// references/media-guide.md — topics and pages
 //
-// docs/ — the knowledge base (143 files)
+// docs/ — the knowledge base (201 files)
 //   interview/     5 records (podcast, Ocula, written)
 //   project/       The Eve of Parasitism dossier
 //   dialogues/     dated deposits + written outcomes
 //   concepts/      concept cards
 //   research/      source ledgers
 //   archive/       letter, application, superseded docs
-//   media/         58 articles (MD) + 40 PDFs
+//   media/         43 PDFs + 43 transcripts (167 pages)
+//                  58 web records + 12 reading notes
 //
 // aaajiao_works.json — 170-work snapshot`,
     },
@@ -71,8 +73,8 @@ export function SkillTab() {
       content: `// The skill evolves as new works and
 // interviews are added to the repository.
 //
-// docs/ is fetched fresh from GitHub at
-// runtime — always up to date.`,
+// The skill reads local records first and
+// fetches missing sources from GitHub.`,
     },
   ]
 
@@ -96,12 +98,14 @@ export function SkillTab() {
         </p>
       </div>
 
-      <div className="flex items-center gap-3 font-display text-[0.72rem] text-subtle">
+      <div className="grid grid-cols-2 items-center gap-3 sm:flex sm:flex-wrap font-display text-[0.72rem] text-subtle">
         <a href={repoUrl} className="text-foreground underline decoration-border hover:decoration-foreground transition-colors duration-200" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
-        <span>·</span>
+        <span aria-hidden="true" className="hidden sm:inline">·</span>
         <a href={`${repoUrl}/tree/main/skills/aaajiao`} className="text-foreground underline decoration-border hover:decoration-foreground transition-colors duration-200" target="_blank" rel="noopener noreferrer">SKILL.md</a>
-        <span>·</span>
+        <span aria-hidden="true" className="hidden sm:inline">·</span>
         <a href={`${repoUrl}/tree/main/docs`} className="text-foreground underline decoration-border hover:decoration-foreground transition-colors duration-200" target="_blank" rel="noopener noreferrer">Knowledge Base</a>
+        <span aria-hidden="true" className="hidden sm:inline">·</span>
+        <a href={`${repoUrl}/blob/main/skills/aaajiao/references/media-guide.md`} className="text-foreground underline decoration-border hover:decoration-foreground transition-colors duration-200" target="_blank" rel="noopener noreferrer">Interview Guide</a>
       </div>
 
       {sections.map((section, idx) => (

@@ -1,5 +1,7 @@
 # LEAP 展览观 | 呼吸的碎片——死于互联网之后
 
+> 本条为 2021 年展评摘录。另见 xindi 的 [LEAP 中文刊文](https://www.leapleapleap.com/2022/03/aaajiao%EF%BC%9A%E6%88%91%E6%AD%BB%E4%BA%8E%E4%BA%92%E8%81%94%E7%BD%91/?lang=zh-hans)（2022-03-23）和[秋冬刊目录](https://www.leapleapleap.com/leap_issue/leap-f-w-2021-connected/)。旧索引提及的纸刊 PDF 尚未找到。
+
 **来源**: LEAP 艺术界 (via Telegraph)
 **日期**: 2021年9月28日
 **原文链接**: https://mp.weixin.qq.com/s/kY5zn2icrbkOXOV5L6vvSw

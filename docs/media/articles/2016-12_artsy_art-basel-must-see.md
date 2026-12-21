@@ -1,5 +1,7 @@
 # Art-World Insiders Select Art Basel in Miami Beach's Must-See Works
 
+> [逐页稿](../transcripts/2016-12_artsy-art-basel.md) · [PDF](../pdf/20161202_Artsy_aaajiao_hi-res.pdf) · PDF 仅收部分内容，保留此处较长的网页版本。
+
 **Original URL:** https://www.artsy.net/article/artsy-editorial-art-world-insiders-select-art-basel-in-miami-beach-s-must-see-works
 
 **Author:** Molly Gottschalk

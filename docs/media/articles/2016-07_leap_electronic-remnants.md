@@ -1,5 +1,7 @@
 # LEAP展评 | 关于"电子遗留物"的形而上问题
 
+> [逐页稿](../transcripts/2016-07_leap-remnants.md) · [PDF](../pdf/aaajiao_Leap_Metaphysical-questions-about-Remnants-OF-Electronic-Past_Julu2016_EN.pdf)
+
 **来源**: LEAP 艺术界
 **日期**: July 2016
 **原文链接**: https://mp.weixin.qq.com/s?__biz=MjM5NTk5MTIwMw==&mid=2650328262&idx=2&sn=7db9148fd75d0bbec4b930175f2de9c2

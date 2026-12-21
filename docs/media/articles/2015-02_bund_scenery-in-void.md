@@ -1,5 +1,7 @@
 # 在虚无的描述里看风景
 
+> [逐页稿](../transcripts/2015-01_bund-scenery.md) · [PDF](../pdf/aaajiao_The-Bund_Watching-the-Scenery-Through-the-Vanity_January-2015_EN.pdf)
+
 **来源**: 外滩画报 (The Bund) - bundpic.com
 **作者**: Agnes
 **编辑**: 鲁毅

@@ -41,6 +41,17 @@ This index distinguishes active working knowledge from revision material, histor
 | `archive/2026-01-letter-to-luyang.md` | Dated personal letter | Historical voice and context; do not treat as a current statement without confirmation |
 | `archive/2026-01-opencall-overgaden-v4.md` | Time-bound exhibition application | Historical public formulation; not the current project statement |
 
+## Interviews and media
+
+| Start here | Coverage |
+|---|---|
+| [Interview and work guide](../skills/aaajiao/references/media-guide.md) | Questions, outlets, works, page numbers and edition differences, including interviews filed under media |
+| [PDF and transcript index](media/print-index.md) | 43 PDF files, 167 pages. Each record links to the PDF and its page-by-page Markdown. Check the scan before quoting. |
+| [Online index](media/online-index.md) | 74 entries. Distinguishes web records, reading notes, PDF transcriptions and external links. |
+| [Ocula, 2021](interview/2021_ocula_metagame_full.md) · [Chinese excerpts](interview/2021_ocula_metagame.md) | Stephanie Bailey’s 17 published questions and answers. The three Chinese excerpts also appear in the media directory. |
+| [Secondhand Experience, 2025, Chinese](interview/2025_secondhand-experience_podcast_cn.md) · [English](interview/2025_secondhand-experience_podcast_en.md) | Two language versions of one podcast. Six chapters on technology, power, identity and creative practice. |
+| [Deep Simulator, 2026](interview/2026_deep-simulator_written-interview_en.md) | Six written answers. See Sources below for the related ledger. |
+
 ## Sources
 
 Interviews, letters, media coverage, and completed applications remain in their existing directories. Treat them as dated evidence of a position at the time of writing, not automatically as the current position. An assistant-proposed seed list that has not passed through a dialogue stays here as a research record. It is not active working knowledge.

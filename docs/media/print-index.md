@@ -1,177 +1,528 @@
-# Print Media
+# Print media and archived PDFs / 剪报与原页
 
-> `Repo:` lines below point to in-repo PDF copies (original magazine layouts) in
-> `docs/media/pdf/`. Fetch via `https://raw.githubusercontent.com/aaajiao/aaajiao.md/main/<path>`
-> — URL-encode special characters in filenames (quotes, dashes, accents).
+共 43 份 PDF、167 页，每份各有一份按页整理的 Markdown。下方保留原索引次序，末尾另列两份来自在线索引的文件。按主题选读可查[采访与作品导读](../../skills/aaajiao/references/media-guide.md)，网站记录见[在线索引](online-index.md)。
 
-## ISSUE 124 JUL/AUG 2021 artasiapacific
+- 2026-12-21 核查时，原 40 个路径中有 21 个自首次入库起就是空文件。本次从画廊原链接补回，在各条标注“补回空文件”。其余 19 份保留原文件。另补 ArtAsiaPacific、Art New England 和 Art-Ba-Ba。
+- 页码按 PDF 从 1 起算。文字稿保留文章、访谈和相关图注，略去重复信笺、网页控件、广告及无关栏目。图像页也列页码。剪报的页数只说明收到的材料范围。
+- 署名、语言、日期以原页为准。文件名里的 EN 有时只是英文题录。OCR 供检索，引用要对照原页。两份 Kaleidoscope 共用英文稿，同题网文与剪报也可能重叠。
+- `Repo:` 和 `Text:` 是仓库路径。使用 GitHub raw 时在路径前加 `https://raw.githubusercontent.com/aaajiao/aaajiao.md/main/`，对文件名作 URL 编码。
 
-*(print only — PDF copy not in this repo)*
+## 2021 · ArtAsiaPacific · A Berlin Portal to a Global Cyber Studio
 
+ArtAsiaPacific, Where I Work, Frances Arnold, Issue 124, July/August 2021, pp. 99–102
 
-## Artco China, “User, Love and High-Frequency Trading”, by Ma Lingling, Issue 40, July, 2017
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_ARTCO-CHINA_User-love-and-high-frequency-trading_2017_EN1.pdf
+[PDF](pdf/2021-07_artasiapacific-124-where-i-work.pdf) · [逐页 Markdown](transcripts/2021-07_aap-studio.md) · 5 页 · 补入原刊 · ArtAsiaPacific · 本地存档 AAP124 WIW.pdf
+
+Repo: `docs/media/pdf/2021-07_artasiapacific-124-where-i-work.pdf`
+
+Text: `docs/media/transcripts/2021-07_aap-studio.md`
+
+Frances Arnold，124 期。封面与第 99–102 页，柏林工作室访问。
+
+## 2017 · 典藏 · 用户、爱与高频交易
+
+Artco China, “User, Love and High-Frequency Trading”, by Ma Lingling, Issue 40, July, 2017
+
+[PDF](pdf/AAAJIAO_ARTCO-CHINA_User-love-and-high-frequency-trading_2017_EN1.pdf) · [逐页 Markdown](transcripts/2017-07_artco-user.md) · 1 页 · 原有剪报 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_ARTCO-CHINA_User-love-and-high-frequency-trading_2017_EN1.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_ARTCO-CHINA_User-love-and-high-frequency-trading_2017_EN1.pdf`
 
-## Artco China, A.I. Forum of Artists: Is This a Panic of Being Sold or A Real Crisis?, by Ma Singling, Issue 40, July, 2017
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_ARTCO-CHINA_A.I.-Forum-of-Artists_2017_EN1.pdf
+Text: `docs/media/transcripts/2017-07_artco-user.md`
+
+马玲玲的展评，第 101 页。可对照同一期论坛中的艺术家回答。
+
+## 2017 · 典藏 · A.I. 艺术家论坛
+
+Artco China, A.I. Forum of Artists: Is This a Panic of Being Sold or A Real Crisis?, by Ma Lingling, Issue 40, July, 2017
+
+[PDF](pdf/AAAJIAO_ARTCO-CHINA_A.I.-Forum-of-Artists_2017_EN1.pdf) · [逐页 Markdown](transcripts/2017-07_artco-ai.md) · 1 页 · 原有剪报 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_ARTCO-CHINA_A.I.-Forum-of-Artists_2017_EN1.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_ARTCO-CHINA_A.I.-Forum-of-Artists_2017_EN1.pdf`
 
-## MANA, "AAAJIAO: “User, Love, High-Frequency Trading”", by ChillChill, July, 2017
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_MANA_AAAJIAO-User-Love-High-Frequency-Trading_2017_EN.pdf
+Text: `docs/media/transcripts/2017-07_artco-ai.md`
+
+第 53 页。四问讨论共谋、共融、人的价值与工具。与界面新闻中相近的回答分开引用。
+
+## 2017 · MANA · 用户、爱、高频交易
+
+MANA, "AAAJIAO: “User, Love, High-Frequency Trading”", by ChillChill, July, 2017
+
+[PDF](pdf/AAAJIAO_MANA_AAAJIAO-User-Love-High-Frequency-Trading_2017_EN.pdf) · [逐页 Markdown](transcripts/2017-07_mana-user.md) · 2 页 · 原有剪报 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_MANA_AAAJIAO-User-Love-High-Frequency-Trading_2017_EN.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_MANA_AAAJIAO-User-Love-High-Frequency-Trading_2017_EN.pdf`
 
-## Shanghai Tatler, "aaajiao: User, Love, High-Frequency Trading", by Zhang Xiaoqian, July, 2017
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_Shanghai-Tatler_User-Love-High-Frequency-Trading_2017_EN.pdf
+Text: `docs/media/transcripts/2017-07_mana-user.md`
+
+ChillChill 的观展记录。《糖纸》与时间装置。
+
+## 2017 · Shanghai Tatler · 用户、爱、高频交易
+
+Shanghai Tatler, "aaajiao: User, Love, High-Frequency Trading", by Zhang Xiaoqian, July, 2017
+
+[PDF](pdf/AAAJIAO_Shanghai-Tatler_User-Love-High-Frequency-Trading_2017_EN.pdf) · [逐页 Markdown](transcripts/2017-07_tatler-user.md) · 1 页 · 原有剪报 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_Shanghai-Tatler_User-Love-High-Frequency-Trading_2017_EN.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_Shanghai-Tatler_User-Love-High-Frequency-Trading_2017_EN.pdf`
 
-## Artworld, "Welcome to the desert that creates an emotional community", by Liu Xujun, July, 2017
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_Artworld_Welcome-to-the-desert-that-creates-an-emotional-community_2017_EN.pdf
+Text: `docs/media/transcripts/2017-07_tatler-user.md`
+
+只录第 35 页右下角的展讯，略去同页其他活动。
+
+## 2017 · 艺术世界 · 欢迎来到制造感性共同体的荒漠
+
+Artworld, "Welcome to the desert that creates an emotional community", by Liu Xujun, July, 2017
+
+[PDF](pdf/AAAJIAO_Artworld_Welcome-to-the-desert-that-creates-an-emotional-community_2017_EN.pdf) · [逐页 Markdown](transcripts/2017-07_artworld-desert.md) · 4 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_Artworld_Welcome-to-the-desert-that-creates-an-emotional-community_2017_EN.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_Artworld_Welcome-to-the-desert-that-creates-an-emotional-community_2017_EN.pdf`
 
-## Modern Weekly, "User, Love, High-Frequency Trading. It is ridiculous to use human to explain machinery", by tuche, Issue 26, July, 2017
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_Modern-Weekly_User-Love-High-Frequency-Trading_2017_EN.pdf
+Text: `docs/media/transcripts/2017-07_artworld-desert.md`
+
+第 2 页注明节选自《艺术世界》320 期。
+
+## 2017 · 周末画报 · 用人类解释机器，是可笑的
+
+Modern Weekly, "User, Love, High-Frequency Trading. It is ridiculous to use human to explain machinery", by tuche, Issue 26, July, 2017
+
+[PDF](pdf/AAAJIAO_Modern-Weekly_User-Love-High-Frequency-Trading_2017_EN.pdf) · [逐页 Markdown](transcripts/2017-07_modern-weekly-machines.md) · 1 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_Modern-Weekly_User-Love-High-Frequency-Trading_2017_EN.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_Modern-Weekly_User-Love-High-Frequency-Trading_2017_EN.pdf`
 
-## Artron.net, "AAAJIAO solo exhibition “User, Love, High-Frequency Trading” will be open to the public", by Jiang Jing, June, 2017*
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_Artron.net_AAAJIAO-solo-exhibition-“User-Love-High-Frequency-Trading”_2017_EN-.pdf
+Text: `docs/media/transcripts/2017-07_modern-weekly-machines.md`
+
+四问涉及《膜化》《404》《所见即所得》和《水测·石油》。
+
+## 2017 · 雅昌 · AAAJIAO 个展《用户、爱、高频交易》即将开幕
+
+Artron.net, "AAAJIAO solo exhibition “User, Love, High-Frequency Trading” will be open to the public", by Jiang Jing, June, 2017
+
+[PDF](pdf/AAAJIAO_Artron.net_AAAJIAO-solo-exhibition-%E2%80%9CUser-Love-High-Frequency-Trading%E2%80%9D_2017_EN-.pdf) · [逐页 Markdown](transcripts/2017-06_artron-user.md) · 3 页 · 原有剪报 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_Artron.net_AAAJIAO-solo-exhibition-%E2%80%9CUser-Love-High-Frequency-Trading%E2%80%9D_2017_EN-.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_Artron.net_AAAJIAO-solo-exhibition-“User-Love-High-Frequency-Trading”_2017_EN-.pdf`
 
+Text: `docs/media/transcripts/2017-06_artron-user.md`
 
-## Artforum, "aaajiao: User, Love, High-Frequency Trading", by Li Ning, June, 2017 
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_Artforum_aaajiao-User-love-high-frequency-trading_2017_EN6.pdf
+展讯。与同期报道所列展期有差异，保留原页日期。
+
+## 2017 · Artforum · 用户、爱、高频交易
+
+Artforum, "aaajiao: User, Love, High-Frequency Trading", by Li Ning, June, 2017
+
+[PDF](pdf/AAAJIAO_Artforum_aaajiao-User-love-high-frequency-trading_2017_EN6.pdf) · [逐页 Markdown](transcripts/2017-06_artforum-user.md) · 1 页 · 原有剪报 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_Artforum_aaajiao-User-love-high-frequency-trading_2017_EN6.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_Artforum_aaajiao-User-love-high-frequency-trading_2017_EN6.pdf`
 
-## WKLY, "Aaajiao: The biggest characteristic of our generation is cowardice", by Song Min, Jun, 2017
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_WKLY_Aaajiao-The-biggest-characteristic-of-our-generation-is-cowardice_2017_EN4.pdf
+Text: `docs/media/transcripts/2017-06_artforum-user.md`
+
+李宁，2017-06-23。网文文件名按开展月份标记。
+
+## 2017 · WKLY · 我们这代人最大的特点就是怂
+
+WKLY, "Aaajiao: The biggest characteristic of our generation is cowardice", by Song Min, Jun, 2017
+
+[PDF](pdf/AAAJIAO_WKLY_Aaajiao-The-biggest-characteristic-of-our-generation-is-cowardice_2017_EN4.pdf) · [逐页 Markdown](transcripts/2017-06_wkly-generation.md) · 9 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_WKLY_Aaajiao-The-biggest-characteristic-of-our-generation-is-cowardice_2017_EN4.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_WKLY_Aaajiao-The-biggest-characteristic-of-our-generation-is-cowardice_2017_EN4.pdf`
 
-## Yuntoo, "In rapidly changing times, maybe we already become “Users”", by Mr. Y, May, 2017
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_Yuntoo_In-rapidly-changing-times-may-be-we-already-become-users_2017_EN.pdf
+Text: `docs/media/transcripts/2017-06_wkly-generation.md`
+
+宋敏，2017-06-11，第 3–8 页共 17 问。旧网文标 2016，所列五问内容不同，不能混引。末页省去带个人参数的分享网址。
+
+## 2017 · 云图 · 在飞速变迁的时代中或许我们已经成了一个“用户”
+
+Yuntoo, "In rapidly changing times, maybe we already become “Users”", by Mr. Y, May, 2017
+
+[PDF](pdf/AAAJIAO_Yuntoo_In-rapidly-changing-times-may-be-we-already-become-users_2017_EN.pdf) · [逐页 Markdown](transcripts/2017-05_yuntoo-users.md) · 8 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_Yuntoo_In-rapidly-changing-times-may-be-we-already-become-users_2017_EN.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_Yuntoo_In-rapidly-changing-times-may-be-we-already-become-users_2017_EN.pdf`
 
-## Artsky, "aaajiao: Love and Fear in the Digital World and Social Media", May, 2017
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_Artsky_love-and-fear-in-the-digital-world-and-social-media_2017_EN.pdf
+Text: `docs/media/transcripts/2017-05_yuntoo-users.md`
+
+第 4、6、8 页共 13 问。第 1、7 页图注原已截断，保留原刊笔误。
+
+## 2017 · 空艺术 · 数码世界和社交媒体里的爱与怕
+
+Artsky, "aaajiao: Love and Fear in the Digital World and Social Media", May, 2017
+
+[PDF](pdf/AAAJIAO_Artsky_love-and-fear-in-the-digital-world-and-social-media_2017_EN.pdf) · [逐页 Markdown](transcripts/2017-05_artsky-love-fear.md) · 4 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_Artsky_love-and-fear-in-the-digital-world-and-social-media_2017_EN.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_Artsky_love-and-fear-in-the-digital-world-and-social-media_2017_EN.pdf`
 
-## Jiemian.com, "New media artist aaajiao: As artists, ultimately we are only able to think about questions related to human", by Lin Ziren, May, 2017
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_jiemian.com_New-media-artist-aaajiao-As-artists-ultimately-we-are-only-able-to-think-about-questions-related-to-human_2017_EN.pdf
+Text: `docs/media/transcripts/2017-05_artsky-love-fear.md`
+
+作品与展览介绍。略去作品截图内的随机字符。
+
+## 2017 · 界面新闻 · 作为艺术家，我们最终还是只能考虑人的问题
+
+Jiemian.com, "New media artist aaajiao: As artists, ultimately we are only able to think about questions related to human", by Lin Ziren, May, 2017
+
+[PDF](pdf/AAAJIAO_jiemian.com_New-media-artist-aaajiao-As-artists-ultimately-we-are-only-able-to-think-about-questions-related-to-human_2017_EN.pdf) · [逐页 Markdown](transcripts/2017-05_jiemian-human.md) · 9 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_jiemian.com_New-media-artist-aaajiao-As-artists-ultimately-we-are-only-able-to-think-about-questions-related-to-human_2017_EN.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_jiemian.com_New-media-artist-aaajiao-As-artists-ultimately-we-are-only-able-to-think-about-questions-related-to-human_2017_EN.pdf`
 
-## EN- Leap, "Empower the Powerless, Unempower the Powerful – First Annual Conference of Network Society", by Li Jia, Issue 169, April, 2017
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_Leap_Empower-the-Powerless-Unempower-the-Powerful_2017_EN1.pdf
+Text: `docs/media/transcripts/2017-05_jiemian-human.md`
+
+林子人。第 7–9 页补有《柱》《乱数假文》《水测·石油》《头像》的作品说明和引语。
+
+## 2017 · LEAP · Empower the Powerless, Unempower the Powerful
+
+EN- Leap, "Empower the Powerless, Unempower the Powerful – First Annual Conference of Network Society", by Li Jia, Issue 169, April, 2017
+
+[PDF](pdf/AAAJIAO_Leap_Empower-the-Powerless-Unempower-the-Powerful_2017_EN1.pdf) · [逐页 Markdown](transcripts/2017-04_leap-network-society.md) · 8 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_Leap_Empower-the-Powerless-Unempower-the-Powerful_2017_EN1.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_Leap_Empower-the-Powerless-Unempower-the-Powerful_2017_EN1.pdf`
 
-## EN- Frieze, "City Report: Shanghai", by Alvin Li, February, 2017
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_Frieze_City-report-Shanghai_2017_EN.pdf
+Text: `docs/media/transcripts/2017-04_leap-network-society.md`
+
+网络社会年会报道。第 7 页《Gfwlist》图注涉及 aaajiao。 下载件的 PDF 交叉引用表损坏，已重建。八页逐页渲染比对一致。
+
+## 2017 · Frieze · City Report: Shanghai
+
+EN- Frieze, "City Report: Shanghai", by Alvin Li, February, 2017
+
+[PDF](pdf/AAAJIAO_Frieze_City-report-Shanghai_2017_EN.pdf) · [逐页 Markdown](transcripts/2017-02_frieze-shanghai.md) · 4 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_Frieze_City-report-Shanghai_2017_EN.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_Frieze_City-report-Shanghai_2017_EN.pdf`
 
-## Artnow by Noblesse, "AAAJIAO: The Crisis of Individuals in the Digital Age", by Mao Judan, Issue 05, December 2016 
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_artnow-by-Noblesse_Issue05_Dec-2016_EN.pdf
+Text: `docs/media/transcripts/2017-02_frieze-shanghai.md`
+
+Alvin Li 一节。网文还收录其他作者的内容。
+
+## 2016 · Art Now by Noblesse · 数字时代的个体危机
+
+Artnow by Noblesse, "AAAJIAO: The Crisis of Individuals in the Digital Age", by Mao Judan, Issue 05, December 2016
+
+[PDF](pdf/AAAJIAO_artnow-by-Noblesse_Issue05_Dec-2016_EN.pdf) · [逐页 Markdown](transcripts/2016-12_artnow-crisis.md) · 4 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_artnow-by-Noblesse_Issue05_Dec-2016_EN.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_artnow-by-Noblesse_Issue05_Dec-2016_EN.pdf`
 
-## EN- Artsy, "Art-World Insiders Select Art Basel in Miami Beach's Must-See Works", by Molly Gottschalk, December 2016 
-http://leoxuprojects.com/wp-content/upload/20161202_Artsy_aaajiao_hi-res.pdf
+Text: `docs/media/transcripts/2016-12_artnow-crisis.md`
+
+毛菊丹采访报道。曼彻斯特和西安展览、《视窗碑林》与效率。
+
+## 2016 · Artsy · Art-World Insiders Select Art Basel in Miami Beach’s Must-See Works
+
+EN- Artsy, "Art-World Insiders Select Art Basel in Miami Beach's Must-See Works", by Molly Gottschalk, December 2016
+
+[PDF](pdf/20161202_Artsy_aaajiao_hi-res.pdf) · [逐页 Markdown](transcripts/2016-12_artsy-art-basel.md) · 2 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/20161202_Artsy_aaajiao_hi-res.pdf)
+
 Repo: `docs/media/pdf/20161202_Artsy_aaajiao_hi-res.pdf`
 
-## EN- Art Radar, "“Remnants of an Electronic Past”: Chinese new media artist aaajiao – in conversation", by Marianna Tsionki, September, 2016
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_Art-Radar_Remnants-of-an-Electronic-Past-Chinese-new-media-artist-aaajiao-–-in-conversation-_2017_EN.pdf
+Text: `docs/media/transcripts/2016-12_artsy-art-basel.md`
+
+节选。引言与 Hans Ulrich Obrist 的选择，网文范围更广。
+
+## 2016 · Art Radar · Remnants of an Electronic Past
+
+EN- Art Radar, "“Remnants of an Electronic Past”: Chinese new media artist aaajiao – in conversation", by Marianna Tsionki, September, 2016
+
+[PDF](pdf/AAAJIAO_Art-Radar_Remnants-of-an-Electronic-Past-Chinese-new-media-artist-aaajiao-%E2%80%93-in-conversation-_2017_EN.pdf) · [逐页 Markdown](transcripts/2016-09_art-radar-remnants.md) · 7 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_Art-Radar_Remnants-of-an-Electronic-Past-Chinese-new-media-artist-aaajiao-%E2%80%93-in-conversation-_2017_EN.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_Art-Radar_Remnants-of-an-Electronic-Past-Chinese-new-media-artist-aaajiao-–-in-conversation-_2017_EN.pdf`
 
-## The Art Newspaper, "Human Bodies", by San San De, issue 41, September, 2016
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_The-Art-Newspaper_HUMENS-BODIES_P25_September-2016_Issue-41_CN1.pdf
+Text: `docs/media/transcripts/2016-09_art-radar-remnants.md`
+
+Marianna Tsionki 六问。文件名写 2017，刊头为 2016-09-16。末两问在网文与剪报中的顺序不同。
+
+## 2016 · 艺术新闻／中文版 · 人类身体
+
+The Art Newspaper, "Human Bodies", by San San De, issue 41, September, 2016
+
+[PDF](pdf/AAAJIAO_The-Art-Newspaper_HUMENS-BODIES_P25_September-2016_Issue-41_CN1.pdf) · [逐页 Markdown](transcripts/2016-09_art-newspaper-bodies.md) · 1 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_The-Art-Newspaper_HUMENS-BODIES_P25_September-2016_Issue-41_CN1.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_The-Art-Newspaper_HUMENS-BODIES_P25_September-2016_Issue-41_CN1.pdf`
 
-## Artforum, "Aaajiao: Remnants Of An Electronic Past", by Zhu He, July, 2016
-http://leoxuprojects.com/wp-content/upload/aaajiao_Artforum_Remnants-of-an-Electronic-Past_July2016_EN.pdf
+Text: `docs/media/transcripts/2016-09_art-newspaper-bodies.md`
+
+纸刊第 25 页的剪报。区分四位受访者，aaajiao 栏有四段回答。
+
+## 2016 · Artforum · 电子遗留物
+
+Artforum, "Aaajiao: Remnants Of An Electronic Past", by Zhu He, July, 2016
+
+[PDF](pdf/aaajiao_Artforum_Remnants-of-an-Electronic-Past_July2016_EN.pdf) · [逐页 Markdown](transcripts/2016-07_artforum-remnants.md) · 1 页 · 原有剪报 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/aaajiao_Artforum_Remnants-of-an-Electronic-Past_July2016_EN.pdf)
+
 Repo: `docs/media/pdf/aaajiao_Artforum_Remnants-of-an-Electronic-Past_July2016_EN.pdf`
 
-## Artsy, "20 Chinese Emerging Artists You Should Know", by Frances Arnold, July, 2016
-http://leoxuprojects.com/wp-content/upload/aaajiao_Artsy_20-Chinese-Emerging-Artists-You-Should-Know_By-Fances-Arnold_2016-July_EN.pdf
+Text: `docs/media/transcripts/2016-07_artforum-remnants.md`
+
+朱赫，2016-07-20。网文文件名按开展月份标记。
+
+## 2016 · Artsy · 20 Chinese Emerging Artists You Should Know
+
+Artsy, "20 Chinese Emerging Artists You Should Know", by Frances Arnold, July, 2016
+
+[PDF](pdf/aaajiao_Artsy_20-Chinese-Emerging-Artists-You-Should-Know_By-Fances-Arnold_2016-July_EN.pdf) · [逐页 Markdown](transcripts/2016-07_artsy-emerging.md) · 3 页 · 原有剪报 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/aaajiao_Artsy_20-Chinese-Emerging-Artists-You-Should-Know_By-Fances-Arnold_2016-July_EN.pdf)
+
 Repo: `docs/media/pdf/aaajiao_Artsy_20-Chinese-Emerging-Artists-You-Should-Know_By-Fances-Arnold_2016-July_EN.pdf`
 
-## Vice, "Aaajiao Created A Consumed Internet Ruins", by Sherry, July, 2016
-http://leoxuprojects.com/wp-content/upload/aaajiao_Vice_aaajiao-Created-a-Consumed-Internet-ruins_July2016_EN.pdf
+Text: `docs/media/transcripts/2016-07_artsy-emerging.md`
+
+仅收 Xu Wenkai 一节。第 3 页只有画廊信笺。网文另收其他艺术家。
+
+## 2016 · VICE · 创造了一个被消费后的网络废墟
+
+Vice, "Aaajiao Created A Consumed Internet Ruins", by Sherry, July, 2016
+
+[PDF](pdf/aaajiao_Vice_aaajiao-Created-a-Consumed-Internet-ruins_July2016_EN.pdf) · [逐页 Markdown](transcripts/2016-07_vice-ruins.md) · 7 页 · 原有剪报 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/aaajiao_Vice_aaajiao-Created-a-Consumed-Internet-ruins_July2016_EN.pdf)
+
 Repo: `docs/media/pdf/aaajiao_Vice_aaajiao-Created-a-Consumed-Internet-ruins_July2016_EN.pdf`
 
-## Leap, "Metaphysical Questions About 'Remnants Of An Electronic Past'", July, 2016
-http://leoxuprojects.com/wp-content/upload/aaajiao_Leap_Metaphysical-questions-about-Remnants-OF-Electronic-Past_Julu2016_EN.pdf
+Text: `docs/media/transcripts/2016-07_vice-ruins.md`
+
+Sherry。网文为转载。第 6 页作品中的邮箱图像不转录。
+
+## 2016 · LEAP · 关于“电子遗留物”的形而上问题
+
+Leap, "Metaphysical Questions About 'Remnants Of An Electronic Past'", July, 2016
+
+[PDF](pdf/aaajiao_Leap_Metaphysical-questions-about-Remnants-OF-Electronic-Past_Julu2016_EN.pdf) · [逐页 Markdown](transcripts/2016-07_leap-remnants.md) · 2 页 · 原有剪报 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/aaajiao_Leap_Metaphysical-questions-about-Remnants-OF-Electronic-Past_Julu2016_EN.pdf)
+
 Repo: `docs/media/pdf/aaajiao_Leap_Metaphysical-questions-about-Remnants-OF-Electronic-Past_Julu2016_EN.pdf`
 
-## Zao Jiu, "Aaajiao: VR Is Not Fresh, It Decreases The Imagination", by Nuan Da Ren, July, 2016
-http://leoxuprojects.com/wp-content/upload/aaajiao_ZaoJiu_VR-is-not-fresh-it-decreases-the-imagination_July2016_EN.pdf
+Text: `docs/media/transcripts/2016-07_leap-remnants.md`
+
+展评。时间、碑林、《邮件迷航》与《空间》。
+
+## 2016 · 造就 · VR 并不新鲜，它消减了想像力
+
+Zao Jiu, "Aaajiao: VR Is Not Fresh, It Decreases The Imagination", by Nuan Da Ren, July, 2016
+
+[PDF](pdf/aaajiao_ZaoJiu_VR-is-not-fresh-it-decreases-the-imagination_July2016_EN.pdf) · [逐页 Markdown](transcripts/2016-07_zaojiu-vr.md) · 11 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/aaajiao_ZaoJiu_VR-is-not-fresh-it-decreases-the-imagination_July2016_EN.pdf)
+
 Repo: `docs/media/pdf/aaajiao_ZaoJiu_VR-is-not-fresh-it-decreases-the-imagination_July2016_EN.pdf`
 
-## Art Review Asia, "Untitled", by Edward Sanderson, Issue 2, Spring, 2016
-http://leoxuprojects.com/wp-content/upload/aaajiao_Art-Review-Asia_pp99_12Dec-29Feb2016_EN.pdf
+Text: `docs/media/transcripts/2016-07_zaojiu-vr.md`
+
+暖大人。第 4–11 页谈机器共谋、效率、VR 和创作方法。
+
+## 2016 · ArtReview Asia · aaajiao, Untitled
+
+Art Review Asia, "Untitled", by Edward Sanderson, Issue 2, Spring, 2016
+
+[PDF](pdf/aaajiao_Art-Review-Asia_pp99_12Dec-29Feb2016_EN.pdf) · [逐页 Markdown](transcripts/2016-spring_art-review-asia-untitled.md) · 1 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/aaajiao_Art-Review-Asia_pp99_12Dec-29Feb2016_EN.pdf)
+
 Repo: `docs/media/pdf/aaajiao_Art-Review-Asia_pp99_12Dec-29Feb2016_EN.pdf`
 
-## K11 Artoid, "Art Basel Hong Kong Highlights", Issue 7, 2015
-http://leoxuprojects.com/wp-content/upload/aaajiao_K11Artoid_pp12-13_2015_Issue7_EN.pdf
+Text: `docs/media/transcripts/2016-spring_art-review-asia-untitled.md`
+
+Edward Sanderson 评北京杨画廊展览，纸刊第 99 页。
+
+## 2015 · K11 Artoid · Art Basel Hong Kong Highlights
+
+K11 Artoid, "Art Basel Hong Kong Highlights", Issue 7, 2015
+
+[PDF](pdf/aaajiao_K11Artoid_pp12-13_2015_Issue7_EN.pdf) · [逐页 Markdown](transcripts/2015_k11-artoid-basel.md) · 1 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/aaajiao_K11Artoid_pp12-13_2015_Issue7_EN.pdf)
+
 Repo: `docs/media/pdf/aaajiao_K11Artoid_pp12-13_2015_Issue7_EN.pdf`
 
-## Harper’s Bazaar Art, "Both Artist And Internet Aborigine", by Nuo Yi, Issue 371, September, 2015 
-http://leoxuprojects.com/wp-content/upload/aaajiao_Bazaar_pp366-369_Sep2015_Issue371_EN1.pdf
+Text: `docs/media/transcripts/2015_k11-artoid-basel.md`
+
+文件名标第 12–13 页，实得单页，页眉只标第 12 页。中英文并列。
+
+## 2015 · 芭莎艺术 · 是艺术家，也是互联网原住民
+
+Harper’s Bazaar Art, "Both Artist And Internet Aborigine", by Nuo Yi, Issue 371, September, 2015
+
+[PDF](pdf/aaajiao_Bazaar_pp366-369_Sep2015_Issue371_EN1.pdf) · [逐页 Markdown](transcripts/2015-09_bazaar-digital-native.md) · 4 页 · 原有剪报 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/aaajiao_Bazaar_pp366-369_Sep2015_Issue371_EN1.pdf)
+
 Repo: `docs/media/pdf/aaajiao_Bazaar_pp366-369_Sep2015_Issue371_EN1.pdf`
 
-## The Bund, "Find My Methodology After Burning The Fantasy", by Han Jian, Issue 655, August, 2015
-http://leoxuprojects.com/wp-content/upload/aaajiao_The-Bund_pp84-85_Aug2015_Issue655_EN3.pdf
+Text: `docs/media/transcripts/2015-09_bazaar-digital-native.md`
+
+第 4 页有七问。低分辨率，部分小字和署名待核。
+
+## 2015 · 外滩画报 · 烧掉幻想之后，找到了自己的方法论
+
+The Bund, "Find My Methodology After Burning The Fantasy", by Han Jian, Issue 655, August, 2015
+
+[PDF](pdf/aaajiao_The-Bund_pp84-85_Aug2015_Issue655_EN3.pdf) · [逐页 Markdown](transcripts/2015-08_bund-method.md) · 2 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/aaajiao_The-Bund_pp84-85_Aug2015_Issue655_EN3.pdf)
+
 Repo: `docs/media/pdf/aaajiao_The-Bund_pp84-85_Aug2015_Issue655_EN3.pdf`
 
-## Art China, "Blue Is The Color Acquiesced By Computer", by Chen Zian, Issue 112, April, 2015
-http://leoxuprojects.com/wp-content/upload/aaajiao_Art-China_pp84-85_Apr2015_Issue112_EN.pdf
+Text: `docs/media/transcripts/2015-08_bund-method.md`
+
+韩见。对照网文可见《屏幕一代》合作署名与图注。
+
+## 2015 · 艺术当代 · 蓝色是电脑系统默认的颜色
+
+Art China, "Blue Is The Color Acquiesced By Computer", by Chen Zian, Issue 112, April, 2015
+
+[PDF](pdf/aaajiao_Art-China_pp84-85_Apr2015_Issue112_EN.pdf) · [逐页 Markdown](transcripts/2015-04_art-china-blue.md) · 2 页 · 原有剪报 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/aaajiao_Art-China_pp84-85_Apr2015_Issue112_EN.pdf)
+
 Repo: `docs/media/pdf/aaajiao_Art-China_pp84-85_Apr2015_Issue112_EN.pdf`
 
-## Art World, "Wander", by Wang Yiquan, Issue 293, February, 2015 
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_Art-World_Wander_P150-151_Jan-Feb-2015_EN.pdf
+Text: `docs/media/transcripts/2015-04_art-china-blue.md`
+
+《代号：aaajiao》展评。针灸、腿部扫描、《物》和《枯山水》。
+
+## 2015 · 艺术世界 · 漫步
+
+Art World, "Wander", by Wang Yiquan, Issue 293, February, 2015
+
+[PDF](pdf/AAAJIAO_Art-World_Wander_P150-151_Jan-Feb-2015_EN.pdf) · [逐页 Markdown](transcripts/2015-02_art-world-wander.md) · 2 页 · 原有剪报 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_Art-World_Wander_P150-151_Jan-Feb-2015_EN.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_Art-World_Wander_P150-151_Jan-Feb-2015_EN.pdf`
 
-## Modern Weekly, "Deduce 'Alias aaajiao'", by Yan Bing, Issue 842, February, 2015 
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_Modern-Weekly_Deduce-Alias-Aaajiao_P32_20150207_EN.pdf
+Text: `docs/media/transcripts/2015-02_art-world-wander.md`
+
+“多重宇宙”群展评论。第 1 页有《枯山水》图注。
+
+## 2015 · 周末画报 · 推导“代号：aaajiao”
+
+Modern Weekly, "Deduce 'Alias aaajiao'", by Yan Bing, Issue 842, February, 2015
+
+[PDF](pdf/AAAJIAO_Modern-Weekly_Deduce-Alias-Aaajiao_P32_20150207_EN.pdf) · [逐页 Markdown](transcripts/2015-02_modern-weekly-alias.md) · 2 页 · 原有剪报 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_Modern-Weekly_Deduce-Alias-Aaajiao_P32_20150207_EN.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_Modern-Weekly_Deduce-Alias-Aaajiao_P32_20150207_EN.pdf`
 
-## Numéro, "A Mixture of the Tangible and the Intangible", by Yu Bingxia, February, 2015
-http://leoxuprojects.com/wp-content/upload/aaajiao_Numéro_Numéro-A-Mixture-of-the-Tangible-and-the-Intangible_February-2015_EN.pdf
+Text: `docs/media/transcripts/2015-02_modern-weekly-alias.md`
+
+第 2 页的展览年份与同期剪报有出入，保留刊文写法。
+
+## 2015 · Numéro · 徐文恺 虚实一体
+
+Numéro, "A Mixture of the Tangible and the Intangible", by Yu Bingxia, February, 2015
+
+[PDF](pdf/aaajiao_Num%C3%A9ro_Num%C3%A9ro-A-Mixture-of-the-Tangible-and-the-Intangible_February-2015_EN.pdf) · [逐页 Markdown](transcripts/2015-02_numero-tangible.md) · 2 页 · 原有剪报 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/aaajiao_Num%C3%A9ro_Num%C3%A9ro-A-Mixture-of-the-Tangible-and-the-Intangible_February-2015_EN.pdf)
+
 Repo: `docs/media/pdf/aaajiao_Numéro_Numéro-A-Mixture-of-the-Tangible-and-the-Intangible_February-2015_EN.pdf`
 
-## ART289, "Aaajiao, From Creator To New Media Artist", by Qian Qian, Issue 3, January, 2015 
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_ART289_P74-78_Jan-2015_EN.pdf
+Text: `docs/media/transcripts/2015-02_numero-tangible.md`
+
+第 2 页九问。实体、算法、交互与屏幕。
+
+## 2015 · ART289 · 从创客到新媒体艺术家
+
+ART289, "Aaajiao, From Creator To New Media Artist", by Qian Qian, Issue 3, January, 2015
+
+[PDF](pdf/AAAJIAO_ART289_P74-78_Jan-2015_EN.pdf) · [逐页 Markdown](transcripts/2015-01_art289-creator.md) · 5 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_ART289_P74-78_Jan-2015_EN.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_ART289_P74-78_Jan-2015_EN.pdf`
 
-## Art China, "COSMOS at Shanghai 21st Minsheng Art Museum", by Bai Jiafeng, Issue 110, January, 2015
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_ArtChina_COSMOS_P52-55_Jan-2015_EN.pdf
+Text: `docs/media/transcripts/2015-01_art289-creator.md`
+
+人物报道。第 5 页的八问涉及合作署名、创作与职业选择。
+
+## 2015 · 艺术当代 · 科学情怀抑或是修辞游戏？
+
+Art China, "COSMOS at Shanghai 21st Minsheng Art Museum", by Bai Jiafeng, Issue 110, January, 2015
+
+[PDF](pdf/AAAJIAO_ArtChina_COSMOS_P52-55_Jan-2015_EN.pdf) · [逐页 Markdown](transcripts/2015-01_art-china-cosmos.md) · 4 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_ArtChina_COSMOS_P52-55_Jan-2015_EN.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_ArtChina_COSMOS_P52-55_Jan-2015_EN.pdf`
 
-## Kleidoscope, "He Found The Cycle of Piracy - Sharing - Reinventing Generated A New Circle of Creation", by Leo Xu, Launch Issue, January, 2015 
- http://leoxuprojects.com/wp-content/upload/AAAJIAO_KALEIDOSCOPE-ASIA_P36-37_Jan-2015_CN.pdf
+Text: `docs/media/transcripts/2015-01_art-china-cosmos.md`
+
+“多重宇宙”群展。第 1 页为《枯山水》，第 2 页为展评。
+
+## 2015 · Kaleidoscope Asia · 盗版、分享、再造
+
+Kaleidoscope, "He Found The Cycle of Piracy - Sharing - Reinventing Generated A New Circle of Creation", by Leo Xu, Launch Issue, January, 2015
+
+[PDF](pdf/AAAJIAO_KALEIDOSCOPE-ASIA_P36-37_Jan-2015_CN.pdf) · [逐页 Markdown](transcripts/2015-01_kaleidoscope-bilingual.md) · 3 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_KALEIDOSCOPE-ASIA_P36-37_Jan-2015_CN.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_KALEIDOSCOPE-ASIA_P36-37_Jan-2015_CN.pdf`
- 
-## Kleidoscope, "AAAJIAO", by Leo Xu, January, 2015 
-http://leoxuprojects.com/wp-content/upload/aaajiao_Kaleidoscope_aaajiao_January-2015_EN.pdf
+
+Text: `docs/media/transcripts/2015-01_kaleidoscope-bilingual.md`
+
+第 2 页与英文剪报重合。第 3 页收中文 aaajiao 栏，略去邻文。两种语言的数字和措辞有出入。 [另一份扫描的转录](2015-01_kaleidoscope-english.md)
+
+## 2015 · Kaleidoscope · AAAJIAO
+
+Kaleidoscope, "AAAJIAO", by Leo Xu, January, 2015
+
+[PDF](pdf/aaajiao_Kaleidoscope_aaajiao_January-2015_EN.pdf) · [逐页 Markdown](transcripts/2015-01_kaleidoscope-english.md) · 2 页 · 原有剪报 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/aaajiao_Kaleidoscope_aaajiao_January-2015_EN.pdf)
+
 Repo: `docs/media/pdf/aaajiao_Kaleidoscope_aaajiao_January-2015_EN.pdf`
 
-## The Bund, "Watching the Scenery Through the Vanity", by Agnès, January, 2015 
-*http://leoxuprojects.com/wp-content/upload/aaajiao_The-Bund_Watching-the-Scenery-Through-the-Vanity_January-2015_EN.pdf
+Text: `docs/media/transcripts/2015-01_kaleidoscope-english.md`
+
+Leo Xu 撰文。与双语剪报共用英文文章，两份扫描合计一篇。 [另一份扫描的转录](2015-01_kaleidoscope-bilingual.md)
+
+## 2015 · 外滩画报 · 在虚无的描述里看风景
+
+The Bund, "Watching the Scenery Through the Vanity", by Agnès, January, 2015
+
+[PDF](pdf/aaajiao_The-Bund_Watching-the-Scenery-Through-the-Vanity_January-2015_EN.pdf) · [逐页 Markdown](transcripts/2015-01_bund-scenery.md) · 2 页 · 原有剪报 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/aaajiao_The-Bund_Watching-the-Scenery-Through-the-Vanity_January-2015_EN.pdf)
+
 Repo: `docs/media/pdf/aaajiao_The-Bund_Watching-the-Scenery-Through-the-Vanity_January-2015_EN.pdf`
 
-## Iart, "Xu Wenkai: The Screen Generation", by Wang Zhen, January, 2014 
-http://leoxuprojects.com/wp-content/upload/aaajiao_IART_Xu-Wenkai_The-Screen-Generation_P90-93_January-2014_EN.pdf
+Text: `docs/media/transcripts/2015-01_bund-scenery.md`
+
+Agnes。第 2 页为图片。网文按另一月份归档。
+
+## 2014 · 艺术汇 · 徐文恺 屏幕一代
+
+Iart, "Xu Wenkai: The Screen Generation", by Wang Zhen, January, 2014
+
+[PDF](pdf/aaajiao_IART_Xu-Wenkai_The-Screen-Generation_P90-93_January-2014_EN.pdf) · [逐页 Markdown](transcripts/2014-01_iart-screen.md) · 3 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/aaajiao_IART_Xu-Wenkai_The-Screen-Generation_P90-93_January-2014_EN.pdf)
+
 Repo: `docs/media/pdf/aaajiao_IART_Xu-Wenkai_The-Screen-Generation_P90-93_January-2014_EN.pdf`
 
-## The Bund, "The Generation Modulated and Demodulated by Digits", by Mu Yu, Issue 576, January, 2014 
-http://leoxuprojects.com/wp-content/upload/aaajiao_The-Bund_The-generation-modulated-and-demosulated-by-digits_22-January-2014-Issue-576_EN.pdf 
+Text: `docs/media/transcripts/2014-01_iart-screen.md`
+
+纸刊第 90、91、93 页，缺第 92 页。第 90–91 页正文与王针署名的[新浪存档](https://web.archive.org/web/20150623164524id_/http://blog.sina.com.cn/s/blog_759c086f0101b4gb.html)核对相符。
+
+## 2014 · 外滩画报 · 被数码调制与解调的一代
+
+The Bund, "The Generation Modulated and Demodulated by Digits", by Mu Yu, Issue 576, January, 2014
+
+[PDF](pdf/aaajiao_The-Bund_The-generation-modulated-and-demosulated-by-digits_22-January-2014-Issue-576_EN.pdf) · [逐页 Markdown](transcripts/2014-01_bund-generation.md) · 1 页 · 原有剪报 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/aaajiao_The-Bund_The-generation-modulated-and-demosulated-by-digits_22-January-2014-Issue-576_EN.pdf)
+
 Repo: `docs/media/pdf/aaajiao_The-Bund_The-generation-modulated-and-demosulated-by-digits_22-January-2014-Issue-576_EN.pdf`
 
-## Randian, "The Static Generation", by Iona Whittaker, January, 2014
-http://leoxuprojects.com/wp-content/upload/aaajiao_Randian_The-Static-Generation_23January2014_EN.pdf
+Text: `docs/media/transcripts/2014-01_bund-generation.md`
+
+木鱼。关于屏幕与代际经验的独立报道。
+
+## 2014 · 燃点 Randian · The Static Generation
+
+Randian, "The Static Generation", by Iona Whittaker, January, 2014
+
+[PDF](pdf/aaajiao_Randian_The-Static-Generation_23January2014_EN.pdf) · [逐页 Markdown](transcripts/2014-01_randian-static.md) · 4 页 · 补回空文件 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/aaajiao_Randian_The-Static-Generation_23January2014_EN.pdf)
+
 Repo: `docs/media/pdf/aaajiao_Randian_The-Static-Generation_23January2014_EN.pdf`
 
-## THERE IS NO THERE, “aaajiao: Turritopsis Nutricula and Cloud.data” , HUNTER BRAITHWAITE, November, 2011
-http://leoxuprojects.com/wp-content/upload/AAAJIAO_There-is-No-There_Turritopsis-Nutricula-and-Cloud.data_19-November-2011_EN.pdf
+Text: `docs/media/transcripts/2014-01_randian-static.md`
+
+Iona Whittaker。刊头为 2014-01-23，讨论 2013 年开展的《屏幕一代》。译者小字待核。
+
+## 2011 · There Is No There · Turritopsis Nutricula and Cloud.data
+
+THERE IS NO THERE, “aaajiao: Turritopsis Nutricula and Cloud.data” , HUNTER BRAITHWAITE, November, 2011
+
+[PDF](pdf/AAAJIAO_There-is-No-There_Turritopsis-Nutricula-and-Cloud.data_19-November-2011_EN.pdf) · [逐页 Markdown](transcripts/2011-11_there-is-no-there.md) · 4 页 · 原有剪报 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_There-is-No-There_Turritopsis-Nutricula-and-Cloud.data_19-November-2011_EN.pdf)
+
 Repo: `docs/media/pdf/AAAJIAO_There-is-No-There_Turritopsis-Nutricula-and-Cloud.data_19-November-2011_EN.pdf`
 
-- - -
+Text: `docs/media/transcripts/2011-11_there-is-no-there.md`
 
+Hunter Braithwaite。第 1–2 页有重复段落，按页保留。
 
+---
 
-#work/media
+**来自在线索引的 PDF**
+
+## 2018 · Art New England · Take 12: Art + Tech Tackles Our Brave New World
+
+Art New England, Take 12: Art + Tech Tackles Our Brave New World, Christopher Capozzola, March/April 2018, pp. 36–39
+
+[PDF](pdf/2018-03_art-new-england-take-12.pdf) · [逐页 Markdown](transcripts/2018-03_art-new-england.md) · 4 页 · 补入扫描件 · [MIT 网页存档](https://web.archive.org/web/20210720093841id_/https://listart.mit.edu/sites/default/files/ANE_B4P_Full%20Press%20Article_Reduced.pdf) · [期刊目录](https://artnewengland.com/editions/marchapril-2018/)
+
+Repo: `docs/media/pdf/2018-03_art-new-england-take-12.pdf`
+
+Text: `docs/media/transcripts/2018-03_art-new-england.md`
+
+Christopher Capozzola，第 36–39 页。第 4 页提及 Gfwlist。末栏裁边缺字用方括号标示。
+
+## 2021 · Art-Ba-Ba · 陈嘉莹 × aaajiao，互联网中的“活着”和“死亡”
+
+Art-Ba-Ba, 陈嘉莹 × aaajiao, 2021-10-17
+
+[PDF](pdf/2021-10_art-ba-ba-internet-life-death.pdf) · [逐页 Markdown](transcripts/2021-10_art-ba-ba.md) · 20 页 · 补入网页存档 · [刊文](https://mp.weixin.qq.com/s/lt0yJmb2c0mbNleburUywQ) · 同期网页存档和本地 PDF
+
+Repo: `docs/media/pdf/2021-10_art-ba-ba-internet-life-death.pdf`
+
+Text: `docs/media/transcripts/2021-10_art-ba-ba.md`
+
+第 5–17 页六组对谈。按同期网页存档核字。旧稿首问、末问有改写。第 18–20 页无访谈正文。

@@ -1,5 +1,7 @@
 # aaajiao：“用户、爱、高频交易”
 
+> [逐页稿](../transcripts/2017-06_artforum-user.md) · [PDF](../pdf/AAAJIAO_Artforum_aaajiao-User-love-high-frequency-trading_2017_EN6.pdf)
+
 **来源**: Artforum 艺术论坛中文网
 **作者**: 李宁
 **日期**: 2017年5月-7月

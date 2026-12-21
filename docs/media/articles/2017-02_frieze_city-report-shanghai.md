@@ -1,5 +1,7 @@
 # City Report: Shanghai
 
+> [逐页稿](../transcripts/2017-02_frieze-shanghai.md) · [PDF](../pdf/AAAJIAO_Frieze_City-report-Shanghai_2017_EN.pdf) · PDF 仅收部分内容，保留此处较长的网页版本。
+
 ## Is the city stepping out of Beijing's shadow as China's art capital?
 
 **来源**: Frieze Magazine

@@ -1,5 +1,7 @@
 # 陈嘉莹 x aaajiao｜互联网中的"活着"和"死亡"
 
+> [逐页稿](../transcripts/2021-10_art-ba-ba.md) · [PDF](../pdf/2021-10_art-ba-ba-internet-life-death.pdf) · 下文为旧整理稿。首问和末问经过改写，引用请查逐页稿。
+
 **来源**: Art-Ba-Ba 微信公众号
 **日期**: 2021年
 **原文链接**: https://mp.weixin.qq.com/s/lt0yJmb2c0mbNleburUywQ

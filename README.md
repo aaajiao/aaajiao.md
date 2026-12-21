@@ -22,9 +22,12 @@ This repo contains an **aaajiao agent skill** — a distillation of the artist's
 
 - **[`skills/aaajiao/SKILL.md`](skills/aaajiao/SKILL.md)** — core distillation: identity, double helix framework, concept-as-filter methodology, vocabulary, voice rules
 - **[`skills/aaajiao/references/growth-log.md`](skills/aaajiao/references/growth-log.md)** — dated growth entries: what each dialogue changed, what aaajiao confirmed, what stays open
-- **`docs/`** — knowledge base: interview transcripts, project dossiers, dialogue deposits, concept cards, source ledgers, media coverage (58 articles + 40 PDFs), and an archive
+- **[Interview and work guide](skills/aaajiao/references/media-guide.md)** — find aaajiao’s answers and critical accounts by topic, with page references and notes on editions.
+- **[PDF index](docs/media/print-index.md)** — 43 PDFs paired with 43 Markdown transcripts, covering 167 pages. Check quotations against the scan.
+- **[Online index](docs/media/online-index.md)** — 58 web records, 12 editorial notes, two entries recovered from PDFs and two external links without local text.
+- **[Knowledge base](docs/INDEX.md)** — interview transcripts, project dossiers, dialogue deposits, concept cards, source ledgers and historical records.
 
-All reference documents are public in this repo. The skill reads them via GitHub raw URLs — no local files needed.
+The skill reads local documents first and fetches missing records from GitHub. To check a checkout, run `python3 scripts/check-media.py`. With Poppler installed, the check also reads the page count from every PDF.
 
 ### Install
 
@@ -60,7 +63,7 @@ npx skills update
 Read https://raw.githubusercontent.com/aaajiao/aaajiao.md/main/skills/aaajiao/SKILL.md
 ```
 
-The `docs/` knowledge base lives on GitHub and is always fetched fresh by the agent at runtime.
+Installed copies include the interview guide and growth log. The guide links to the source records in this repository.
 
 ## API
 

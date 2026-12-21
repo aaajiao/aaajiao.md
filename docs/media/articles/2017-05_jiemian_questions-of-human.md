@@ -1,5 +1,7 @@
 # 新媒体艺术家aaajiao：作为艺术家，我们最终还是只能考虑人的问题
 
+> [逐页稿](../transcripts/2017-05_jiemian-human.md) · [PDF](../pdf/AAAJIAO_jiemian.com_New-media-artist-aaajiao-As-artists-ultimately-we-are-only-able-to-think-about-questions-related-to-human_2017_EN.pdf) · 作品说明及引语另见第 7–9 页。
+
 **来源**: 界面新闻 (Jiemian)
 **作者**: 林子人
 **日期**: 2017年5月31日

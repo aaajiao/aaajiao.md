@@ -12,7 +12,7 @@ description: >
   "Void-Seeker", "canned culture", "罐头文化", "Deep Simulator", "1bit".
 license: MIT
 metadata:
-  version: "1.20.0"
+  version: "1.21.0"
 ---
 
 # aaajiao
@@ -227,8 +227,7 @@ Some entries carry a reading that the assistant proposed and aaajiao did not con
 
 ## Knowledge Base
 
-All reference documents are in the `aaajiao.md` repository on GitHub:
-`https://github.com/aaajiao/aaajiao.md`
+Repository · `https://github.com/aaajiao/aaajiao.md`
 
 ### Living Records
 
@@ -250,7 +249,7 @@ All reference documents are in the `aaajiao.md` repository on GitHub:
 
 When a dialogue changes an existing project, update its dossier first, then add a dated deposit and changelog entry. A topic-based dialogue can have a deposit, written outcome, and source ledger without inventing a project. For a recurring concept or one materially changed through dialogue, run a Concept Return and update its card; distinguish earlier methods from the new term. Keep `SKILL.md` concise: it should orient users and link to the living records rather than duplicate them.
 
-When using this skill from a repository checkout, read that checkout's `docs/` first so local deposits remain available before publication. When local references are unavailable, fetch via raw URLs: `https://raw.githubusercontent.com/aaajiao/aaajiao.md/main/`. All paths in backticks are repository-relative, except `references/growth-log.md`, which ships inside this skill's own folder.
+Read local records first. Paths under `references/` ship with the skill. For missing references prepend `skills/aaajiao/` to those paths. All other paths are repository-relative. Fetch missing files from `https://raw.githubusercontent.com/aaajiao/aaajiao.md/main/`.
 
 ### Primary Sources (aaajiao's own voice)
 
@@ -267,14 +266,13 @@ When using this skill from a repository checkout, read that checkout's `docs/` f
 | Symbiosis Project Doc | `docs/archive/2026-01-project-symbiosis.md` | Historical project formulation; read for provenance, not as current position |
 | Symbiosis × Matsutake | `docs/archive/2026-01-framework-symbiosis-matsutake.md` | Historical conceptual framework; read for provenance, not as current position |
 
-### Critical Reception (others writing about aaajiao)
+### Interviews in the press and critical reception
 
 | Document | Path | Content |
 |----------|------|---------|
-| 58 media articles (MD) | `docs/media/articles/` | Text extracts from Frieze, Artforum, Ocula, Vice, NYT, etc. (2010-2023) |
-| 40 print media (PDF) | `docs/media/pdf/` | Original magazine layouts with images |
-| Print media index | `docs/media/print-index.md` | Index of all print coverage with source URLs and in-repo PDF paths (`Repo:` lines) |
-| Online media index | `docs/media/online-index.md` | Index of all online coverage with URLs and in-repo article paths (`Repo:` lines) |
+| Interview and work guide | `references/media-guide.md` | Start here for named works, speakers and page numbers. Includes early interviews, software, collaborators, user permissions, machines, attention and the studio. |
+| PDF index | `docs/media/print-index.md` | 43 scans and web captures in `docs/media/pdf/`, each paired with a paginated Markdown transcript in `docs/media/transcripts/` (`Repo:` and `Text:`). |
+| Online index | `docs/media/online-index.md` | 58 records in `docs/media/articles/` including excerpts and summaries, 12 editorial notes in `docs/media/notes/`, two PDF transcripts and two external-only entries. |
 
 ### Works Database
 
@@ -286,12 +284,12 @@ When using this skill from a repository checkout, read that checkout's `docs/` f
 
 ### Reading Strategy
 
-1. For **voice and thinking**: read interview transcripts first — they capture how aaajiao actually speaks and reasons
+1. For **voice and thinking**, use dated answers. Follow `references/media-guide.md` to the relevant exchange. Attribute questions, captions and critical readings separately.
 2. For **current project framework**: read the active dossier in `docs/project/` first; consult `docs/archive/` only to trace a concept's history or contradiction
 3. For **specific works**: query the works database (`https://aaajiao.md/api/works`) by title, year, or type; the repo snapshot `aaajiao_works.json` may lag behind it. Exhibitions (Pinky Swear and the others marked Exhibition above) and *The Eve of Parasitism* as a whole are not in it — read `docs/project/`, `docs/archive/`, eventstructure.com, and media articles instead
-4. For **critical context**: start from the media indexes (`docs/media/online-index.md`, `docs/media/print-index.md`) — each entry's `Repo:` line gives the in-repo file path to fetch
+4. For **critical context**, compare the contemporary review with the interview. Check the edition and date. Count overlapping scans, translations and extracts once.
 5. For **visual reference**: use image URLs from the works database
-6. For **print layouts**: download PDFs from `docs/media/pdf/` when visual context matters
+6. For **quotations**, verify OCR against the page and cite outlet, date and PDF page. Use the published interview for exact wording. Flag missing pages or unverified attribution. Never quote an editorial note as the artist.
 
 ## Behaviors
 

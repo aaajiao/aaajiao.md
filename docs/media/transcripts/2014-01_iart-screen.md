@@ -4,7 +4,7 @@ Iart, "Xu Wenkai: The Screen Generation", by Wang Zhen, January, 2014
 
 [PDF 原页](../pdf/aaajiao_IART_Xu-Wenkai_The-Screen-Generation_P90-93_January-2014_EN.pdf) · 3 页 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/aaajiao_IART_Xu-Wenkai_The-Screen-Generation_P90-93_January-2014_EN.pdf) · [相关网文记录](../articles/2014-01_yishuhui_screen-generation.md)
 
-> 纸刊第 90、91、93 页，缺第 92 页。第 90–91 页正文与王针署名的[新浪存档](https://web.archive.org/web/20150623164524id_/http://blog.sina.com.cn/s/blog_759c086f0101b4gb.html)核对相符。
+> 这份画廊剪报只收第 90、91、93 页。第 92 页采访见[工作室四页版](2014-01_iart-screen-90-93.md#page-3)。第 90–91 页正文与王针署名的[新浪存档](https://web.archive.org/web/20150623164524id_/http://blog.sina.com.cn/s/blog_759c086f0101b4gb.html)核对相符。
 >
 > OCR，按 PDF 分页。引用前请核对版面，尤其是人名、数字和小字图注。
 

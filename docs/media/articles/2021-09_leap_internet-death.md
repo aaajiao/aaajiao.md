@@ -1,13 +1,25 @@
 # LEAP 展览观 | 呼吸的碎片——死于互联网之后
 
-> 本条为 2021 年展评摘录。另见 xindi 的 [LEAP 中文刊文](https://www.leapleapleap.com/2022/03/aaajiao%EF%BC%9A%E6%88%91%E6%AD%BB%E4%BA%8E%E4%BA%92%E8%81%94%E7%BD%91/?lang=zh-hans)（2022-03-23）和[秋冬刊目录](https://www.leapleapleap.com/leap_issue/leap-f-w-2021-connected/)。旧索引提及的纸刊 PDF 尚未找到。
+> 本条保留 2021 年 9 月的旧摘录。另有[秋冬刊开篇逐页稿](../transcripts/2021-fw_leap-internet-opening.md)与[跨页图](../pdf/2021-fw_leap-internet-opening.pdf)。展评中的第一人称属于作者 xindi。
 
 **来源**: LEAP 艺术界 (via Telegraph)
 **日期**: 2021年9月28日
 **原文链接**: https://mp.weixin.qq.com/s/kY5zn2icrbkOXOV5L6vvSw
 **备份链接**: https://telegra.ph/LEAP-%E5%B1%95%E8%A7%88%E8%A7%82--%E5%91%BC%E5%90%B8%E7%9A%84%E7%A2%8E%E7%89%87%E6%AD%BB%E4%BA%8E%E4%BA%92%E8%81%94%E7%BD%91%E4%B9%8B%E5%90%8E-09-28
 
----
+## 版本与续文
+
+[秋冬刊目录](https://www.leapleapleap.com/leap_issue/leap-f-w-2021-connected/) · [中文刊文](https://www.leapleapleap.com/2022/03/aaajiao%EF%BC%9A%E6%88%91%E6%AD%BB%E4%BA%8E%E4%BA%92%E8%81%94%E7%BD%91/?lang=zh-hans) · [英文刊文](https://www.leapleapleap.com/2022/03/aaajiao-i-was-dead-on-the-internet/)
+
+2021 秋冬刊收录了 xindi 的展评，网站中英文版均在 2022 年 3 月 23 日上线，英译为 Hu Tianxiu。现存跨页右侧是第 203 页，最后一栏在描写柱上的小屏幕时中断。后续印刷页码未核实。
+
+### 刊方网页后半篇导读
+
+- 在《共识、地缘政治、链、电池》的图注附近，作者把柱上录屏的声响、加载图标和作品题名放在一起读。
+- 写到窗户时，作者把肉、鸟、雪人、植物等日常影像与《biubiu》的菲林片联系起来。光线如何穿过材料，成为观察这些手机影像的另一条线索。
+- 文章结尾从现场的椅子和蒲扇转到海报上的瓢虫，再写到柏林与上海之间断续的开幕连线。最后一段回看 2017 年的《我憎恨人但我爱你》。
+
+## 旧摘录
 
 **aaajiao：我死于互联网**
 **I was dead on the Internet**

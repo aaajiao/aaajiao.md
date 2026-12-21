@@ -16,6 +16,10 @@
 ![Photo illustration by Adam Ferriss](https://static01.nyt.com/images/2017/01/01/magazine/01ontech2/01ontech2-master675-v2.jpg)
 *Photo illustration by Adam Ferriss. Source photograph by View Pictures/UIG, via Getty Images.*
 
+## aaajiao in the archived article
+
+In [the archived essay](https://web.archive.org/web/20171005124322/https://www.nytimes.com/2016/12/27/magazine/finding-inspiration-for-art-in-the-betrayal-of-privacy.html), find the paragraph on Basel immediately before Sondra Perry. Wortham describes a machine printing the list of websites blocked in China. The passage gives the handle Aaajiao. For the work title, compare the [LEAP caption on PDF page 7](../transcripts/2017-04_leap-network-society.md#page-7).
+
 ## Summary
 
 This article explores how contemporary artists are creating work that reflects the dark side of our digital footprint and the erosion of privacy in the age of surveillance. The piece discusses an exhibition called "The Glass Room" organized by the Tactical Technology Collective in Berlin, which took over a gallery in Lower Manhattan to educate visitors about privacy and data security through art and interactive displays.

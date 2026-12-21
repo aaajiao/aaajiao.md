@@ -30,6 +30,10 @@ The article explains the fair's structure:
 - **Survey**: Historical projects
 - **Public**: Outdoor sculptures and installations in Collins Park
 
+## aaajiao in the archived article
+
+Read the section **Leo Xu Projects, Shanghai / Nova** in the [archived report](https://web.archive.org/web/20161204222103/http://www.nytimes.com/2016/12/01/arts/7-notable-debuts-at-art-basel-miami-beach.html). Ted Loos lists Xu Wenkai (Aaajiao), Cui Jie and Liu Shiyuan in *Shanghai: A New Ballardian Vision*. The installation is a group presentation. The painting *Building of Eagles* is by Cui Jie. For a contemporary selection from the fair, see the [Artsy clipping](../transcripts/2016-12_artsy-art-basel.md).
+
 ## Featured Galleries
 
 ### The Box, Los Angeles / Survey

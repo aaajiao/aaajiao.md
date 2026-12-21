@@ -2,6 +2,18 @@
 
 All notable changes to the aaajiao skill are documented here.
 
+## 1.21.1 — 2026-12-21
+
+### Added
+
+- The studio scans of *I ART* pp. 90–93 restore [Wang Zhen’s eight questions](docs/media/transcripts/2014-01_iart-screen-90-93.md#page-3). The three-page gallery clipping remains available.
+- A [LEAP opening spread](docs/media/transcripts/2021-fw_leap-internet-opening.md) recovered from a 2024 media compilation preserves the beginning of xindi’s review. The [edition note](docs/media/articles/2021-09_leap_internet-death.md) links to the complete Chinese and English web editions. The remaining print pages are still missing.
+- NTU and UNArt now have bibliographic records. All 74 online entries have Markdown files. The check verifies coverage per entry and distinguishes these two records from article text.
+
+### Changed
+
+- Added source locations to the New York Times summaries, separated the Guardian’s reporting from earlier commentary and flagged limits on two German-language excerpts. These are editorial checks. Core, Voice and Growth Log are unchanged.
+
 ## 1.21.0 — 2026-12-21
 
 ### Added

@@ -46,8 +46,10 @@ This index distinguishes active working knowledge from revision material, histor
 | Start here | Coverage |
 |---|---|
 | [Interview and work guide](../skills/aaajiao/references/media-guide.md) | Questions, outlets, works, page numbers and edition differences, including interviews filed under media |
-| [PDF and transcript index](media/print-index.md) | 43 PDF files, 167 pages. Each record links to the PDF and its page-by-page Markdown. Check the scan before quoting. |
-| [Online index](media/online-index.md) | 74 entries. Distinguishes web records, reading notes, PDF transcriptions and external links. |
+| [PDF and transcript index](media/print-index.md) | 45 PDF files, 172 pages. Each record links to the PDF and its page-by-page Markdown. Check the scan before quoting. |
+| [Online index](media/online-index.md) | 74 Markdown records. The NTU and UNArt records establish bibliographic details only. |
+| [I ART, 2014, page 92](media/transcripts/2014-01_iart-screen-90-93.md#page-3) | Eight questions from Wang Zhen on *The Screen Generation*. Only the studio copy includes this interview page. |
+| [LEAP, Fall/Winter 2021](media/transcripts/2021-fw_leap-internet-opening.md) | Opening spread of xindi’s review. See the [edition note](media/articles/2021-09_leap_internet-death.md) for the publisher’s complete web versions. |
 | [Ocula, 2021](interview/2021_ocula_metagame_full.md) · [Chinese excerpts](interview/2021_ocula_metagame.md) | Stephanie Bailey’s 17 published questions and answers. The three Chinese excerpts also appear in the media directory. |
 | [Secondhand Experience, 2025, Chinese](interview/2025_secondhand-experience_podcast_cn.md) · [English](interview/2025_secondhand-experience_podcast_en.md) | Two language versions of one podcast. Six chapters on technology, power, identity and creative practice. |
 | [Deep Simulator, 2026](interview/2026_deep-simulator_written-interview_en.md) | Six written answers. See Sources below for the related ledger. |

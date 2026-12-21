@@ -1,8 +1,8 @@
 # Print media and archived PDFs / 剪报与原页
 
-共 43 份 PDF、167 页，每份各有一份按页整理的 Markdown。下方保留原索引次序，末尾另列两份来自在线索引的文件。按主题选读可查[采访与作品导读](../../skills/aaajiao/references/media-guide.md)，网站记录见[在线索引](online-index.md)。
+共 45 份 PDF、172 页，每份各有一份按页整理的 Markdown。下方保留原索引次序，末尾列出网文附件和补入的原页。按主题选读可查[采访与作品导读](../../skills/aaajiao/references/media-guide.md)，网站记录见[在线索引](online-index.md)。
 
-- 2026-12-21 核查时，原 40 个路径中有 21 个自首次入库起就是空文件。本次从画廊原链接补回，在各条标注“补回空文件”。其余 19 份保留原文件。另补 ArtAsiaPacific、Art New England 和 Art-Ba-Ba。
+- 2026-12-21 核查时，原 40 个路径中有 21 个自首次入库起就是空文件。本次从画廊原链接补回，在各条标注“补回空文件”。其余 19 份保留原文件。另补 ArtAsiaPacific、Art New England、Art-Ba-Ba、《艺术汇》四页本与 LEAP 开篇跨页。
 - 页码按 PDF 从 1 起算。文字稿保留文章、访谈和相关图注，略去重复信笺、网页控件、广告及无关栏目。图像页也列页码。剪报的页数只说明收到的材料范围。
 - 署名、语言、日期以原页为准。文件名里的 EN 有时只是英文题录。OCR 供检索，引用要对照原页。两份 Kaleidoscope 共用英文稿，同题网文与剪报也可能重叠。
 - `Repo:` 和 `Text:` 是仓库路径。使用 GitHub raw 时在路径前加 `https://raw.githubusercontent.com/aaajiao/aaajiao.md/main/`，对文件名作 URL 编码。
@@ -451,7 +451,7 @@ Text: `docs/media/transcripts/2015-01_bund-scenery.md`
 
 Agnes。第 2 页为图片。网文按另一月份归档。
 
-## 2014 · 艺术汇 · 徐文恺 屏幕一代
+## 2014 · 艺术汇 · 徐文恺 屏幕一代（画廊剪报）
 
 Iart, "Xu Wenkai: The Screen Generation", by Wang Zhen, January, 2014
 
@@ -461,7 +461,7 @@ Repo: `docs/media/pdf/aaajiao_IART_Xu-Wenkai_The-Screen-Generation_P90-93_Januar
 
 Text: `docs/media/transcripts/2014-01_iart-screen.md`
 
-纸刊第 90、91、93 页，缺第 92 页。第 90–91 页正文与王针署名的[新浪存档](https://web.archive.org/web/20150623164524id_/http://blog.sina.com.cn/s/blog_759c086f0101b4gb.html)核对相符。
+此版只有第 90、91、93 页。[完整四页转录](transcripts/2014-01_iart-screen-90-93.md#page-3)含第 92 页采访。第 90–91 页正文与王针署名的[新浪存档](https://web.archive.org/web/20150623164524id_/http://blog.sina.com.cn/s/blog_759c086f0101b4gb.html)核对相符。
 
 ## 2014 · 外滩画报 · 被数码调制与解调的一代
 
@@ -526,3 +526,31 @@ Repo: `docs/media/pdf/2021-10_art-ba-ba-internet-life-death.pdf`
 Text: `docs/media/transcripts/2021-10_art-ba-ba.md`
 
 第 5–17 页六组对谈。按同期网页存档核字。旧稿首问、末问有改写。第 18–20 页无访谈正文。
+
+---
+
+**从工作室扫描和早期媒体汇编补入的原页**
+
+## 2014 · 艺术汇 · 徐文恺 屏幕一代（完整四页）
+
+《艺术汇》2014 年 1 月刊，第 90–93 页。采访、编辑为王针。
+
+[PDF](pdf/2014-01_iart-screen-90-93.pdf) · [逐页 Markdown](transcripts/2014-01_iart-screen-90-93.md) · 4 页
+
+Repo: `docs/media/pdf/2014-01_iart-screen-90-93.pdf`
+
+Text: `docs/media/transcripts/2014-01_iart-screen-90-93.md`
+
+工作室原始扫描按印刷页序合为一份 PDF。前两页为导言与评论，[第三页的八组问答](#page-3)只见于这份四页版，末页是作品图。两版合计一篇。
+
+## 2021 · LEAP · aaajiao：我死于互联网（开篇跨页）
+
+《艺术界》2021 秋冬刊《心手相连》 / CONNECTED · 展评 · xindi 撰文，网刊英译署名 Hu Tianxiu。
+
+[PDF](pdf/2021-fw_leap-internet-opening.pdf) · [逐页 Markdown](transcripts/2021-fw_leap-internet-opening.md) · 1 页
+
+Repo: `docs/media/pdf/2021-fw_leap-internet-opening.pdf`
+
+Text: `docs/media/transcripts/2021-fw_leap-internet-opening.md`
+
+2024 年留存的在线媒体资料汇编第 12 页嵌有此跨页。将其中的图像无损封装成单页 PDF。右页标为 203，按三栏阅读顺序转录。文字止于半句。续文见刊方网页，未取得后续印刷页。

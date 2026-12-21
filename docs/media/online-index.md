@@ -1,8 +1,8 @@
 # Online media / 在线资料
 
-74 条索引中，58 条已存有 Markdown 记录，包含摘要和节选。另有 2 条从 PDF 恢复正文，12 条补入带出处的导读，2 条仅存外链。本文按旧索引顺序排列。同一篇的网页、剪报和译本可能重合。
+74 条索引中，58 条已存有 Markdown 记录，包含摘要和节选。另有 2 条从 PDF 恢复正文，12 条补入带出处的导读，2 条补入书目查证记录，尚无原文。每项均有独立的 Markdown 文件。本文按旧索引顺序排列。同一篇的网页、剪报和译本可能重合。
 
-从[采访与作品导读](../../skills/aaajiao/references/media-guide.md)按主题选读，或查[剪报与原页](print-index.md)。`Repo:` 后为仓库相对路径。网文中的外部图片链接可能失效。编辑导读只能用于找原文。
+从[采访与作品导读](../../skills/aaajiao/references/media-guide.md)按主题选读，或查[剪报与原页](print-index.md)。`Repo:` 后为仓库相对路径。网文中的外部图片链接可能失效。引用前请查原文。书目记录只能用于确认条目和检索线索。
 
 ## aaajiao and the Management of Meaning, Sep 2010
 
@@ -42,7 +42,7 @@ http://www.globaltimes.cn/content/838988.shtml
 
 ## 徐文恺  屏幕一代 - 艺术汇, Jan 2014
 
-[网文记录](articles/2014-01_yishuhui_screen-generation.md) · [逐页稿](transcripts/2014-01_iart-screen.md) · [PDF](pdf/aaajiao_IART_Xu-Wenkai_The-Screen-Generation_P90-93_January-2014_EN.pdf) · 纸刊已有逐页稿，缺纸本第 92 页。正文另核对新浪存档。
+[网文记录](articles/2014-01_yishuhui_screen-generation.md) · [第 92 页八组问答](transcripts/2014-01_iart-screen-90-93.md#page-3) · [四页 PDF](pdf/2014-01_iart-screen-90-93.pdf) · [画廊三页版](transcripts/2014-01_iart-screen.md)
 
 Repo: `docs/media/articles/2014-01_yishuhui_screen-generation.md`
 
@@ -200,7 +200,7 @@ http://cn.nytstyle.com/culture/20160315/t15iht-rartchina/
 
 ## New York Times: Opening Doors in China for Creations Old and New,  Mar 2016
 
-[网文记录](articles/2016-03_nyt_opening-doors-china.md) · 英文摘要，另有中文报道。
+[网文记录](articles/2016-03_nyt_opening-doors-china.md) · 英文摘要与原文段落定位，另有[中文版](articles/2016-03_nyt_digital-art-china.md)。
 
 Repo: `docs/media/articles/2016-03_nyt_opening-doors-china.md`
 
@@ -388,7 +388,7 @@ https://www.nytimes.com/2016/12/27/magazine/finding-inspiration-for-art-in-the-b
 
 ## Creativity in the digital age: how has the internet affected the art world?, 2018
 
-[网文记录](articles/2018-02_guardian_creativity-digital-age.md) · 主题提要。
+[网文记录](articles/2018-02_guardian_creativity-digital-age.md) · 已核对原文中有关打印装置的段落，旧主题提要另列。
 
 Repo: `docs/media/articles/2018-02_guardian_creativity-digital-age.md`
 
@@ -404,7 +404,9 @@ https://listart.mit.edu/sites/default/files/ANE_B4P_Full%20Press%20Article_Reduc
 
 ## Final Hyperessay: Be cautious of technological change – aaajiao, 2018
 
-仅有外链，未取得可核对的正文。
+[书目与查证记录](notes/2018_ntu_hyperessay-technological-change.md) · 未取得正文。
+
+Repo: `docs/media/notes/2018_ntu_hyperessay-technological-change.md`
 
 https://oss.adm.ntu.edu.sg/n1705288d/
 
@@ -534,7 +536,9 @@ https://telegra.ph/aaajiao%E8%B0%88%E7%8E%B0%E5%AE%9E%E7%9A%84%E6%A8%A1%E6%8B%9F
 
 ## aaajiao：漫步在莫比乌斯带的屏幕中 - unart, July 2020
 
-仅有外链，未取得可核对的正文。
+[书目与查证记录](notes/2020-07_unart_wander-in-the-screen-of-mobius.md) · 未取得正文。
+
+Repo: `docs/media/notes/2020-07_unart_wander-in-the-screen-of-mobius.md`
 
 https://mag.unart.org.cn/magazineManage/static/weapp/article.html?id=31
 
@@ -564,7 +568,7 @@ https://telegra.ph/aaajiao%E8%BF%99%E6%98%AF%E6%88%91%E5%AF%B9%E5%85%83%E6%B8%B8
 
 ## LEAP 展览观 | 呼吸的碎片——死于互联网之后 Sep 2021
 
-[网文记录](articles/2021-09_leap_internet-death.md) · 本条为 2021 年展评摘录。另见 xindi 的 [LEAP 中文刊文](https://www.leapleapleap.com/2022/03/aaajiao%EF%BC%9A%E6%88%91%E6%AD%BB%E4%BA%8E%E4%BA%92%E8%81%94%E7%BD%91/?lang=zh-hans)（2022-03-23）和[秋冬刊目录](https://www.leapleapleap.com/leap_issue/leap-f-w-2021-connected/)。旧索引提及的纸刊 PDF 尚未找到。
+[旧摘录及续文导读](articles/2021-09_leap_internet-death.md) · [开篇跨页转录](transcripts/2021-fw_leap-internet-opening.md) · [PDF](pdf/2021-fw_leap-internet-opening.pdf) · [刊方中文全文](https://www.leapleapleap.com/2022/03/aaajiao%EF%BC%9A%E6%88%91%E6%AD%BB%E4%BA%8E%E4%BA%92%E8%81%94%E7%BD%91/?lang=zh-hans) · [英文全文](https://www.leapleapleap.com/2022/03/aaajiao-i-was-dead-on-the-internet/)。尚缺后续纸刊版面。
 
 Repo: `docs/media/articles/2021-09_leap_internet-death.md`
 
@@ -584,7 +588,7 @@ https://mp.weixin.qq.com/s/lt0yJmb2c0mbNleburUywQ
 
 ## *«Ein Crossover aus Manga-Ästhetik, Game-Welten und Sci-Fi-Fantasien»* Jun 2022
 
-[网文记录](articles/2022-06_bazonline_manga-aesthetik.md) · 付费文章开头节选。
+[网文记录](articles/2022-06_bazonline_manga-aesthetik.md) · 付费文章开头节选，可读部分未见 aaajiao 具名段落。
 
 Repo: `docs/media/articles/2022-06_bazonline_manga-aesthetik.md`
 

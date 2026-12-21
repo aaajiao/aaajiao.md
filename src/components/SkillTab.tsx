@@ -54,15 +54,15 @@ export function SkillTab() {
 // references/growth-log.md — dated entries in full
 // references/media-guide.md — topics and pages
 //
-// docs/ — the knowledge base (201 files)
+// docs/ — the knowledge base (207 files)
 //   interview/     5 records (podcast, Ocula, written)
 //   project/       The Eve of Parasitism dossier
 //   dialogues/     dated deposits + written outcomes
 //   concepts/      concept cards
 //   research/      source ledgers
 //   archive/       letter, application, superseded docs
-//   media/         43 PDFs + 43 transcripts (167 pages)
-//                  58 web records + 12 reading notes
+//   media/         45 PDFs + 45 transcripts (172 pages)
+//                  58 web records + 14 notes
 //
 // aaajiao_works.json — 170-work snapshot`,
     },

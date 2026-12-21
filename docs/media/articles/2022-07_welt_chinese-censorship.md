@@ -11,6 +11,8 @@
 
 ---
 
+> 仅能核对导语和首问。下方主题清单来自旧整理稿，不能替代回答原文。另有 [2021 年陈嘉莹对谈第 5 页](../transcripts/2021-10_art-ba-ba.md#page-5)，可对照微博账号与《我死于互联网》的关系。两场采访各自独立。
+
 ## Beschreibung
 
 Eines Morgens wachte der Künstler aaajiao auf und es gab ihn nicht mehr. Wegen der chinesischen Regierung. "Wenn dein Weibo-Konto gelöscht wird, bist du wirklich gelöscht", sagt er. Ein Gespräch über eine Atmosphäre der Angst und zunehmende Selbstzensur.

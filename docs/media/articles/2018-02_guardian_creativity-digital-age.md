@@ -1,12 +1,19 @@
 # Creativity in the digital age: how has the internet affected the art world?
 
 **来源**: The Guardian
+**作者**: Nadja Sayej
 **日期**: 2018年2月2日
 **原文链接**: https://www.theguardian.com/artanddesign/2018/feb/02/art-in-the-age-of-the-internet-exhibition-boston
 
 ---
 
-## Article Content
+## Source check
+
+In [the published article](https://www.theguardian.com/artanddesign/2018/feb/02/art-in-the-age-of-the-internet-exhibition-boston), find **States of Surveillance** and the paragraph after the image of Kate Cooper’s *Rigged*. Sayej describes aaajiao’s printer producing a list of blocked sites. The observation on visibility is curator Eva Respini’s. The article uses *The Great Firewall of China*. For the title *Gfwlist*, see the [contemporary exhibition record](../transcripts/2018-03_art-new-england.md#page-4).
+
+## Earlier editorial notes
+
+The notes below include broader themes that the source does not establish. Do not attribute them to the author, curator or artist.
 
 The internet has fundamentally transformed how art is created, distributed, and consumed. From social media platforms that democratize artistic visibility to digital tools that expand creative possibilities, the digital age has reshaped the art world in profound ways.
 

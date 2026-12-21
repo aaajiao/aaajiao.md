@@ -51,6 +51,35 @@ def check_pair(pdf, text):
     return count
 
 
+def check_online(articles, notes, texts):
+    entries = read(MEDIA / "online-index.md").split("\n## ")[1:]
+    require(entries, "empty online index")
+    media_records = articles | notes | texts
+    primary = set()
+    bibliography = 0
+    for entry in entries:
+        title = entry.splitlines()[0]
+        paths = re.findall(r"^Repo: `([^`]+)`$", entry, re.M)
+        records = [path for path in paths if path in media_records]
+        require(records, f"no media Markdown record: {title}")
+        record = records[0]
+        require(record not in primary, f"duplicate online record: {record}")
+        primary.add(record)
+        for path in paths:
+            target = ROOT / path
+            require(target.is_file() and target.stat().st_size, f"empty or missing: {path}")
+        content = read(ROOT / record)
+        require(content.startswith("# ") and content.partition("\n")[2].strip(),
+                f"missing title or body: {record}")
+        if "\n> 书目记录" in content:
+            bibliography += 1
+            require("未取得正文" in entry, f"unmarked bibliographic record: {record}")
+    missing = (articles | notes) - primary
+    require(not missing, f"not indexed: {missing}")
+    print(f"{len(entries)} online entries with distinct Markdown records, "
+          f"including {bibliography} bibliography-only records.")
+
+
 def main():
     pdfs = files("pdf", "pdf")
     texts = files("transcripts", "md")
@@ -69,12 +98,7 @@ def main():
         require(actual == expected, f"index and directory differ: {actual ^ expected}")
     pages = sum(check_pair(*pair) for pair in pairs)
 
-    online = read(MEDIA / "online-index.md")
-    listed = set(re.findall(r"^Repo: `([^`]+)`$", online, re.M))
-    for path in articles | notes:
-        require(path in listed, f"not indexed: {path}")
-    for path in listed:
-        require((ROOT / path).is_file() and (ROOT / path).stat().st_size, f"empty or missing: {path}")
+    check_online(articles, notes, texts)
     for doc in SKILL.rglob("*.md"):
         content = read(doc)
         for path in re.findall(r"`(docs/[^`]+)`", content):

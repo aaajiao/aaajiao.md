@@ -10,6 +10,8 @@
 
 ---
 
+> 目前只核到付费文章开头。可读部分提及陆扬和 Lynn Hershman Leeson，未见 aaajiao 的具名段落。保留此条作为旧索引记录，不能据此推断其参展作品或引述作者对他的评价。
+
 ## Beschreibung
 
 Die HEK-Direktorin Sabine Himmelsbach nimmt uns zu ihrem Messebesuch mit und verrät, was ihr am besten gefällt.

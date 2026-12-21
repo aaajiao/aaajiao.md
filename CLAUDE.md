@@ -19,7 +19,7 @@ The view is kept in the URL fragment, so the site is still one URL: `#curl`, `#b
 The API supports HTTP content negotiation — the same URL returns JSON, Markdown, or raw bytes depending on the `Accept` header. A `Content-Signal` header declares data usage rights (`ai-input=yes, ai-train=yes, search=yes`).
 
 ### Agent Skill (`skills/aaajiao/`)
-A distillation of aaajiao's conceptual framework into the [Agent Skills](https://agentskills.io) standard. `SKILL.md` contains the core identity, methodology, and voice rules. Dated growth entries live in `skills/aaajiao/references/growth-log.md`. Reference documents live in `docs/` — interviews, project dossiers, dialogue deposits, concept cards, source ledgers, media coverage (58 web records, 12 editorial notes and 43 PDFs with paginated Markdown), and an archive of superseded documents. The skill reads `docs/` via GitHub raw URLs so external users can access them without cloning the repo.
+A distillation of aaajiao's conceptual framework into the [Agent Skills](https://agentskills.io) standard. `SKILL.md` contains the core identity, methodology, and voice rules. Dated growth entries live in `skills/aaajiao/references/growth-log.md`. Reference documents live in `docs/` — interviews, project dossiers, dialogue deposits, concept cards, source ledgers, media coverage (58 web records, 14 notes and 45 PDFs with paginated Markdown), and an archive of superseded documents. The skill reads `docs/` via GitHub raw URLs so external users can access them without cloning the repo.
 
 All work data is fetched from GitHub (`aaajiao/aaajiao_scraper` repo → `aaajiao_works.json`) with in-memory caching and ETag-based conditional requests.
 
@@ -211,10 +211,10 @@ Endpoints aimed at automated discovery by AI agents and scanners (e.g. [isitagen
 - `docs/INDEX.md` — documentation status, replacement relationships, and archive rules
 - `skills/aaajiao/references/media-guide.md` — interviews and works by subject, source distinctions and page references
 - `docs/media/articles/` — 58 online records, including excerpts and summaries
-- `docs/media/notes/` — 12 editorial reading notes with source links
-- `docs/media/pdf/` and `docs/media/transcripts/` — 43 PDFs matched to 43 Markdown files. Each transcript links to the scan, names each PDF page and records the PDF SHA-256.
+- `docs/media/notes/` — 12 editorial reading notes and two bibliographic records with source links
+- `docs/media/pdf/` and `docs/media/transcripts/` — 45 PDFs matched to 45 Markdown files. Each transcript links to the scan, names each PDF page and records the PDF SHA-256.
 - `docs/media/print-index.md` — pair each PDF (`Repo:`) with its transcript (`Text:`). Retain page markers for image-only pages.
-- `docs/media/online-index.md` — web records, editorial notes and external-only entries. Run `python3 scripts/check-media.py` after changing the archive.
+- `docs/media/online-index.md` — each entry has a Markdown record. Label references with no readable original as bibliographic records. Run `python3 scripts/check-media.py` after changing the archive.
 
 These files are not part of the Vite build. They serve as reference material for the agent skill, accessed via GitHub raw URLs.
 

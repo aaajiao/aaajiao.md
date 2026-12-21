@@ -12,7 +12,7 @@ description: >
   "Void-Seeker", "canned culture", "罐头文化", "Deep Simulator", "1bit".
 license: MIT
 metadata:
-  version: "1.21.0"
+  version: "1.21.1"
 ---
 
 # aaajiao
@@ -270,9 +270,9 @@ Read local records first. Paths under `references/` ship with the skill. For mis
 
 | Document | Path | Content |
 |----------|------|---------|
-| Interview and work guide | `references/media-guide.md` | Start here for named works, speakers and page numbers. Includes early interviews, software, collaborators, user permissions, machines, attention and the studio. |
-| PDF index | `docs/media/print-index.md` | 43 scans and web captures in `docs/media/pdf/`, each paired with a paginated Markdown transcript in `docs/media/transcripts/` (`Repo:` and `Text:`). |
-| Online index | `docs/media/online-index.md` | 58 records in `docs/media/articles/` including excerpts and summaries, 12 editorial notes in `docs/media/notes/`, two PDF transcripts and two external-only entries. |
+| Interview and work guide | `references/media-guide.md` | Start here for named works, speakers and page numbers. For The Screen Generation, read the eight questions on page 92 of the four-page I ART scan. |
+| PDF index | `docs/media/print-index.md` | 45 scans and web captures in `docs/media/pdf/`, each paired with a paginated Markdown transcript in `docs/media/transcripts/` (`Repo:` and `Text:`). |
+| Online index | `docs/media/online-index.md` | All 74 entries have Markdown. See `docs/media/articles/` for 58 records including excerpts, `docs/media/notes/` for 12 reading notes and two bibliography-only records, and the PDF index for two transcripts. |
 
 ### Works Database
 

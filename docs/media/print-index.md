@@ -1,8 +1,9 @@
 # Print media and archived PDFs / 剪报与原页
 
-共 45 份 PDF、172 页，每份各有一份按页整理的 Markdown。下方保留原索引次序，末尾列出网文附件和补入的原页。按主题选读可查[采访与作品导读](../../skills/aaajiao/references/media-guide.md)，网站记录见[在线索引](online-index.md)。
+共 61 份 PDF、281 页，每份各有一份按页整理的 Markdown。下方保留原索引次序，末尾列出网文附件和补入的原页。按主题选读可查[采访与作品导读](../../skills/aaajiao/references/media-guide.md)，网站记录见[在线索引](online-index.md)。
 
 - 2026-12-21 核查时，原 40 个路径中有 21 个自首次入库起就是空文件。本次从画廊原链接补回，在各条标注“补回空文件”。其余 19 份保留原文件。另补 ArtAsiaPacific、Art New England、Art-Ba-Ba、《艺术汇》四页本与 LEAP 开篇跨页。
+- 另补工作室存档 16 份。2010 年图录按跨页计，《屏幕一代》的两本图录按文章节选。2015 年八份报道由十个原件的 55 页保留 42 页，雅昌三段并为一份。剔除推广、菜单等非正文页，清除分享参数。
 - 页码按 PDF 从 1 起算。文字稿保留文章、访谈和相关图注，略去重复信笺、网页控件、广告及无关栏目。图像页也列页码。剪报的页数只说明收到的材料范围。
 - 署名、语言、日期以原页为准。文件名里的 EN 有时只是英文题录。OCR 供检索，引用要对照原页。两份 Kaleidoscope 共用英文稿，同题网文与剪报也可能重叠。
 - `Repo:` 和 `Text:` 是仓库路径。使用 GitHub raw 时在路径前加 `https://raw.githubusercontent.com/aaajiao/aaajiao.md/main/`，对文件名作 URL 编码。
@@ -425,7 +426,7 @@ Repo: `docs/media/pdf/AAAJIAO_KALEIDOSCOPE-ASIA_P36-37_Jan-2015_CN.pdf`
 
 Text: `docs/media/transcripts/2015-01_kaleidoscope-bilingual.md`
 
-第 2 页与英文剪报重合。第 3 页收中文 aaajiao 栏，略去邻文。两种语言的数字和措辞有出入。 [另一份扫描的转录](2015-01_kaleidoscope-english.md)
+第 2 页与英文剪报重合。第 3 页收中文 aaajiao 栏，略去邻文。两种语言的数字和措辞有出入。 [另一份扫描的转录](transcripts/2015-01_kaleidoscope-english.md)
 
 ## 2015 · Kaleidoscope · AAAJIAO
 
@@ -437,7 +438,7 @@ Repo: `docs/media/pdf/aaajiao_Kaleidoscope_aaajiao_January-2015_EN.pdf`
 
 Text: `docs/media/transcripts/2015-01_kaleidoscope-english.md`
 
-Leo Xu 撰文。与双语剪报共用英文文章，两份扫描合计一篇。 [另一份扫描的转录](2015-01_kaleidoscope-bilingual.md)
+Leo Xu 撰文。与双语剪报共用英文文章，两份扫描合计一篇。 [另一份扫描的转录](transcripts/2015-01_kaleidoscope-bilingual.md)
 
 ## 2015 · 外滩画报 · 在虚无的描述里看风景
 
@@ -541,7 +542,7 @@ Repo: `docs/media/pdf/2014-01_iart-screen-90-93.pdf`
 
 Text: `docs/media/transcripts/2014-01_iart-screen-90-93.md`
 
-工作室原始扫描按印刷页序合为一份 PDF。前两页为导言与评论，[第三页的八组问答](#page-3)只见于这份四页版，末页是作品图。两版合计一篇。
+工作室原始扫描按印刷页序合为一份 PDF。前两页为导言与评论，[第三页的八组问答](transcripts/2014-01_iart-screen-90-93.md#page-3)只见于这份四页版，末页是作品图。两版合计一篇。
 
 ## 2021 · LEAP · aaajiao：我死于互联网（开篇跨页）
 
@@ -554,3 +555,163 @@ Repo: `docs/media/pdf/2021-fw_leap-internet-opening.pdf`
 Text: `docs/media/transcripts/2021-fw_leap-internet-opening.md`
 
 2024 年留存的在线媒体资料汇编第 12 页嵌有此跨页。将其中的图像无损封装成单页 PDF。右页标为 203，按三栏阅读顺序转录。文字止于半句。续文见刊方网页，未取得后续印刷页。
+
+## 2010 · 《控制》Cybernetics
+
+上海视界艺术中心。第 2–6 页为 2007 年 aaajiao 访问 Régine，第 12 页为 Davide Quadrio 与 aaajiao 问答，第 20–40 页为五篇评论。第 47 页移除两处联系信息。
+
+[逐页稿](transcripts/2010-cybernetics.md) · [PDF](pdf/2010-cybernetics.pdf) · 48 页
+
+Repo: `docs/media/pdf/2010-cybernetics.pdf`
+
+Text: `docs/media/transcripts/2010-cybernetics.md`
+
+## 2013 · 袁晓萦对谈 · Aaajiao vs Yuan Xiaoying
+
+《屏幕一代》K11 图录 2014 年 1 月版第 36–40 跨页。中英各九组及袁晓萦后记。
+
+[逐页稿](transcripts/2013-screen-generation-yuan.md) · [PDF](pdf/2013-screen-generation-yuan.pdf) · 5 页
+
+Repo: `docs/media/pdf/2013-screen-generation-yuan.pdf`
+
+Text: `docs/media/transcripts/2013-screen-generation-yuan.md`
+
+## 2013 · 李蔼德 · 机器与人之间
+
+Edward Sanderson 署名评论。《屏幕一代》K11 图录 2014 年 1 月版第 21–24 跨页，中英。
+
+[逐页稿](transcripts/2013-screen-generation-sanderson.md) · [PDF](pdf/2013-screen-generation-sanderson.pdf) · 4 页
+
+Repo: `docs/media/pdf/2013-screen-generation-sanderson.pdf`
+
+Text: `docs/media/transcripts/2013-screen-generation-sanderson.md`
+
+## 2013 · 周末画报 · 屏幕的未来
+
+冰雁，第 785 期 E30。网页更新于 2013-12-31，纸本日期待核。
+
+[逐页稿](transcripts/2013-12_modern-weekly-screen-future.md) · [PDF](pdf/2013-12_modern-weekly-screen-future.pdf) · 1 页
+
+Repo: `docs/media/pdf/2013-12_modern-weekly-screen-future.pdf`
+
+Text: `docs/media/transcripts/2013-12_modern-weekly-screen-future.md`
+
+## 2014 · 艺术世界 · 屏幕一代
+
+顾望言，第 282 期第 138 页。与 LEAP 记载的开幕日相差一天。
+
+[逐页稿](transcripts/2014-01_art-world-screen-generation.md) · [PDF](pdf/2014-01_art-world-screen-generation.pdf) · 1 页
+
+Repo: `docs/media/pdf/2014-01_art-world-screen-generation.pdf`
+
+Text: `docs/media/transcripts/2014-01_art-world-screen-generation.md`
+
+## 2014 · 艺术界 LEAP · 屏幕一代
+
+赵梦莎，第 194–195 页。第二页有 Dominik Salter Dvorak 英译。
+
+[逐页稿](transcripts/2014-02_leap-screen-generation.md) · [PDF](pdf/2014-02_leap-screen-generation.pdf) · 2 页
+
+Repo: `docs/media/pdf/2014-02_leap-screen-generation.pdf`
+
+Text: `docs/media/transcripts/2014-02_leap-screen-generation.md`
+
+## 2014 · 张冰对话阿角 · 9 平米美术馆
+
+歌德开放空间图录第 8–11 跨页，中英德各六组及补记。保留三种版本中《Meta》年份的差异。
+
+[逐页稿](transcripts/2014-screen-generation-zhang.md) · [PDF](pdf/2014-screen-generation-zhang.pdf) · 4 页
+
+Repo: `docs/media/pdf/2014-screen-generation-zhang.pdf`
+
+Text: `docs/media/transcripts/2014-screen-generation-zhang.md`
+
+## 2015 · 雅昌快讯 · 科幻数码与人文情怀
+
+彭菲，1 月 16 日。开幕报道。
+
+[逐页稿](transcripts/2015-01_artron-alias-opening.md) · [PDF](pdf/2015-01_artron-alias-opening.pdf) · 4 页 · [网文记录](notes/2015-01_artron_alias-opening.md)
+
+Repo: `docs/media/pdf/2015-01_artron-alias-opening.pdf`
+
+Text: `docs/media/transcripts/2015-01_artron-alias-opening.md`
+
+## 2015 · SmartShanghai · Algorithms, Sci-Fi and Data Tattoos
+
+Frances Arnold，1 月 20 日。英文现场报道。
+
+[逐页稿](transcripts/2015-01_smartshanghai-algorithms.md) · [PDF](pdf/2015-01_smartshanghai-algorithms.pdf) · 7 页
+
+Repo: `docs/media/pdf/2015-01_smartshanghai-algorithms.pdf`
+
+Text: `docs/media/transcripts/2015-01_smartshanghai-algorithms.md`
+
+## 2015 · 艺术新闻／中文版 · 虚拟与现实之间没有界限
+
+Sammi Liu，公众号标 2 月 1 日，打印件保留图注，未保存视频。
+
+[逐页稿](transcripts/2015-02_tanc-virtual-reality.md) · [PDF](pdf/2015-02_tanc-virtual-reality.pdf) · 6 页 · [网文记录](articles/2015-06_tanc_virtual-reality-no-boundary.md)
+
+Repo: `docs/media/pdf/2015-02_tanc-virtual-reality.pdf`
+
+Text: `docs/media/transcripts/2015-02_tanc-virtual-reality.md`
+
+## 2015 · 雅昌专访 · 从“虚拟与真实”到“有限与无限”
+
+彭菲，2 月 4 日。11 组问答和一句致谢。三份打印件各保留前两页。
+
+[逐页稿](transcripts/2015-02_artron-virtual-and-finite.md) · [PDF](pdf/2015-02_artron-virtual-and-finite.pdf) · 6 页 · [网文记录](notes/2015-02_artron_virtual-and-finite.md)
+
+Repo: `docs/media/pdf/2015-02_artron-virtual-and-finite.pdf`
+
+Text: `docs/media/transcripts/2015-02_artron-virtual-and-finite.md`
+
+## 2015 · VICE 中国 · aaajiao 在上海创造了一个虚拟异度空间
+
+陆冉，2 月 6 日。展开原文件右侧图文，展览视频只存图注。
+
+[逐页稿](transcripts/2015-02_vice-alias-shanghai.md) · [PDF](pdf/2015-02_vice-alias-shanghai.pdf) · 10 页 · [网文记录](notes/2015-02_vice_alias-shanghai.md)
+
+Repo: `docs/media/pdf/2015-02_vice-alias-shanghai.pdf`
+
+Text: `docs/media/transcripts/2015-02_vice-alias-shanghai.md`
+
+## 2015 · 外滩画报 · 宇宙到底是巫术，还是科学？
+
+Ag，公众号标 2 月 7 日。
+
+[逐页稿](transcripts/2015-02_bund-cosmos.md) · [PDF](pdf/2015-02_bund-cosmos.pdf) · 5 页 · [网文记录](articles/2015-01_bund_cosmos-magic-science.md)
+
+Repo: `docs/media/pdf/2015-02_bund-cosmos.pdf`
+
+Text: `docs/media/transcripts/2015-02_bund-cosmos.md`
+
+## 2015 · 艺术世界 · 从代号说起
+
+王懿泉，第 294 期第 133 页。
+
+[逐页稿](transcripts/2015-03_art-world-alias.md) · [PDF](pdf/2015-03_art-world-alias.pdf) · 1 页
+
+Repo: `docs/media/pdf/2015-03_art-world-alias.pdf`
+
+Text: `docs/media/transcripts/2015-03_art-world-alias.md`
+
+## 2015 · 新视线 · 徐文恺：经络傍身
+
+邹洋，第 155 期。人物稿、26 组问答和 16 条物品说明。
+
+[逐页稿](transcripts/2015-04_xinshixian-meridian.md) · [PDF](pdf/2015-04_xinshixian-meridian.pdf) · 3 页 · [网文记录](articles/2015-07_xinshixian_meridian.md)
+
+Repo: `docs/media/pdf/2015-04_xinshixian-meridian.pdf`
+
+Text: `docs/media/transcripts/2015-04_xinshixian-meridian.md`
+
+## 2022 · Basler Zeitung · Diaspora as History
+
+Sabine Himmelsbach，6 月 16 日。纸报专题跨页与 aaajiao 专栏放大图。文字只录导语和相关专栏。
+
+[逐页稿](transcripts/2022-06_basler-zeitung-diaspora.md) · [PDF](pdf/2022-06_basler-zeitung-diaspora.pdf) · 2 页 · [网文记录](articles/2022-06_bazonline_manga-aesthetik.md)
+
+Repo: `docs/media/pdf/2022-06_basler-zeitung-diaspora.pdf`
+
+Text: `docs/media/transcripts/2022-06_basler-zeitung-diaspora.md`

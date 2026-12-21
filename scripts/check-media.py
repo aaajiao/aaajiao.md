@@ -7,7 +7,7 @@ import shutil
 import subprocess
 import sys
 import unicodedata
-from urllib.parse import unquote
+from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
 MEDIA = ROOT / "docs/media"
@@ -57,6 +57,7 @@ def check_online(articles, notes, texts):
     media_records = articles | notes | texts
     primary = set()
     bibliography = 0
+    programmes = 0
     for entry in entries:
         title = entry.splitlines()[0]
         paths = re.findall(r"^Repo: `([^`]+)`$", entry, re.M)
@@ -74,10 +75,34 @@ def check_online(articles, notes, texts):
         if "\n> 书目记录" in content:
             bibliography += 1
             require("未取得正文" in entry, f"unmarked bibliographic record: {record}")
+        if "\n> 节目记录" in content:
+            programmes += 1
+            require("未定位访谈音频" in entry, f"unmarked programme record: {record}")
     missing = (articles | notes) - primary
     require(not missing, f"not indexed: {missing}")
     print(f"{len(entries)} online entries with distinct Markdown records, "
-          f"including {bibliography} bibliography-only records.")
+          f"including {bibliography} bibliography-only and {programmes} programme-only records.")
+
+
+def check_links(doc):
+    content = read(doc)
+    require(not re.search(r"[?&](?:pass_ticket|uin|key)=", content), f"sharing parameter: {doc}")
+    for link in re.findall(r"\]\(([^)\n]+)\)", content):
+        if link.startswith("https://github.com/aaajiao/aaajiao.md/blob/main/"):
+            base, link = ROOT, link.split("/blob/main/", 1)[1]
+        else:
+            base = doc.parent
+        url = urlsplit(link)
+        if url.scheme or url.netloc:
+            continue
+        target = base / unquote(url.path) if url.path else doc
+        require(target.exists(), f"broken link: {doc.name} -> {link}")
+        # Check the two stable anchor formats used for PDF pages and talk sections.
+        match = re.fullmatch(r"(page-)?([0-9]+)", url.fragment)
+        if match:
+            heading = ("Page " if match[1] else "") + match[2]
+            require(f"## {heading}" in read(target).splitlines(),
+                    f"missing section: {doc.name} -> {link}")
 
 
 def main():
@@ -91,6 +116,10 @@ def main():
     for entry in entries:
         paths = re.findall(r"^(?:Repo|Text): `([^`]+)`$", entry, re.M)
         require(len(paths) == 2, f"missing pair: {entry.splitlines()[0]}")
+        links = {unquote(url.split("#")[0]) for url in re.findall(r"\]\(([^)]+)\)", entry)}
+        for path in paths:
+            require(path.startswith("docs/media/") and path[len("docs/media/"):] in links,
+                    f"missing index link: {path}")
         pairs.append(paths)
     for i, expected in enumerate((pdfs, texts)):
         actual = {pair[i] for pair in pairs}
@@ -99,20 +128,21 @@ def main():
     pages = sum(check_pair(*pair) for pair in pairs)
 
     check_online(articles, notes, texts)
+    index = ROOT / "docs/INDEX.md"
+    index_text = read(index)
+    interviews = list((ROOT / "docs/interview").glob("*.md"))
+    for doc in interviews:
+        require(f"](interview/{doc.name})" in index_text, f"unindexed interview: {doc.name}")
+        content = read(doc)
+        require(content.startswith("# ") and content.partition("\n")[2].strip(),
+                f"empty or untitled interview: {doc.name}")
+    print(f"{len(interviews)} interview files indexed.")
     for doc in SKILL.rglob("*.md"):
         content = read(doc)
         for path in re.findall(r"`(docs/[^`]+)`", content):
             require((ROOT / path).exists(), f"broken {doc.name} reference: {path}")
-        for path, number in re.findall(r"/blob/main/(docs/[^)#]+)(?:#page-(\d+))?\)", content):
-            target = ROOT / unquote(path)
-            require(target.is_file(), f"broken guide link: {path}")
-            if number:
-                require(f"## Page {number}\n" in read(target), f"missing page {number}: {path}")
-    for doc in MEDIA.rglob("*.md"):
-        content = read(doc)
-        require(not re.search(r"[?&](?:pass_ticket|uin|key)=", content), f"sharing parameter: {doc}")
-        for path in re.findall(r"\]\(((?:\.\.?/|articles/|pdf/|notes/|transcripts/)[^)]+)\)", content):
-            require((doc.parent / unquote(path.split("#")[0])).exists(), f"broken link: {doc.name} -> {path}")
+    for doc in [index, *interviews, *SKILL.rglob("*.md"), *MEDIA.rglob("*.md")]:
+        check_links(doc)
     print(f"{len(pairs)} PDF/Markdown pairs, {pages} pages, {len(articles)} web records, {len(notes)} notes.")
     if not PDFINFO:
         print("Poppler missing. Checked declared page counts only.", file=sys.stderr)

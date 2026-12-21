@@ -45,10 +45,21 @@ This index distinguishes active working knowledge from revision material, histor
 
 | Start here | Coverage |
 |---|---|
+| [Practice timeline, 2007–2026](../skills/aaajiao/references/practice-timeline.md) | Dated statements on collaboration, simulation, screens, players and conservation, with pointers to conflicting accounts |
 | [Interview and work guide](../skills/aaajiao/references/media-guide.md) | Questions, outlets, works, page numbers and edition differences, including interviews filed under media |
-| [PDF and transcript index](media/print-index.md) | 45 PDF files, 172 pages. Each record links to the PDF and its page-by-page Markdown. Check the scan before quoting. |
-| [Online index](media/online-index.md) | 74 Markdown records. The NTU and UNArt records establish bibliographic details only. |
+| [PDF and transcript index](media/print-index.md) | 61 PDF files, 281 pages. Each record links to the PDF and its page-by-page Markdown. Check the scan before quoting. |
+| [Online index](media/online-index.md) | 82 Markdown records. NTU and UNArt are bibliography only. Avatar.fm has a programme listing without a verified interview segment. |
+| [Cybernetics, 2010](media/transcripts/2010-cybernetics.md) | aaajiao questions Régine Debatty in 2007, then answers Davide Quadrio in 2010. Includes five critical essays. |
+| [Turritopsis nutricula](interview/turritopsis-cn.md) | Chinese audio on real-time simulation and the scale of the installation. Recording date unknown. |
+| [The Creators Project film](interview/creators-project-film.md) · [English clipping](interview/creators-project-clipping.md) | Chinese audio, English subtitles and five additional exchanges from a 2013 press kit. The clipping disagrees with the film on the year of first computer use. |
+| [Yuan Xiaoying](media/transcripts/2013-screen-generation-yuan.md) · [Edward Sanderson](media/transcripts/2013-screen-generation-sanderson.md) · [Zoe Zhang Bing](media/transcripts/2014-screen-generation-zhang.md) | Two interviews and a critical essay from the K11 and Goethe editions of The Screen Generation. |
 | [I ART, 2014, page 92](media/transcripts/2014-01_iart-screen-90-93.md#page-3) | Eight questions from Wang Zhen on *The Screen Generation*. Only the studio copy includes this interview page. |
+| [Talk to Lei, 2015](interview/2015_talk-to-lei-ics.md) | Ten time-coded excerpts on websites, collaboration, exhibitions and creative blocks. |
+| [Artron, 2015](media/transcripts/2015-02_artron-virtual-and-finite.md) · [Xinshixian](media/transcripts/2015-04_xinshixian-meridian.md#page-2) | Eleven exchanges with Peng Fei and 26 with Zou Yang. |
+| [Hack Space, 2016](interview/2016_hack-space-cn.md) | Group film, artist’s segment only, 04:06–04:51. |
+| [刻画, 2017](interview/2017_users.md) | The artist on users, interfaces and machine training. |
+| [ART SHARD, 2020](interview/2020_art-fragments.md) | Berlin interview on distribution and online exhibitions. Narration identified separately. |
+| [Discussion with Ag and Chen Yun, 2021](interview/2021-08-28_deep-simulator-talk-cn.md) | Edited studio record of the 28 August event. Twelve sections including audience questions as relayed by the speakers and the original notes. |
 | [LEAP, Fall/Winter 2021](media/transcripts/2021-fw_leap-internet-opening.md) | Opening spread of xindi’s review. See the [edition note](media/articles/2021-09_leap_internet-death.md) for the publisher’s complete web versions. |
 | [Ocula, 2021](interview/2021_ocula_metagame_full.md) · [Chinese excerpts](interview/2021_ocula_metagame.md) | Stephanie Bailey’s 17 published questions and answers. The three Chinese excerpts also appear in the media directory. |
 | [Secondhand Experience, 2025, Chinese](interview/2025_secondhand-experience_podcast_cn.md) · [English](interview/2025_secondhand-experience_podcast_en.md) | Two language versions of one podcast. Six chapters on technology, power, identity and creative practice. |

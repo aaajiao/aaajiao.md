@@ -1,6 +1,6 @@
 # 【雅昌快讯】aaajiao新展开幕：科幻数码与人文情怀
 
-> 编辑导读 · 2026-12-21。引用请查下方原文。
+> 编辑导读 · 2026-12-21。[逐页稿](../transcripts/2015-01_artron-alias-opening.md) · [PDF](../pdf/2015-01_artron-alias-opening.pdf)
 
 雅昌艺术网华东站 · 彭菲 · 2015-01-16 · [网页存档](https://web.archive.org/web/20160304133422/http://huadong.artron.net/20150116/n703326.html)
 

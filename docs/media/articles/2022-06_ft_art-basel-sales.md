@@ -1,5 +1,7 @@
 # Art Basel's Swiss fair defies gloomy economy with soaring sales
 
+> 另见[《Basler Zeitung》纸报专栏](../transcripts/2022-06_basler-zeitung-diaspora.md#page-2)。两篇独立报道均涉及上海运输受阻和展位上的二维码。
+
 **来源**: Financial Times
 **日期**: June 2022
 **作者**: Melanie Gerlis

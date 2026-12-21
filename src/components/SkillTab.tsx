@@ -44,7 +44,7 @@ export function SkillTab() {
       label: 'What It Contains',
       description: '内容 / Distillation + knowledge base',
       command: `curl -s ${rawUrl} | head -20`,
-      content: `// SKILL.md — the distillation (~4700 words)
+      content: `// SKILL.md — the distillation (~4800 words)
 //   Identity, double helix,
 //   concept-as-filter methodology,
 //   core stances, voice rules, 19 key works,
@@ -53,16 +53,17 @@ export function SkillTab() {
 //
 // references/growth-log.md — dated entries in full
 // references/media-guide.md — topics and pages
+// references/practice-timeline.md — 2007–2026
 //
-// docs/ — the knowledge base (207 files)
-//   interview/     5 records (podcast, Ocula, written)
+// docs/ — the knowledge base (255 files)
+//   interview/     13 files, including 6 time-coded films
 //   project/       The Eve of Parasitism dossier
 //   dialogues/     dated deposits + written outcomes
 //   concepts/      concept cards
 //   research/      source ledgers
 //   archive/       letter, application, superseded docs
-//   media/         45 PDFs + 45 transcripts (172 pages)
-//                  58 web records + 14 notes
+//   media/         61 PDFs + 61 transcripts (281 pages)
+//                  58 web records + 22 notes
 //
 // aaajiao_works.json — 170-work snapshot`,
     },
@@ -106,6 +107,10 @@ export function SkillTab() {
         <a href={`${repoUrl}/tree/main/docs`} className="text-foreground underline decoration-border hover:decoration-foreground transition-colors duration-200" target="_blank" rel="noopener noreferrer">Knowledge Base</a>
         <span aria-hidden="true" className="hidden sm:inline">·</span>
         <a href={`${repoUrl}/blob/main/skills/aaajiao/references/media-guide.md`} className="text-foreground underline decoration-border hover:decoration-foreground transition-colors duration-200" target="_blank" rel="noopener noreferrer">Interview Guide</a>
+        <span aria-hidden="true" className="hidden sm:inline">·</span>
+        <a href={`${repoUrl}/blob/main/skills/aaajiao/references/practice-timeline.md`} className="text-foreground underline decoration-border hover:decoration-foreground transition-colors duration-200" target="_blank" rel="noopener noreferrer">Practice Timeline</a>
+        <span aria-hidden="true" className="hidden sm:inline">·</span>
+        <a href={`${repoUrl}/blob/main/docs/media/print-index.md`} className="text-foreground underline decoration-border hover:decoration-foreground transition-colors duration-200" target="_blank" rel="noopener noreferrer">PDF Index</a>
       </div>
 
       {sections.map((section, idx) => (

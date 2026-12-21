@@ -1,5 +1,7 @@
 # aaajiao and the Management of Meaning
 
+> 对读[2010 年《控制》图录第 30–34 页](../transcripts/2010-cybernetics.md#page-30)，同一作者的图录版本。
+
 **来源**: escdotdot / 不知道 i don't know
 **作者**: Edward Sanderson
 **日期**: September 2010

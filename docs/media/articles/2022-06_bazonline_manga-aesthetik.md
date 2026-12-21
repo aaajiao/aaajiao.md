@@ -10,7 +10,7 @@
 
 ---
 
-> 目前只核到付费文章开头。可读部分提及陆扬和 Lynn Hershman Leeson，未见 aaajiao 的具名段落。保留此条作为旧索引记录，不能据此推断其参展作品或引述作者对他的评价。
+> 这里保存付费网页开头，可见段落未具名提及 aaajiao。同日纸报使用不同总题，署名和摄影一致。[逐页稿](../transcripts/2022-06_basler-zeitung-diaspora.md) · [PDF](../pdf/2022-06_basler-zeitung-diaspora.pdf) 第 2 页可核实 *Diaspora as History*、上海运输受阻与二维码。另见[金融时报](2022-06_ft_art-basel-sales.md)。
 
 ## Beschreibung
 

@@ -2,6 +2,21 @@
 
 All notable changes to the aaajiao skill are documented here.
 
+## 1.22.0 — 2026-12-21
+
+### Added
+
+- The [2007–2026 practice timeline](skills/aaajiao/references/practice-timeline.md) traces changes in collaboration, simulation, identity, distribution and conservation through dated sources. The [interview guide](skills/aaajiao/references/media-guide.md) links to speakers, pages and film segments.
+- Six time-coded film records, the Creators Project English clipping and the [2021 Deep Simulator discussion](docs/interview/2021-08-28_deep-simulator-talk-cn.md). The discussion follows the studio document, with personal details omitted. Some film records cover selected exchanges only.
+- Sixteen [PDF and Markdown pairs](docs/media/print-index.md), adding 109 pages. These include the 2010 Cybernetics catalogue, three catalogue texts for The Screen Generation, contemporary reviews, the complete three-part Artron interview and the Basler Zeitung column. The archive now has 61 pairs covering 281 pages.
+- Seven new reading guides and one programme listing bring the [online index](docs/media/online-index.md) to 82 entries. The Avatar.fm segment has yet to be located. NTU and UNArt still have bibliographic evidence only.
+
+### Changed
+
+- Linked the 2015 captures to earlier web records. Preserved distinct dates for publication, upload and clipping where known. Fixed three broken links and expanded the offline check to cover interview indexing, local links and numbered sections.
+- Refreshed the 170-work fallback snapshot from [aaajiao_scraper](https://github.com/aaajiao/aaajiao_scraper). The same URLs remain, with changes in 87 records including the removal of inferred descriptions and titles.
+- Added site links to the timeline and PDF index. The timeline and guides are editorial readings. No new position was confirmed by aaajiao. Nothing enters Core. Voice, Key Works and the Growth Log are unchanged.
+
 ## 1.21.1 — 2026-12-21
 
 ### Added

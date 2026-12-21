@@ -1,8 +1,8 @@
 # Online media / 在线资料
 
-74 条索引中，58 条已存有 Markdown 记录，包含摘要和节选。另有 2 条从 PDF 恢复正文，12 条补入带出处的导读，2 条补入书目查证记录，尚无原文。每项均有独立的 Markdown 文件。本文按旧索引顺序排列。同一篇的网页、剪报和译本可能重合。
+82 条索引各有独立 Markdown。58 条为网文记录（含节选或摘要），2 条以 PDF 逐页稿为主，19 条为编辑导读，1 条仅核到节目记录，2 条仅有书目证据。部分导读和旧网文已配有可查原页的逐页稿。保留旧索引顺序，新条目列在末尾。网页、剪报、译本及节选可能来自同一篇。
 
-从[采访与作品导读](../../skills/aaajiao/references/media-guide.md)按主题选读，或查[剪报与原页](print-index.md)。`Repo:` 后为仓库相对路径。网文中的外部图片链接可能失效。引用前请查原文。书目记录只能用于确认条目和检索线索。
+从[实践时间线](../../skills/aaajiao/references/practice-timeline.md)按年份回查，从[采访与作品导读](../../skills/aaajiao/references/media-guide.md)按主题选读，或查[剪报与原页](print-index.md)。`Repo:` 后为仓库相对路径。网文中的外部图片链接可能失效。引用前请查原文。书目记录只能用于确认条目和检索线索。
 
 ## aaajiao and the Management of Meaning, Sep 2010
 
@@ -58,15 +58,15 @@ http://digicult.it/digimag/issue-057/aaajiaos-software-data-matter-conversion/
 
 ## aaajiao新展开幕： 科幻数码与人文情怀, Jan 2015
 
-[导读与出处](notes/2015-01_artron_alias-opening.md)
+[导读与出处](notes/2015-01_artron_alias-opening.md) · [逐页稿](transcripts/2015-01_artron-alias-opening.md) · [PDF](pdf/2015-01_artron-alias-opening.pdf)
 
 Repo: `docs/media/notes/2015-01_artron_alias-opening.md`
 
 http://huadong.artron.net/20150116/n703326.html
 
-## TANC 影像之选｜aaajiao：虚拟与现实之间没有界限 （艺术新闻／中文版）, Jun 2015
+## TANC 影像之选｜aaajiao：虚拟与现实之间没有界限 （艺术新闻／中文版）, 2015-02-01（公众号）
 
-[网文记录](articles/2015-06_tanc_virtual-reality-no-boundary.md)
+[网文记录](articles/2015-06_tanc_virtual-reality-no-boundary.md) · [逐页稿](transcripts/2015-02_tanc-virtual-reality.md) · [PDF](pdf/2015-02_tanc-virtual-reality.pdf)
 
 Repo: `docs/media/articles/2015-06_tanc_virtual-reality-no-boundary.md`
 
@@ -92,19 +92,19 @@ http://www.artforum.com.cn/interviews/7417#
 
 ## 【雅昌专访】aaajiao：从“虚拟与真实” 到“有限与无限”, Feb 2015
 
-[导读与出处](notes/2015-02_artron_virtual-and-finite.md)
+[导读与出处](notes/2015-02_artron_virtual-and-finite.md) · [逐页稿](transcripts/2015-02_artron-virtual-and-finite.md) · [PDF](pdf/2015-02_artron-virtual-and-finite.pdf)
 
 Repo: `docs/media/notes/2015-02_artron_virtual-and-finite.md`
 
-http://huadong.artron.net/20150204/n711297.html?from=singlemessage&isappinstalled=1
+http://huadong.artron.net/20150204/n711297.html
 
-## 宇宙到底是巫术，还是科学？（外滩画报）, Jan 2015
+## 宇宙到底是巫术，还是科学？（外滩画报）, 2015-02-07（公众号）
 
-[网文记录](articles/2015-01_bund_cosmos-magic-science.md)
+[网文记录](articles/2015-01_bund_cosmos-magic-science.md) · [逐页稿](transcripts/2015-02_bund-cosmos.md) · [PDF](pdf/2015-02_bund-cosmos.pdf)
 
 Repo: `docs/media/articles/2015-01_bund_cosmos-magic-science.md`
 
-https://mp.weixin.qq.com/s?__biz=MzIyNTg5NTAxNA==&mid=2247504120&amp;idx=3&amp;sn=888be4ac5ef6054c049ec0ec2492a5f9&source=41#wechat_redirect
+https://mp.weixin.qq.com/s?__biz=MzIyNTg5NTAxNA==&mid=2247504120&idx=3&sn=888be4ac5ef6054c049ec0ec2492a5f9
 
 *https://telegra.ph/%E5%AE%87%E5%AE%99%E5%88%B0%E5%BA%95%E6%98%AF%E5%B7%AB%E6%9C%AF%E8%BF%98%E6%98%AF%E7%A7%91%E5%AD%A6-03-29
 
@@ -120,7 +120,7 @@ http://www.bundpic.com/posts/post/54d9b38bc62e7c834ed42c4c
 
 ## aaajiao 在上海创造了一个虚拟异度空间 （vice）, Feb 2015
 
-[导读与出处](notes/2015-02_vice_alias-shanghai.md)
+[导读与出处](notes/2015-02_vice_alias-shanghai.md) · [逐页稿](transcripts/2015-02_vice-alias-shanghai.md) · [PDF](pdf/2015-02_vice-alias-shanghai.pdf)
 
 Repo: `docs/media/notes/2015-02_vice_alias-shanghai.md`
 
@@ -134,9 +134,9 @@ Repo: `docs/media/notes/2015-02_hiart_real-and-virtual.md`
 
 http://www.hiart.cn/feature/detail/e92foBp.html
 
-## 徐文恺：经络傍身 （新视线）2015
+## 徐文恺：经络傍身 （新视线）2015 年 4 月，第 155 期（据原刊文件名）
 
-[网文记录](articles/2015-07_xinshixian_meridian.md)
+[网文记录](articles/2015-07_xinshixian_meridian.md) · [逐页稿](transcripts/2015-04_xinshixian-meridian.md) · [PDF](pdf/2015-04_xinshixian-meridian.pdf)
 
 Repo: `docs/media/articles/2015-07_xinshixian_meridian.md`
 
@@ -588,7 +588,7 @@ https://mp.weixin.qq.com/s/lt0yJmb2c0mbNleburUywQ
 
 ## *«Ein Crossover aus Manga-Ästhetik, Game-Welten und Sci-Fi-Fantasien»* Jun 2022
 
-[网文记录](articles/2022-06_bazonline_manga-aesthetik.md) · 付费文章开头节选，可读部分未见 aaajiao 具名段落。
+[网文记录](articles/2022-06_bazonline_manga-aesthetik.md) · [逐页稿](transcripts/2022-06_basler-zeitung-diaspora.md) · [PDF](pdf/2022-06_basler-zeitung-diaspora.pdf) · 网页仅存开头，纸报第 2 页有 *Diaspora as History* 具名专栏。
 
 Repo: `docs/media/articles/2022-06_bazonline_manga-aesthetik.md`
 
@@ -644,5 +644,52 @@ Repo: `docs/media/articles/2023-03_ocula_pompidou-nfts.md`
 
 https://ocula.com/magazine/art-news/centre-pompidou-acquires-bitchcoin-and-nfts
 
+## 界面新闻 · 林子人 · 柏林口述，2020-02-17
+
+[导读与出处](notes/2020-02_jiemian_berlin.md) · 展览推迟前的两个展名，艺术家的公共身份。
+
+Repo: `docs/media/notes/2020-02_jiemian_berlin.md`
+
+## Ag · 《深渊模拟器》跋，2021 年 4 月
+
+[导读与出处](notes/2021-04_ag_deep-simulator.md) · 五个跨页的内容定位，附出版方原页链接。
+
+Repo: `docs/media/notes/2021-04_ag_deep-simulator.md`
+
+## Jessica Wan · 时间、bot 与玩家，2021 年 7 月
+
+[导读与出处](notes/2021-07_jessica-wan_time.md) · 六问，附英文原页链接。《柱》有三种时间记录。
+
+Repo: `docs/media/notes/2021-07_jessica-wan_time.md`
+
+## OCAT 深圳馆 · 游戏与修行，2022-05-11
+
+[导读与出处](notes/2022-05_ocat_game-and-practice.md) · 田露思采访、编辑。十二轮对话。
+
+Repo: `docs/media/notes/2022-05_ocat_game-and-practice.md`
+
+## 福布斯中国 · NTFs_aaajiao，2023-07-21
+
+[导读与出处](notes/2023-07_forbes-china_ntfs-aaajiao.md) · 专题中的艺术家发言及蓬皮杜中心馆藏记录。
+
+Repo: `docs/media/notes/2023-07_forbes-china_ntfs-aaajiao.md`
+
+## 艺术新闻 · 炼丹与咒文，2024-07-10
+
+[导读与出处](notes/2024-07_the-art-journal_a-bit-a-prompt.md) · Seed 系列与移居经验。
+
+Repo: `docs/media/notes/2024-07_the-art-journal_a-bit-a-prompt.md`
+
+## Avatar.fm · CPDP.ai，2025-05-21
+
+[节目记录](notes/2025-05_avatar-fm_cpdp.md) · 未定位访谈音频，仅核节目单与当日录音页。
+
+Repo: `docs/media/notes/2025-05_avatar-fm_cpdp.md`
+
+## Aftonbladet · Global Fascisms，2025-10-15
+
+[导读与出处](notes/2025-10_aftonbladet_global-fascisms.md) · Karl Katz Lydén 对柏林 HKW 入口作品和展览的评论。
+
+Repo: `docs/media/notes/2025-10_aftonbladet_global-fascisms.md`
 
 #work/media

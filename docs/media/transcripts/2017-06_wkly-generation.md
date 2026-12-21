@@ -6,6 +6,8 @@ WKLY, "Aaajiao: The biggest characteristic of our generation is cowardice", by S
 
 > 宋敏，2017-06-11，第 3–8 页共 17 问。旧网文标 2016，所列五问内容不同，不能混引。末页省去带个人参数的分享网址。
 >
+> 2019 年 Arthub 的[中文转载](https://arthubasia.org/zh/screening/aaajiao-i-hate-people-but-i-love-you)及[英文译介](https://arthubasia.org/screening/aaajiao-i-hate-people-but-i-love-you)注明原载 WKLY，按同次访谈处理。
+>
 > OCR，按 PDF 分页。引用前请核对版面，尤其是人名、数字和小字图注。
 
 ## Page 1

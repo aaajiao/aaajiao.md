@@ -1,6 +1,6 @@
 # 【雅昌专访】aaajiao：从“虚拟与真实”到“有限与无限”
 
-> 编辑导读 · 2026-12-21。引用请查下方原文。
+> 编辑导读 · 2026-12-21。[逐页稿](../transcripts/2015-02_artron-virtual-and-finite.md) · [PDF](../pdf/2015-02_artron-virtual-and-finite.pdf)。下文第 1、2、3 页指原网页，分别对应合订 PDF 第 1–2、3–4、5–6 页。
 
 雅昌艺术网华东站 · 彭菲 · 2015-02-04 · 网页存档 [第 1 页](https://web.archive.org/web/20160324033436/http://huadong.artron.net/20150204/n711297.html) · [第 2 页](https://web.archive.org/web/20160322222550/http://huadong.artron.net/20150204/n711297_2.html) · [第 3 页](https://web.archive.org/web/20160324032959/http://huadong.artron.net/20150204/n711297_3.html)
 

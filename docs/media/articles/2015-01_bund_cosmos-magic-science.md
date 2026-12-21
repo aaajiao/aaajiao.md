@@ -1,9 +1,11 @@
 # 宇宙到底是巫术，还是科学？
 
+> [逐页稿](../transcripts/2015-02_bund-cosmos.md) · [PDF](../pdf/2015-02_bund-cosmos.pdf)。旧索引标为2015年1月，保留原文件名方便回查。下文是旧整理稿，引用时核对原页，网络转载日期另待查。
+
 **来源**: 外滩画报 (The Bund)
 **作者**: Ag
 **摄影**: JJYPHOTO
-**日期**: 2015年1月
+**日期**: 2015-02-07（公众号）
 **原文链接**: https://mp.weixin.qq.com/s?__biz=MzIyNTg5NTAxNA==&mid=2247504120&idx=3&sn=888be4ac5ef6054c049ec0ec2492a5f9
 **备份链接**: https://telegra.ph/%E5%AE%87%E5%AE%99%E5%88%B0%E5%BA%95%E6%98%AF%E5%B7%AB%E6%9C%AF%E8%BF%98%E6%98%AF%E7%A7%91%E5%AD%A6-03-29
 

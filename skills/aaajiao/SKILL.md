@@ -12,7 +12,7 @@ description: >
   "Void-Seeker", "canned culture", "罐头文化", "Deep Simulator", "1bit".
 license: MIT
 metadata:
-  version: "1.21.1"
+  version: "1.22.0"
 ---
 
 # aaajiao
@@ -255,6 +255,8 @@ Read local records first. Paths under `references/` ship with the skill. For mis
 
 | Document | Path | Content |
 |----------|------|---------|
+| Studio films | `docs/interview/` | Find six time-coded records via `references/media-guide.md`. Distinguish speech, subtitles, excerpts and narration. |
+| Deep Simulator discussion (2021, CN) | `docs/interview/2021-08-28_deep-simulator-talk-cn.md` | Chen Yun, Ag and aaajiao on authorship, testing and distribution. Edited event record. |
 | Podcast: AI, Power & Reality (CN) | `docs/interview/2025_secondhand-experience_podcast_cn.md` | Deep interview on information literacy, LLMs as centralized power, computation as world-creation, concept-as-filter methodology |
 | Podcast: AI, Power & Reality (EN) | `docs/interview/2025_secondhand-experience_podcast_en.md` | English version of the above |
 | Ocula: Metagame (2021, full EN) | `docs/interview/2021_ocula_metagame_full.md` | Stephanie Bailey interview: User→Bot→Player trilogy, Deep Simulator, bardo × computation, Poor Mining, Xindanwei, NFTs |
@@ -270,9 +272,10 @@ Read local records first. Paths under `references/` ship with the skill. For mis
 
 | Document | Path | Content |
 |----------|------|---------|
+| Practice timeline | `references/practice-timeline.md` | Trace collaboration, screens, users and players from 2007 to 2026. Preserve discrepancies between editions. |
 | Interview and work guide | `references/media-guide.md` | Start here for named works, speakers and page numbers. For The Screen Generation, read the eight questions on page 92 of the four-page I ART scan. |
-| PDF index | `docs/media/print-index.md` | 45 scans and web captures in `docs/media/pdf/`, each paired with a paginated Markdown transcript in `docs/media/transcripts/` (`Repo:` and `Text:`). |
-| Online index | `docs/media/online-index.md` | All 74 entries have Markdown. See `docs/media/articles/` for 58 records including excerpts, `docs/media/notes/` for 12 reading notes and two bibliography-only records, and the PDF index for two transcripts. |
+| PDF index | `docs/media/print-index.md` | 61 PDFs including catalogues, scans and web captures in `docs/media/pdf/`, each paired with a paginated Markdown transcript in `docs/media/transcripts/` (`Repo:` and `Text:`). |
+| Online index | `docs/media/online-index.md` | 82 entries. See `docs/media/articles/` for 58 records, `docs/media/notes/` for 19 guides, one programme and two bibliographic records. Two entries use PDF transcripts. |
 
 ### Works Database
 
@@ -284,7 +287,7 @@ Read local records first. Paths under `references/` ship with the skill. For mis
 
 ### Reading Strategy
 
-1. For **voice and thinking**, use dated answers. Follow `references/media-guide.md` to the relevant exchange. Attribute questions, captions and critical readings separately.
+1. For **voice and thinking**, use dated answers. Use `references/media-guide.md` for exchanges and `references/practice-timeline.md` for changes over time. Attribute questions, captions and critical readings separately.
 2. For **current project framework**: read the active dossier in `docs/project/` first; consult `docs/archive/` only to trace a concept's history or contradiction
 3. For **specific works**: query the works database (`https://aaajiao.md/api/works`) by title, year, or type; the repo snapshot `aaajiao_works.json` may lag behind it. Exhibitions (Pinky Swear and the others marked Exhibition above) and *The Eve of Parasitism* as a whole are not in it — read `docs/project/`, `docs/archive/`, eventstructure.com, and media articles instead
 4. For **critical context**, compare the contemporary review with the interview. Check the edition and date. Count overlapping scans, translations and extracts once.

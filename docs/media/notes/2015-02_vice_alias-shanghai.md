@@ -1,6 +1,6 @@
 # aaajiao 在上海创造了一个虚拟异度空间
 
-> 编辑导读 · 2026-12-21。引用请查下方原文。
+> 编辑导读 · 2026-12-21。[逐页稿](../transcripts/2015-02_vice-alias-shanghai.md) · [PDF](../pdf/2015-02_vice-alias-shanghai.pdf)
 
 VICE 中国「创想计划」 · 陆冉 · 2015-02-06 · [原刊网页存档](https://web.archive.org/web/20150623163511/http://www.vice.cn/read/exhibition-alias-aaajiao-opens-in-shanghai-LEO-XU-PROJECTS)
 

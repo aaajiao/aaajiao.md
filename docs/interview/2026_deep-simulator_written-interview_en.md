@@ -5,6 +5,8 @@
 **Date**: 24 November 2026, sent 13:32 Berlin (12:32 UTC)
 **Language**: English (original)
 
+**Related material.** See the [2021 discussion with Ag and Chen Yun](2021-08-28_deep-simulator-talk-cn.md#04) on collaboration, and the [OCAT interview guide](../media/notes/2022-05_ocat_game-and-practice.md) on the London and Shenzhen installations.
+
 ---
 
 **Editorial note.** The answers below are the body of the reply exactly as sent, from "Before the questions" to the end of answer 6. The words are unchanged. Only Markdown headings and emphasis were added, following the draft the artist approved. The salutation, the closing, and the quoted request are omitted. The interviewer's questions are not reproduced, and his name and address are withheld, because the request was private correspondence. Each section heading is the artist's own short paraphrase of a question, as it appears in the reply.

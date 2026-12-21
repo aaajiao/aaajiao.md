@@ -1,9 +1,11 @@
 # TANC 影像之选｜aaajiao：虚拟与现实之间没有界限
 
+> [逐页稿](../transcripts/2015-02_tanc-virtual-reality.md) · [PDF](../pdf/2015-02_tanc-virtual-reality.pdf)。旧索引标为2015年6月，保留原文件名方便回查。下文是旧整理稿，引用时核对原页，网络转载日期另待查。
+
 **来源**: 艺术新闻／中文版 (The Art Newspaper China)
 **撰文**: Sammi Liu
 **摄影**: JJY Photo
-**日期**: 2015年6月
+**日期**: 2015-02-01（公众号）
 **原文链接**: https://mp.weixin.qq.com/s?__biz=MjM5MjMwODQwMQ==&mid=202506934&idx=2&sn=45acaa09ae7206f96267c70469a21b61
 **备份链接**: https://telegra.ph/TANC-%E5%BD%B1%E5%83%8F%E4%B9%8B%E9%80%89aaajiao%E8%99%9A%E6%8B%9F%E4%B8%8E%E7%8E%B0%E5%AE%9E%E4%B9%8B%E9%97%B4%E6%B2%A1%E6%9C%89%E7%95%8C%E9%99%90-03-29
 

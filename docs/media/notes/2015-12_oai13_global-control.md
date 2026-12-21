@@ -1,6 +1,6 @@
 # Surveillance et censure mondiales : « Sous le visible, l’invisible » au ZKM de Karlsruhe
 
-> 编辑导读 · 2026-12-21。引用请查下方原文。
+> 编辑导读 · 2026-12-21。[逐页稿](../transcripts/2015-12_oai13-global-control.md) · [PDF](../pdf/2015-12_oai13-global-control.pdf)（节选）。引用请查原页。
 
 OAI13 · Nathalie Hof · 2015-12-10 · [原文](https://www.oai13.com/expos/surveillance-censure-mondiale-zkm-karlsruhe/)
 

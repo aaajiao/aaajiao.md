@@ -4,7 +4,7 @@
 
 [PDF 原页](../pdf/2021-fw_leap-internet-opening.pdf) · 1 页 · [秋冬刊目录](https://www.leapleapleap.com/leap_issue/leap-f-w-2021-connected/) · [中文刊文](https://www.leapleapleap.com/2022/03/aaajiao%EF%BC%9A%E6%88%91%E6%AD%BB%E4%BA%8E%E4%BA%92%E8%81%94%E7%BD%91/?lang=zh-hans) · [英文刊文](https://www.leapleapleap.com/2022/03/aaajiao-i-was-dead-on-the-internet/) · [旧摘录与版本说明](../articles/2021-09_leap_internet-death.md)
 
-> 2024 年留存的在线媒体资料汇编第 12 页嵌有此跨页。将其中的图像无损封装成单页 PDF。右页标为 203，按三栏阅读顺序转录。文字止于半句。续文见刊方网页，未取得后续印刷页。
+> 2024 年留存的在线媒体资料汇编第 12 页嵌有此跨页。将其中的图像无损封装成单页 PDF。右页标为 203，按三栏阅读顺序转录。原截页止于半句。现已补齐[三跨页逐页稿](2021-fw_leap-internet.md)和原刊图版。中文续文见[第 2 个跨页](2021-fw_leap-internet.md#page-2)。本文件保留旧版出处。
 
 ## Page 1
 

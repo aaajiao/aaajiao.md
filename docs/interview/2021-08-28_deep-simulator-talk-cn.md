@@ -6,7 +6,7 @@
 
 [合作](#02) · [玩家](#03) · [剧本和导演](#04) · [测试](#05) · [远程布展](#06) · [下载和手机端](#07) · [问答](#08) · [机构](#09) · [观察](#10) · [出版](#11) · [附注](#12)
 
-**校读**　下文第 07 节的 each.io 指向[游戏的 itch.io 页面](https://aaajiao.itch.io/deep-simulator)。下载数只反映谈话当天的口述。第 06 节谈在柏林养植物，里沃利首展的布置另查[2026 年书面回答](2026_deep-simulator_written-interview_en.md)。Ag 的叙述另见[书末题跋](https://www.thetype.com/wp-content/uploads/2021/07/deep_simulator_cn_epilogue.pdf)。第 02 节先后出现 2019、2020 两种年份，保留原稿异文。2020 年 2 月的[柏林口述](../media/notes/2020-02_jiemian_berlin.md)中两个展名都已出现。
+**校读**　下文第 07 节的 each.io 指向[游戏的 itch.io 页面](https://aaajiao.itch.io/deep-simulator)。下载数只反映谈话当天的口述。第 06 节谈在柏林养植物，里沃利首展的布置另查[2026 年书面回答](2026_deep-simulator_written-interview_en.md)。Ag 的叙述另见[书末题跋](https://www.thetype.com/wp-content/uploads/2021/07/deep_simulator_cn_epilogue.pdf)。团队协作的早期讲述见[同年 3 月《未来协作》第四答](../media/transcripts/2021-03_unart-future-collaboration.md#page-1)。第 02 节先后出现 2019、2020 两种年份，保留原稿异文。2020 年 2 月的[柏林口述](../media/notes/2020-02_jiemian_berlin.md)中两个展名都已出现。
 
 ## 01
 

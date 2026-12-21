@@ -1,6 +1,6 @@
 # LEAP 展览观 | 呼吸的碎片——死于互联网之后
 
-> 本条保留 2021 年 9 月的旧摘录。另有[秋冬刊开篇逐页稿](../transcripts/2021-fw_leap-internet-opening.md)与[跨页图](../pdf/2021-fw_leap-internet-opening.pdf)。展评中的第一人称属于作者 xindi。
+> 本条保留 2021 年 9 月的旧摘录。引用请查[秋冬刊完整逐页稿](../transcripts/2021-fw_leap-internet.md)与[原刊三跨页](../pdf/2021-fw_leap-internet.pdf)。展评中的第一人称属于作者 xindi。
 
 **来源**: LEAP 艺术界 (via Telegraph)
 **日期**: 2021年9月28日
@@ -11,7 +11,13 @@
 
 [秋冬刊目录](https://www.leapleapleap.com/leap_issue/leap-f-w-2021-connected/) · [中文刊文](https://www.leapleapleap.com/2022/03/aaajiao%EF%BC%9A%E6%88%91%E6%AD%BB%E4%BA%8E%E4%BA%92%E8%81%94%E7%BD%91/?lang=zh-hans) · [英文刊文](https://www.leapleapleap.com/2022/03/aaajiao-i-was-dead-on-the-internet/)
 
-2021 秋冬刊收录了 xindi 的展评，网站中英文版均在 2022 年 3 月 23 日上线，英译为 Hu Tianxiu。现存跨页右侧是第 203 页，最后一栏在描写柱上的小屏幕时中断。后续印刷页码未核实。
+2021 秋冬刊收录了 xindi 的展评，网站中英文版均在 2022 年 3 月 23 日上线，英译为 Hu Tianxiu。[早期存本](../transcripts/2021-fw_leap-internet-opening.md)只收开篇。另从原媒体索引的附件中找回完整三跨页。中文和英文各七段，与刊方网页分语种核对一致。下方旧摘录的题名、分节和措辞与纸刊有差异，引用时请注明版本。
+
+| 跨页 | 原刊定位 |
+| --- | --- |
+| [第 1 页](../transcripts/2021-fw_leap-internet.md#page-1) | 第 202–203 页，左页现场图，右页中文至第四段的“脚步”。 |
+| [第 2 页](../transcripts/2021-fw_leap-internet.md#page-2) | 第 204 页为英译开头，第 205 页从“声”接回中文第四段，至全文结束。 |
+| [第 3 页](../transcripts/2021-fw_leap-internet.md#page-3) | 第 206 页为《biubiu》图版，第 207 页接完英文。 |
 
 ### 刊方网页后半篇导读
 

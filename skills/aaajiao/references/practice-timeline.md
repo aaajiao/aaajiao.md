@@ -47,6 +47,8 @@
 
 ## 2021
 
+**协作需要什么？** [3 月给 UNArt 的五答](https://github.com/aaajiao/aaajiao.md/blob/main/docs/media/transcripts/2021-03_unart-future-collaboration.md#page-1)先写共情和信任，再把《深渊模拟器》的协作者落到东京、北京／科隆、上海、米兰与柏林。查制作过程时，可以回到第四答，分清协作的条件和用来联络的手段。
+
 **谁能说自己是导演？** 先看 [Ag 的跋](https://github.com/aaajiao/aaajiao.md/blob/main/docs/media/notes/2021-04_ag_deep-simulator.md)如何分配编程、视觉、声音和剧本，再看[陈韵主持的第 04 节](https://github.com/aaajiao/aaajiao.md/blob/main/docs/interview/2021-08-28_deep-simulator-talk-cn.md#04)。aaajiao 对“导演”有所保留，他同时负责组织和具体制作。Ag 描述文字怎样从文学大纲变成可以操作的选择。第 05 节还保留了团队碰到意外反馈后的分歧。
 
 [第 07 节](https://github.com/aaajiao/aaajiao.md/blob/main/docs/interview/2021-08-28_deep-simulator-talk-cn.md#07)把下载、手机端和注意力放在一起。当日口述下载量不能当作此后的玩家人数。[第 08 节](https://github.com/aaajiao/aaajiao.md/blob/main/docs/interview/2021-08-28_deep-simulator-talk-cn.md#08)提及的短片是当时的设想。[《我死于互联网》对谈第 13–17 页](https://github.com/aaajiao/aaajiao.md/blob/main/docs/media/transcripts/2021-10_art-ba-ba.md#page-13)可以接着查注意力问题。
@@ -58,6 +60,8 @@
 另一个具体情形是运输受阻。[《Basler Zeitung》纸报第 2 页](https://github.com/aaajiao/aaajiao.md/blob/main/docs/media/transcripts/2022-06_basler-zeitung-diaspora.md#page-2)记录 *Diaspora as History* 的墙绘和二维码。[《金融时报》](https://github.com/aaajiao/aaajiao.md/blob/main/docs/media/articles/2022-06_ft_art-basel-sales.md)引述画廊说明当时如何决定继续参展。两篇都是记者或评论者的记录。
 
 ## 2025
+
+**人为什么留在论坛里说话？** [Avatar.fm 访谈](https://github.com/aaajiao/aaajiao.md/blob/main/docs/media/notes/2025-05_avatar-fm_cpdp.md)约 48:24，aaajiao 回想网速慢的年代，下载还在进行，人们已经开始交换线索，听完又回来写评论。这是他在 2025 年对早期网络经验的回望。
 
 **交易、模型与展览各自让什么变得可见？** [2023 年《福布斯中国》](https://github.com/aaajiao/aaajiao.md/blob/main/docs/media/notes/2023-07_forbes-china_ntfs-aaajiao.md)里，关于交易频率与作品内容的短段有艺术家署名。[2024 年《艺术新闻》](https://github.com/aaajiao/aaajiao.md/blob/main/docs/media/notes/2024-07_the-art-journal_a-bit-a-prompt.md)谈 *Seed* 系列和提示词，使用了记者转述。[2025 年《Aftonbladet》](https://github.com/aaajiao/aaajiao.md/blob/main/docs/media/notes/2025-10_aftonbladet_global-fascisms.md)把入口保安与卡夫卡联系起来，这个联想属于评论者。
 

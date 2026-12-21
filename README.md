@@ -24,8 +24,8 @@ This repo contains an **aaajiao agent skill** — a distillation of the artist's
 - **[`skills/aaajiao/references/growth-log.md`](skills/aaajiao/references/growth-log.md)** — dated growth entries: what each dialogue changed, what aaajiao confirmed, what stays open
 - **[Practice timeline, 2007–2026](skills/aaajiao/references/practice-timeline.md)** — trace a question through interviews, works and reviews. Compare dates and speakers before citing a claim.
 - **[Interview and work guide](skills/aaajiao/references/media-guide.md)** — find aaajiao’s answers and critical accounts by topic, with page references and notes on editions.
-- **[PDF index](docs/media/print-index.md)** — 61 PDFs paired with 61 Markdown transcripts, covering 281 pages. Check quotations against the scan.
-- **[Online index](docs/media/online-index.md)** — 82 entries with individual Markdown files, including 58 web records, 19 reading guides, two PDF transcripts, one programme listing and two bibliographic records awaiting the original text.
+- **[PDF index](docs/media/print-index.md)** — 70 PDFs paired with 70 Markdown transcripts, covering 322 pages. Check quotations against the scan.
+- **[Online index](docs/media/online-index.md)** — 82 entries with individual Markdown files, including 58 web records, 21 reading and listening guides, two PDF transcripts and one bibliographic record awaiting the original text.
 - **[Knowledge base](docs/INDEX.md)** — interview transcripts, project dossiers, dialogue deposits, concept cards, source ledgers and historical records.
 
 The skill reads local documents first and fetches missing records from GitHub. To check PDF pairs, page links and interview coverage, run `python3 scripts/check-media.py`. With Poppler installed, the check also reads the page count from every PDF.

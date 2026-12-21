@@ -47,8 +47,8 @@ This index distinguishes active working knowledge from revision material, histor
 |---|---|
 | [Practice timeline, 2007–2026](../skills/aaajiao/references/practice-timeline.md) | Dated statements on collaboration, simulation, screens, players and conservation, with pointers to conflicting accounts |
 | [Interview and work guide](../skills/aaajiao/references/media-guide.md) | Questions, outlets, works, page numbers and edition differences, including interviews filed under media |
-| [PDF and transcript index](media/print-index.md) | 61 PDF files, 281 pages. Each record links to the PDF and its page-by-page Markdown. Check the scan before quoting. |
-| [Online index](media/online-index.md) | 82 Markdown records. NTU and UNArt are bibliography only. Avatar.fm has a programme listing without a verified interview segment. |
+| [PDF and transcript index](media/print-index.md) | 70 PDF files, 322 pages. Each record links to the PDF and its page-by-page Markdown. Check the scan before quoting. |
+| [Online index](media/online-index.md) | 82 Markdown records. The July 2020 UNArt article still has only bibliographic evidence. |
 | [Cybernetics, 2010](media/transcripts/2010-cybernetics.md) | aaajiao questions Régine Debatty in 2007, then answers Davide Quadrio in 2010. Includes five critical essays. |
 | [Turritopsis nutricula](interview/turritopsis-cn.md) | Chinese audio on real-time simulation and the scale of the installation. Recording date unknown. |
 | [The Creators Project film](interview/creators-project-film.md) · [English clipping](interview/creators-project-clipping.md) | Chinese audio, English subtitles and five additional exchanges from a 2013 press kit. The clipping disagrees with the film on the year of first computer use. |
@@ -60,7 +60,11 @@ This index distinguishes active working knowledge from revision material, histor
 | [刻画, 2017](interview/2017_users.md) | The artist on users, interfaces and machine training. |
 | [ART SHARD, 2020](interview/2020_art-fragments.md) | Berlin interview on distribution and online exhibitions. Narration identified separately. |
 | [Discussion with Ag and Chen Yun, 2021](interview/2021-08-28_deep-simulator-talk-cn.md) | Edited studio record of the 28 August event. Twelve sections including audience questions as relayed by the speakers and the original notes. |
-| [LEAP, Fall/Winter 2021](media/transcripts/2021-fw_leap-internet-opening.md) | Opening spread of xindi’s review. See the [edition note](media/articles/2021-09_leap_internet-death.md) for the publisher’s complete web versions. |
+| [Hi Art, February 2015](media/transcripts/2015-02_hiart-real-and-virtual.md#page-4) · [VICE, December 2015](media/transcripts/2015-12_vice-totem-tattoos.md#page-4) | Six exchanges on screens and interpretation, then five on Meta, identity and prediction. |
+| [NTU, April 2018](media/transcripts/2018-04_ntu-hyperessay.md) | JP’s final essay and two earlier posts, with the same author and separate dates on pages 1, 6 and 8. |
+| [UNArt2020, Future Collaboration](media/transcripts/2021-03_unart-future-collaboration.md) | Five written responses from 24 March 2021. Publication unverified. Separate from the missing 2020 article. |
+| [LEAP, Fall/Winter 2021](media/transcripts/2021-fw_leap-internet.md) | Three spreads, pp. 202–207. xindi’s review with Hu Tianxiu’s English translation. The [edition note](media/articles/2021-09_leap_internet-death.md) identifies the earlier excerpt. |
+| [Avatar.fm, May 2025](media/notes/2025-05_avatar-fm_cpdp.md) | Listening guide for the CPDP.ai interview, approx. 36:36–56:39 in Content Cluster 1. |
 | [Ocula, 2021](interview/2021_ocula_metagame_full.md) · [Chinese excerpts](interview/2021_ocula_metagame.md) | Stephanie Bailey’s 17 published questions and answers. The three Chinese excerpts also appear in the media directory. |
 | [Secondhand Experience, 2025, Chinese](interview/2025_secondhand-experience_podcast_cn.md) · [English](interview/2025_secondhand-experience_podcast_en.md) | Two language versions of one podcast. Six chapters on technology, power, identity and creative practice. |
 | [Deep Simulator, 2026](interview/2026_deep-simulator_written-interview_en.md) | Six written answers. See Sources below for the related ledger. |

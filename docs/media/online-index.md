@@ -1,6 +1,6 @@
 # Online media / 在线资料
 
-82 条索引各有独立 Markdown。58 条为网文记录（含节选或摘要），2 条以 PDF 逐页稿为主，19 条为编辑导读，1 条仅核到节目记录，2 条仅有书目证据。部分导读和旧网文已配有可查原页的逐页稿。保留旧索引顺序，新条目列在末尾。网页、剪报、译本及节选可能来自同一篇。
+82 条索引各有独立 Markdown。58 条为网文记录（含节选或摘要），2 条以 PDF 逐页稿为主，21 条为编辑导读（含按录音核听的时间表），1 条仅有书目证据。部分导读和旧网文已配有可查原页的逐页稿。保留旧索引顺序，新条目列在末尾。网页、剪报、译本及节选可能来自同一篇。
 
 从[实践时间线](../../skills/aaajiao/references/practice-timeline.md)按年份回查，从[采访与作品导读](../../skills/aaajiao/references/media-guide.md)按主题选读，或查[剪报与原页](print-index.md)。`Repo:` 后为仓库相对路径。网文中的外部图片链接可能失效。引用前请查原文。书目记录只能用于确认条目和检索线索。
 
@@ -128,7 +128,7 @@ https://news.artron.net/20150209/n713038.html
 
 ## aaajiao（徐文恺） 真实和虚拟之间还有没有“之间” (Hi 艺术) , Feb 2015
 
-[导读与出处](notes/2015-02_hiart_real-and-virtual.md)
+[导读与出处](notes/2015-02_hiart_real-and-virtual.md) · [逐页稿](transcripts/2015-02_hiart-real-and-virtual.md) · [PDF](pdf/2015-02_hiart-real-and-virtual.pdf)
 
 Repo: `docs/media/notes/2015-02_hiart_real-and-virtual.md`
 
@@ -152,7 +152,7 @@ http://www.bundpic.com/posts/post/55cd9914f032a0e68c981ea1
 
 ## Surveillance et censure mondiales : « Sous le visible, l’invisible » au ZKM de Karlsruhe, Dec 2015
 
-[导读与出处](notes/2015-12_oai13_global-control.md)
+[导读与出处](notes/2015-12_oai13_global-control.md) · [逐页稿](transcripts/2015-12_oai13-global-control.md) · [PDF](pdf/2015-12_oai13-global-control.pdf)
 
 Repo: `docs/media/notes/2015-12_oai13_global-control.md`
 
@@ -168,7 +168,7 @@ http://daremag.de/2015/09/ueberwachung-und-zensur-in-unserer-digitalen-gesellsch
 
 ## Artforum 中文 : aaajiao－不确定, 2015
 
-[导读与出处](notes/2015-12_artforum_uncertainty.md)
+[导读与出处](notes/2015-12_artforum_uncertainty.md) · [逐页稿](transcripts/2015-12_artforum-uncertainty.md) · [PDF](pdf/2015-12_artforum-uncertainty.pdf)
 
 Repo: `docs/media/notes/2015-12_artforum_uncertainty.md`
 
@@ -176,7 +176,7 @@ http://www.artforum.com.cn/picks/8921
 
 ## Vice: aaajiao 认为未来信息化的族群将只能依靠图腾纹身来识别身份, 2015
 
-[导读与出处](notes/2015-12_vice_totem-tattoos.md)
+[导读与出处](notes/2015-12_vice_totem-tattoos.md) · [逐页稿](transcripts/2015-12_vice-totem-tattoos.md) · [PDF](pdf/2015-12_vice-totem-tattoos.pdf)
 
 Repo: `docs/media/notes/2015-12_vice_totem-tattoos.md`
 
@@ -184,7 +184,7 @@ https://read01.com/y2MBz5.html#.XoC9UNMzbXo
 
 ## “一带一路” aaajiao为未来发声, Dec 2015
 
-[导读与出处](notes/2015-12_hiart_uncertainty.md)
+[导读与出处](notes/2015-12_hiart_uncertainty.md) · [逐页稿](transcripts/2015-12_hiart-uncertainty.md) · [PDF](pdf/2015-12_hiart-uncertainty.pdf)
 
 Repo: `docs/media/notes/2015-12_hiart_uncertainty.md`
 
@@ -300,7 +300,7 @@ http://thecreatorsproject.vice.com/blog/non-western-artists-art-basel-miami-beac
 
 ## Shanghai’s Maturing Art Market Shelters Galleries From the Storm, Mar 2017
 
-[导读与出处](notes/2017-03_sixthtone_shanghai-art-market.md)
+[导读与出处](notes/2017-03_sixthtone_shanghai-art-market.md) · [逐页稿](transcripts/2017-03_sixthtone-shanghai-art-market.md) · [PDF](pdf/2017-03_sixthtone-shanghai-art-market.pdf)
 
 Repo: `docs/media/notes/2017-03_sixthtone_shanghai-art-market.md`
 
@@ -404,7 +404,7 @@ https://listart.mit.edu/sites/default/files/ANE_B4P_Full%20Press%20Article_Reduc
 
 ## Final Hyperessay: Be cautious of technological change – aaajiao, 2018
 
-[书目与查证记录](notes/2018_ntu_hyperessay-technological-change.md) · 未取得正文。
+[三篇文章导读](notes/2018_ntu_hyperessay-technological-change.md) · [逐页稿](transcripts/2018-04_ntu-hyperessay.md) · [PDF](pdf/2018-04_ntu-hyperessay.pdf) · 主文第 1–6 页，另收选作与选题稿。
 
 Repo: `docs/media/notes/2018_ntu_hyperessay-technological-change.md`
 
@@ -568,7 +568,7 @@ https://telegra.ph/aaajiao%E8%BF%99%E6%98%AF%E6%88%91%E5%AF%B9%E5%85%83%E6%B8%B8
 
 ## LEAP 展览观 | 呼吸的碎片——死于互联网之后 Sep 2021
 
-[旧摘录及续文导读](articles/2021-09_leap_internet-death.md) · [开篇跨页转录](transcripts/2021-fw_leap-internet-opening.md) · [PDF](pdf/2021-fw_leap-internet-opening.pdf) · [刊方中文全文](https://www.leapleapleap.com/2022/03/aaajiao%EF%BC%9A%E6%88%91%E6%AD%BB%E4%BA%8E%E4%BA%92%E8%81%94%E7%BD%91/?lang=zh-hans) · [英文全文](https://www.leapleapleap.com/2022/03/aaajiao-i-was-dead-on-the-internet/)。尚缺后续纸刊版面。
+[版本说明](articles/2021-09_leap_internet-death.md) · [逐页稿](transcripts/2021-fw_leap-internet.md) · [PDF](pdf/2021-fw_leap-internet.pdf) · [旧开篇](transcripts/2021-fw_leap-internet-opening.md) · [刊方中文全文](https://www.leapleapleap.com/2022/03/aaajiao%EF%BC%9A%E6%88%91%E6%AD%BB%E4%BA%8E%E4%BA%92%E8%81%94%E7%BD%91/?lang=zh-hans) · [英文全文](https://www.leapleapleap.com/2022/03/aaajiao-i-was-dead-on-the-internet/)。三个跨页已齐，旧开篇为重复节选。
 
 Repo: `docs/media/articles/2021-09_leap_internet-death.md`
 
@@ -682,7 +682,7 @@ Repo: `docs/media/notes/2024-07_the-art-journal_a-bit-a-prompt.md`
 
 ## Avatar.fm · CPDP.ai，2025-05-21
 
-[节目记录](notes/2025-05_avatar-fm_cpdp.md) · 未定位访谈音频，仅核节目单与当日录音页。
+[分段听录导读](notes/2025-05_avatar-fm_cpdp.md) · [第一组节目](https://dublab.de/broadcasts/avatar-fm-content-cluster-one-21-may-2025/)约 36:36–56:39，含介绍和致谢。
 
 Repo: `docs/media/notes/2025-05_avatar-fm_cpdp.md`
 

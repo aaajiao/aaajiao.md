@@ -1,6 +1,6 @@
 # aaajiao（徐文恺）真实和虚拟之间还有没有“之间”
 
-> 编辑导读 · 2026-12-21。引用请查下方原文。
+> 编辑导读 · 2026-12-21。[逐页稿](../transcripts/2015-02_hiart-real-and-virtual.md) · [PDF](../pdf/2015-02_hiart-real-and-virtual.pdf)。引用请查原页。
 
 Hi艺术 · 静竹 · 2015-02-10 · [原文](http://www.hiart.cn/feature/detail/e92foBp.html) · [网页存档](https://web.archive.org/web/20250221061807/http://www.hiart.cn/feature/detail/e92foBp.html)
 

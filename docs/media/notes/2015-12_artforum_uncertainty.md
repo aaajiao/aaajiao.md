@@ -1,6 +1,6 @@
 # Aaajiao: 不确定
 
-> 编辑导读 · 2026-12-21。引用请查下方原文。
+> 编辑导读 · 2026-12-21。[逐页稿](../transcripts/2015-12_artforum-uncertainty.md) · [PDF](../pdf/2015-12_artforum-uncertainty.pdf)。引用请查原页。
 
 Artforum 艺术论坛中文网 · 贺潇 · 2015-12-29 · [原文](https://www.artforum.com.cn/picks/8921)
 

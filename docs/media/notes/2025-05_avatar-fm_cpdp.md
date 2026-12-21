@@ -1,7 +1,28 @@
-# Avatar.fm at CPDP.ai · Interview with artist aaajiao
+# Avatar.fm · aaajiao 在 CPDP.ai 的电台访谈
 
-> 节目记录 · 2025-05-21。未定位访谈音频，不能据此引用发言。
+> 听录导读 · 布鲁塞尔，2025 年 5 月 21 日。Jiao Feng、Ferre Vander Elst 与 aaajiao，英语。以下按录音定位，用中文概述每段。核对引文请听原声。
 
-[Privacy Salon 节目单](https://privacysalon1.squarespace.com/avatarfm-at-cpdpai-1)在周三 14:00–16:00 的 Content Cluster 内，第二项列出 Jiao Feng 与 Ferre Vander Elst 负责的艺术家采访。上一项关于电子隐私及数据保护，下一项为 Julia Keseru 关于临床 AI 系统的访谈。
+从 [dublab DE 的第一组节目](https://dublab.de/broadcasts/avatar-fm-content-cluster-one-21-may-2025/)进入，或直接打开 [Mixcloud · Content Cluster 1](https://www.mixcloud.com/dublab_de/avatar-fm-content-cluster-1-may-21-2025/)。播放器总长 **2:00:46**，从 **36:36** 左右听起。约 **38:34** 进入 aaajiao 的第一次回答，约 **56:39** 致谢结束，随后是掌声。
 
-[dublab DE 的 Mixcloud 当天录音页](https://www.mixcloud.com/dublab_de/avatar-fm-may-21-2025/)列出了同样的顺序。两小时是整组节目的排期，不能直接当作采访时长或音轨偏移量。尚未核听到这段的起止和发言内容。与[《二手经验》播客](../../interview/2025_secondhand-experience_podcast_cn.md)分开记录。
+[Privacy Salon 节目单](https://privacysalon1.squarespace.com/avatarfm-at-cpdpai-1)把这场访谈列在 14:00–16:00 的第二项。下列分秒从第一组录音开头算起。[全天合集](https://www.mixcloud.com/dublab_de/avatar-fm-may-21-2025/)和同日第二组录音的时间轴不同。这次电台访谈也与上午的活动、[《二手经验》播客](../../interview/2025_secondhand-experience_podcast_cn.md)分开记录。
+
+## 分段听录
+
+| 录音位置（约） | 说话人和内容 |
+| --- | --- |
+| 36:36–38:03 | 过场音乐后，Ferre 欢迎两位嘉宾并朗读艺术家简介。有关出生年份和作品特征的介绍出自主持人。 |
+| 38:03–41:32 | Jiao 从现实姓名、朋友的称呼和网络 ID 问起。aaajiao 回忆用 Soulseek 找小厂牌的音乐，在 China Room 认识朋友。旧 ID 里的 Corner 被朋友叫成“角”，加上重复的 a，既方便注册，也让字形看起来平衡。他还谈到一个独特名字很容易被搜到。 |
+| 41:35–42:40 | Ferre 问创作通常由概念、技术还是时事触发。aaajiao 说这些情况都有。工作久了，有时是做出来的作品反过来推动自己回应现实。 |
+| 42:41–46:20 | Jiao 问网络空间与现实中的工作有什么区别。aaajiao 从自己的计算机专业和最初向策展人介绍作品讲起。网络让他得到进入艺术讨论的机会，也让他碰上“这算艺术吗”这样的质疑。 |
+| 46:21–48:24 | Ferre 问童年经历与叙事。aaajiao 谈个人网站、在豆瓣的短期工作、和朋友一起翻译欧洲媒体艺术博客，以及从办网站转向做作品的决定。 |
+| 48:24–49:19 | Jiao 追问早年的 BBS 上聊什么。aaajiao 说，下载音乐和电影很慢，等候时大家会问哪里找资源，听完又回来写评论。等待给交流留下了时间。 |
+| 49:20–51:57 | Jiao 问往返上海和柏林的经验。aaajiao 把 2017 年后最初两年的访客感与疫情期间的移居体验分开谈。他一边观察欧洲社会如何运转，一边持续关心用母语生活的人。 |
+| 52:00–53:55 | Ferre 问不同数字治理环境怎样影响身为用户的感受。aaajiao 从自己早年的比较说起，再谈审查、技术公司的资源集中和 AI，担心不同地方的使用经验会趋同。 |
+| 53:55–55:43 | Jiao 追问上午活动里提到的技术史和抵抗史如何进入作品。aaajiao 谈到作为艺术家能接触展馆、网站和会议，因而有条件也有责任让通常很难公开谈的话题重新被听到。 |
+| 55:43–56:39 | Jiao 以抵抗的可能性和保存材料回应，提到 counter-history。随后留出提问时间，主持人致谢。引用结尾这段概括时须注明说话人。 |
+
+## 对照材料
+
+- [2015 年《芭莎艺术》第 4 页](../transcripts/2015-09_bazaar-digital-native.md#page-4)也谈 ChinaRoom、Corner 和注册。电台补充了下载音乐的场景。早期英文 ID 的完整拼写未据音译补写。
+- [2015 年陈蕾访谈](../../interview/2015_talk-to-lei-ics.md)约 08:24、09:46 和 16:40 回顾翻译网站及豆瓣经历。
+- [2020 年《界面新闻》柏林口述](2020-02_jiemian_berlin.md)可用来对照艺术家的社会身份与发声条件。

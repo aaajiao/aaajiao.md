@@ -1,6 +1,6 @@
 # aaajiao 认为未来信息化的族群将只能依靠图腾纹身来识别身份
 
-> 编辑导读 · 2026-12-21。引用请查下方原文。
+> 编辑导读 · 2026-12-21。[逐页稿](../transcripts/2015-12_vice-totem-tattoos.md) · [PDF](../pdf/2015-12_vice-totem-tattoos.pdf)。引用请查原页。
 
 VICE 中国「创想计划」 · 陆冉 · 2015-12-29 · [原刊网页存档](https://web.archive.org/web/20160903051055/http://www.vice.cn:80/read/aaajiao-thinks-that-we-are-going-to-be-replaced-by-a-highly-informationized-human-colony-in-the-future)
 

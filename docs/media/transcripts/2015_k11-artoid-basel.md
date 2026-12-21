@@ -4,9 +4,15 @@ K11 Artoid, "Art Basel Hong Kong Highlights", Issue 7, 2015
 
 [PDF 原页](../pdf/aaajiao_K11Artoid_pp12-13_2015_Issue7_EN.pdf) · 1 页 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/aaajiao_K11Artoid_pp12-13_2015_Issue7_EN.pdf)
 
-> 文件名标第 12–13 页，实得单页，页眉只标第 12 页。中英文并列。
->
-> OCR，按 PDF 分页。引用前请核对版面，尤其是人名、数字和小字图注。
+### 版本核验
+
+[画廊原件](https://leoxuprojects.com/wp-content/upload/aaajiao_K11Artoid_pp12-13_2015_Issue7_EN.pdf)与[2017 年 3 月 31 日的网页存档](https://web.archive.org/web/20170331180523id_/http://leoxuprojects.com/wp-content/upload/aaajiao_K11Artoid_pp12-13_2015_Issue7_EN.pdf)逐字节相同。本地工作室网站备份和早年媒体包所存副本也相同。PDF 只有一页，剪报页眉标为 P12，文件名标为 pp12-13。原刊第 13 页未取得。
+
+画廊剪报的主图为一幅 2297 × 3070 像素的纵向扫描图，右缘仅见建筑照片的窄条。英文和繁体中文的第 3 段均完整提及 aaajiao 参与《洩密的心》一展，英文从第一栏底接第二栏顶。两种语言末段均写徐震的展览，并以完整句子结束。现有证据无法判断第 13 页是否另有相关图文。
+
+同一期另有[第 10–11 页剪报](https://leoxuprojects.com/wp-content/upload/Chen-Wei_K11_pp10-11_2015_Issue7_EN.pdf)，内容为《影像館》Cinematheque，属于另一篇报道。
+
+2019 年《aaajiao媒体报道整理》第 130 页收录同一版面，前后均为其他刊物。以下按剪报分页，引用请核对扫描。
 
 ## Page 1
 

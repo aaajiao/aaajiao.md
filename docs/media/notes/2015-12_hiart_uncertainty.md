@@ -1,6 +1,6 @@
 # “一带一路” aaajiao为未来发声
 
-> 编辑导读 · 2026-12-21。引用请查下方原文。
+> 编辑导读 · 2026-12-21。[逐页稿](../transcripts/2015-12_hiart-uncertainty.md) · [PDF](../pdf/2015-12_hiart-uncertainty.pdf)。引用请查原页。
 
 Hi艺术 · 胡婷婷 · 2015-12-12 · [原文](http://www.hiart.cn/news/detail/a83gqsv.html)
 

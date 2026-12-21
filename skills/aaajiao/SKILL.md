@@ -12,7 +12,7 @@ description: >
   "Void-Seeker", "canned culture", "罐头文化", "Deep Simulator", "1bit".
 license: MIT
 metadata:
-  version: "1.22.0"
+  version: "1.22.1"
 ---
 
 # aaajiao
@@ -256,6 +256,7 @@ Read local records first. Paths under `references/` ship with the skill. For mis
 | Document | Path | Content |
 |----------|------|---------|
 | Studio films | `docs/interview/` | Find six time-coded records via `references/media-guide.md`. Distinguish speech, subtitles, excerpts and narration. |
+| Future Collaboration (2021, CN) | `docs/media/transcripts/2021-03_unart-future-collaboration.md` | Five written answers for UNArt2020 on trust, team practice and Deep Simulator. |
 | Deep Simulator discussion (2021, CN) | `docs/interview/2021-08-28_deep-simulator-talk-cn.md` | Chen Yun, Ag and aaajiao on authorship, testing and distribution. Edited event record. |
 | Podcast: AI, Power & Reality (CN) | `docs/interview/2025_secondhand-experience_podcast_cn.md` | Deep interview on information literacy, LLMs as centralized power, computation as world-creation, concept-as-filter methodology |
 | Podcast: AI, Power & Reality (EN) | `docs/interview/2025_secondhand-experience_podcast_en.md` | English version of the above |
@@ -274,8 +275,8 @@ Read local records first. Paths under `references/` ship with the skill. For mis
 |----------|------|---------|
 | Practice timeline | `references/practice-timeline.md` | Trace collaboration, screens, users and players from 2007 to 2026. Preserve discrepancies between editions. |
 | Interview and work guide | `references/media-guide.md` | Start here for named works, speakers and page numbers. For The Screen Generation, read the eight questions on page 92 of the four-page I ART scan. |
-| PDF index | `docs/media/print-index.md` | 61 PDFs including catalogues, scans and web captures in `docs/media/pdf/`, each paired with a paginated Markdown transcript in `docs/media/transcripts/` (`Repo:` and `Text:`). |
-| Online index | `docs/media/online-index.md` | 82 entries. See `docs/media/articles/` for 58 records, `docs/media/notes/` for 19 guides, one programme and two bibliographic records. Two entries use PDF transcripts. |
+| PDF index | `docs/media/print-index.md` | 70 PDFs including catalogues, scans and web captures in `docs/media/pdf/`, each paired with a paginated Markdown transcript in `docs/media/transcripts/` (`Repo:` and `Text:`). |
+| Online index | `docs/media/online-index.md` | 82 entries. See `docs/media/articles/` for 58 records, `docs/media/notes/` for 21 guides and one bibliographic record. Two entries use PDF transcripts. |
 
 ### Works Database
 

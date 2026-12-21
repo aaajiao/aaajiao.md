@@ -1,9 +1,10 @@
 # Print media and archived PDFs / 剪报与原页
 
-共 61 份 PDF、281 页，每份各有一份按页整理的 Markdown。下方保留原索引次序，末尾列出网文附件和补入的原页。按主题选读可查[采访与作品导读](../../skills/aaajiao/references/media-guide.md)，网站记录见[在线索引](online-index.md)。
+共 70 份 PDF、322 页，每份各有一份按页整理的 Markdown。下方保留原索引次序，末尾列出网文附件和补入的原页。按主题选读可查[采访与作品导读](../../skills/aaajiao/references/media-guide.md)，网站记录见[在线索引](online-index.md)。
 
 - 2026-12-21 核查时，原 40 个路径中有 21 个自首次入库起就是空文件。本次从画廊原链接补回，在各条标注“补回空文件”。其余 19 份保留原文件。另补 ArtAsiaPacific、Art New England、Art-Ba-Ba、《艺术汇》四页本与 LEAP 开篇跨页。
 - 另补工作室存档 16 份。2010 年图录按跨页计，《屏幕一代》的两本图录按文章节选。2015 年八份报道由十个原件的 55 页保留 42 页，雅昌三段并为一份。剔除推广、菜单等非正文页，清除分享参数。
+- 2019 年《aaajiao媒体报道整理》另补 7 份、36 页，含 NTU 三篇课程文章。OAI13 和 Sixth Tone 只收汇编所留的节选。
 - 页码按 PDF 从 1 起算。文字稿保留文章、访谈和相关图注，略去重复信笺、网页控件、广告及无关栏目。图像页也列页码。剪报的页数只说明收到的材料范围。
 - 署名、语言、日期以原页为准。文件名里的 EN 有时只是英文题录。OCR 供检索，引用要对照原页。两份 Kaleidoscope 共用英文稿，同题网文与剪报也可能重叠。
 - `Repo:` 和 `Text:` 是仓库路径。使用 GitHub raw 时在路径前加 `https://raw.githubusercontent.com/aaajiao/aaajiao.md/main/`，对文件名作 URL 编码。
@@ -318,7 +319,7 @@ Repo: `docs/media/pdf/aaajiao_K11Artoid_pp12-13_2015_Issue7_EN.pdf`
 
 Text: `docs/media/transcripts/2015_k11-artoid-basel.md`
 
-文件名标第 12–13 页，实得单页，页眉只标第 12 页。中英文并列。
+文件名标第 12–13 页，画廊原件、网页存档和本地备份均只收第 12 页。中英文第三段均完整提及 aaajiao。尚未核到第 13 页有无其他相关内容。
 
 ## 2015 · 芭莎艺术 · 是艺术家，也是互联网原住民
 
@@ -554,7 +555,7 @@ Repo: `docs/media/pdf/2021-fw_leap-internet-opening.pdf`
 
 Text: `docs/media/transcripts/2021-fw_leap-internet-opening.md`
 
-2024 年留存的在线媒体资料汇编第 12 页嵌有此跨页。将其中的图像无损封装成单页 PDF。右页标为 203，按三栏阅读顺序转录。文字止于半句。续文见刊方网页，未取得后续印刷页。
+2024 年留存的在线媒体资料汇编第 12 页嵌有此跨页。将其中的图像无损封装成单页 PDF。右页标为 203，按三栏阅读顺序转录。原截页止于半句。已另收[三跨页合订本](transcripts/2021-fw_leap-internet.md)，引用请查完整版本。
 
 ## 2010 · 《控制》Cybernetics
 
@@ -715,3 +716,93 @@ Sabine Himmelsbach，6 月 16 日。纸报专题跨页与 aaajiao 专栏放大�
 Repo: `docs/media/pdf/2022-06_basler-zeitung-diaspora.pdf`
 
 Text: `docs/media/transcripts/2022-06_basler-zeitung-diaspora.md`
+
+## 2015 · Hi艺术 · 真实和虚拟之间还有没有“之间”
+
+静竹，2 月 10 日。第 4–7 页六问，涉及手机、身体、作品解释与收藏。
+
+[逐页稿](transcripts/2015-02_hiart-real-and-virtual.md) · [PDF](pdf/2015-02_hiart-real-and-virtual.pdf) · 8 页 · [网文记录](notes/2015-02_hiart_real-and-virtual.md)
+
+Repo: `docs/media/pdf/2015-02_hiart-real-and-virtual.pdf`
+
+Text: `docs/media/transcripts/2015-02_hiart-real-and-virtual.md`
+
+## 2015 · OAI13 · Surveillance et censure mondiales
+
+Nathalie Hof，12 月 10 日。法文节选。第 2–3 页为策展人引语，第 4 页有《GFWlist》图注。
+
+[逐页稿](transcripts/2015-12_oai13-global-control.md) · [PDF](pdf/2015-12_oai13-global-control.pdf) · 4 页 · [网文记录](notes/2015-12_oai13_global-control.md)
+
+Repo: `docs/media/pdf/2015-12_oai13-global-control.pdf`
+
+Text: `docs/media/transcripts/2015-12_oai13-global-control.md`
+
+## 2015 · Artforum · 不确定
+
+贺潇，12 月 29 日。展评的闭展日期与 Hi艺术、VICE 网页所记不同。
+
+[逐页稿](transcripts/2015-12_artforum-uncertainty.md) · [PDF](pdf/2015-12_artforum-uncertainty.pdf) · 1 页 · [网文记录](notes/2015-12_artforum_uncertainty.md)
+
+Repo: `docs/media/pdf/2015-12_artforum-uncertainty.pdf`
+
+Text: `docs/media/transcripts/2015-12_artforum-uncertainty.md`
+
+## 2015 · VICE 中国 · 图腾纹身与身份
+
+陆冉，12 月 29 日。第 4–6 页五组问答，涉及《Meta》、MIDI 控制器与预测。
+
+[逐页稿](transcripts/2015-12_vice-totem-tattoos.md) · [PDF](pdf/2015-12_vice-totem-tattoos.pdf) · 6 页 · [网文记录](notes/2015-12_vice_totem-tattoos.md)
+
+Repo: `docs/media/pdf/2015-12_vice-totem-tattoos.pdf`
+
+Text: `docs/media/transcripts/2015-12_vice-totem-tattoos.md`
+
+## 2015 · Hi艺术 · “一带一路” aaajiao为未来发声
+
+胡婷婷，12 月 12 日。《不确定》现场报道。第 5 页仅为前一页图片的摄影署名。
+
+[逐页稿](transcripts/2015-12_hiart-uncertainty.md) · [PDF](pdf/2015-12_hiart-uncertainty.pdf) · 5 页 · [网文记录](notes/2015-12_hiart_uncertainty.md)
+
+Repo: `docs/media/pdf/2015-12_hiart-uncertainty.pdf`
+
+Text: `docs/media/transcripts/2015-12_hiart-uncertainty.md`
+
+## 2017 · Sixth Tone · Shanghai’s Maturing Art Market Shelters Galleries From the Storm
+
+August Rick，刊方署 3 月 16 日，汇编页眉为 5 月 16 日。英文节选，报道上海画廊与《Gfwlist》的收藏。
+
+[逐页稿](transcripts/2017-03_sixthtone-shanghai-art-market.md) · [PDF](pdf/2017-03_sixthtone-shanghai-art-market.pdf) · 3 页 · [网文记录](notes/2017-03_sixthtone_shanghai-art-market.md)
+
+Repo: `docs/media/pdf/2017-03_sixthtone-shanghai-art-market.pdf`
+
+Text: `docs/media/transcripts/2017-03_sixthtone-shanghai-art-market.md`
+
+## 2018 · NTU Open Source Studio · JP 的三篇课程文章
+
+工作室汇编第 287–295 页。主文署 4 月 26 日，选作与选题稿分别署 4 月 10 日和 9 日。第 6、8 页各有两篇文字相接。
+
+[逐页稿](transcripts/2018-04_ntu-hyperessay.md) · [PDF](pdf/2018-04_ntu-hyperessay.pdf) · 9 页 · [网文记录](notes/2018_ntu_hyperessay-technological-change.md)
+
+Repo: `docs/media/pdf/2018-04_ntu-hyperessay.pdf`
+
+Text: `docs/media/transcripts/2018-04_ntu-hyperessay.md`
+
+## 2021 · LEAP · aaajiao：我死于互联网（完整中英文版）
+
+xindi 撰文，Hu Tianxiu 英译。秋冬刊第 202–207 页，原刊左首页页码据对页推定。中文第 203、205 页，英文第 204、207 页。《biubiu》图版在第 206 页。与旧开篇只计同一篇。
+
+[逐页稿](transcripts/2021-fw_leap-internet.md) · [PDF](pdf/2021-fw_leap-internet.pdf) · 3 页 · [网文记录](articles/2021-09_leap_internet-death.md)
+
+Repo: `docs/media/pdf/2021-fw_leap-internet.pdf`
+
+Text: `docs/media/transcripts/2021-fw_leap-internet.md`
+
+## 2021 · UNArt2020 · 未来协作 / Future Collaboration
+
+3 月 24 日书面答稿。保留五组问答，删除联系信息和附带简历。首发与刊本待核。与 2020 年《漫步在莫比乌斯带的屏幕中》为不同材料。
+
+[逐页稿](transcripts/2021-03_unart-future-collaboration.md) · [PDF](pdf/2021-03_unart-future-collaboration.pdf) · 2 页
+
+Repo: `docs/media/pdf/2021-03_unart-future-collaboration.pdf`
+
+Text: `docs/media/transcripts/2021-03_unart-future-collaboration.md`

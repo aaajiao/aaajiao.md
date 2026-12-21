@@ -2,6 +2,20 @@
 
 All notable changes to the aaajiao skill are documented here.
 
+## 1.22.1 — 2026-12-21
+
+### Added
+
+- Recovered [JP’s NTU essay and two companion posts](docs/media/transcripts/2018-04_ntu-hyperessay.md), six further clippings from a 2019 studio compilation and the [complete bilingual LEAP review](docs/media/transcripts/2021-fw_leap-internet.md). The earlier single spread remains linked for provenance. OAI13 and Sixth Tone are excerpts.
+- Published [all five Future Collaboration answers](docs/media/transcripts/2021-03_unart-future-collaboration.md) at aaajiao’s request. The public copy omits contact details and biographical attachments. This March 2021 document is separate from the July 2020 UNArt article, which remains bibliographic.
+- [Avatar.fm listening guide](docs/media/notes/2025-05_avatar-fm_cpdp.md) identifies the interview in Content Cluster 1 at about 36:36–56:39. The guide summarises the discussion and distinguishes the hosts’ contributions.
+
+### Changed
+
+- The archive now pairs 70 PDFs with 70 Markdown records across 322 PDF pages. All 82 online entries have Markdown, with one bibliographic record still awaiting the text.
+- Verified the bilingual K11 Artoid passage on p. 12 across copies. The contents of p. 13 remain unverified. Documented the unresolved attribution of the older five-question WeChat file.
+- Updated the guides and counts. No new interpretation was confirmed. Nothing enters Core. Voice, Key Works and the Growth Log are unchanged.
+
 ## 1.22.0 — 2026-12-21
 
 ### Added

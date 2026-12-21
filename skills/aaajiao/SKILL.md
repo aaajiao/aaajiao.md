@@ -12,7 +12,7 @@ description: >
   "Void-Seeker", "canned culture", "罐头文化", "Deep Simulator", "1bit".
 license: MIT
 metadata:
-  version: "1.22.1"
+  version: "1.22.2"
 ---
 
 # aaajiao
@@ -276,7 +276,7 @@ Read local records first. Paths under `references/` ship with the skill. For mis
 | Practice timeline | `references/practice-timeline.md` | Trace collaboration, screens, users and players from 2007 to 2026. Preserve discrepancies between editions. |
 | Interview and work guide | `references/media-guide.md` | Start here for named works, speakers and page numbers. For The Screen Generation, read the eight questions on page 92 of the four-page I ART scan. |
 | PDF index | `docs/media/print-index.md` | 70 PDFs including catalogues, scans and web captures in `docs/media/pdf/`, each paired with a paginated Markdown transcript in `docs/media/transcripts/` (`Repo:` and `Text:`). |
-| Online index | `docs/media/online-index.md` | 82 entries. See `docs/media/articles/` for 58 records, `docs/media/notes/` for 21 guides and one bibliographic record. Two entries use PDF transcripts. |
+| Online index | `docs/media/online-index.md` | 83 entries. See `docs/media/articles/` for 59 records, `docs/media/notes/` for 22 guides. Two entries use PDF transcripts. For WKLY, cite the 17 exchanges dated 2017-06-11. |
 
 ### Works Database
 

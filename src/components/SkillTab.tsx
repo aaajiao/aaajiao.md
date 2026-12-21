@@ -55,7 +55,7 @@ export function SkillTab() {
 // references/media-guide.md — topics and pages
 // references/practice-timeline.md — 2007–2026
 //
-// docs/ — the knowledge base (273 files)
+// docs/ — the knowledge base (274 files)
 //   interview/     13 files, including 6 time-coded films
 //   project/       The Eve of Parasitism dossier
 //   dialogues/     dated deposits + written outcomes
@@ -63,7 +63,7 @@ export function SkillTab() {
 //   research/      source ledgers
 //   archive/       letter, application, superseded docs
 //   media/         70 PDFs + 70 transcripts (322 pages)
-//                  58 web records + 22 notes
+//                  59 web records + 22 notes
 //
 // aaajiao_works.json — 170-work snapshot`,
     },

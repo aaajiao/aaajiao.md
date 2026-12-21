@@ -1,28 +1,36 @@
 # aaajiao：漫步在莫比乌斯带的屏幕中
 
-> 书目记录 · 2020 年 7 月 · 未找到可读的原文、PDF 或完整转载，作者、文章体裁和正文内容尚不能确定。
+> 编辑导读 · 已核英文原刊网页及音访三道提问。下文是中文阅读笔记。尚未取得中文原文、音频或答词。
 
-另有[2021 年 3 月《未来协作》五问](../transcripts/2021-03_unart-future-collaboration.md)，原题 Interview with UNArt2020。题名中的年份属于项目名称。该答稿不能补作本篇正文。
+**刊物**　UNArt 2020，第 1 期 *Agape from Viruses*，Labs 栏目。英文题名为 *aaajiao: Wander in the Screen of Mobius*。[UNArt 第 1 期目录](https://web.archive.org/web/20230330075235/http://www.unart.org.cn/en/index/UNArt2020/agapefromviruses)标示项目期为 2020 年 7 月 22 日至 10 月 22 日，作品集将文章著录为 2020 年 7 月。
 
-## 书目证据
+**网页版本**　[UNArt 英文文章页，2021 年 7 月存档](https://web.archive.org/web/20210724170043/http://www.unart.org.cn/en/category/article-list/detail!awitsom)与[2022 年 9 月存档](https://web.archive.org/web/20220926025031/http://www.unart.org.cn/en/category/article-list/detail!awitsom)的正文和问题一致，页首另标 2021 年 2 月 4 日。执行编辑为 Pocono Zhao Yu（赵玉），译者为 Zhou Lin。网页未单列撰稿者或采访者。[UNArt 艺术家页](https://web.archive.org/web/20210920132555/http://www.unart.org.cn/en/category/person-list/detail!aaajiaoX)也收录此题。
 
-- 2022 年 12 月 27 日版 aaajiao 作品集的单页 PDF 第 310 页中栏，在 Lisson Gallery 相关条目与 Ocula 元游戏访谈条目之间，以中文题名著录本文，标明 UNArt、2020 年 7 月。条目下方依次列出两个旧网址，编号为 31、55，未注明语种或版本关系。2024 年在线媒体汇编第 9 页也保留这组链接。
-- [V2_ Lab for the Unstable Media 的合作刊物目录](https://v2.nl/blog/v2_-and-unart/)中，Labs 栏第四项列出 *aaajiao: Wander in the Screen of Mobius*，链接编号 55。前一项是林科，后一项是叶甫纳。该页介绍了 UNArt 在微信上的出版方式，并列出编辑 Pocono Zhao Yu。目录没有将这篇文章的撰稿者明确署为该编辑。
-- [OnCurating 第 56 期的联合编辑说明](https://www.on-curating.org/issue-56-reader/starting-from-un-curating-the-digital-a-collaborative-editorial-practice.html)回顾了 UNArt 2020 跨学科期刊。此文可帮助理解期刊背景，未提供这篇文章的正文。
+## 从网名读到两个赛博格
 
-## 同期目录交叉核对
+**开篇**　文章从取网名这一动作追溯身份的变化。一个人选择叫什么，却未必能选择自己是否成为平台的用户。这个开头也给后文留下一个问题，当事人能否退后一步，看清自己是怎样参与其中的？
 
-2022 年作品集另有跨页本，第 156 页与单页本第 310 页所列题名、两条旧链接相同。两本为同一来源。上述 V2_ 目录页的创建日期为 2020 年 9 月 28 日。Labs 栏五篇按郭城、张文心、林科、aaajiao、叶甫纳排列，链接编号依次为 52–56。第 55 号与题名的对应关系可以确认。该目录没有说明第 31 号的用途。
+**《洞穴模拟器》段**　身处模拟环境的玩家试着把正在参与游戏的自己也纳入观察。文章把洞穴与个人隐私联系起来，提示其中的安全感很容易动摇。这里讨论的作品是 *Cave Simulator*，引用时应与《深渊模拟器》分开。
 
-[V2_ 保存的同期另一篇访谈页首](https://v2.nl/wp-content/uploads/2023/02/v2_-and-unart.png)列出执行编辑 Pocono Zhao Yu，[2020 年运气艺术节的嘉宾简介](https://www.sohu.com/a/441441057_120063536)也将赵玉列为《UNArt 2020》执行编辑。两份材料可供找刊，无法确认本文署名。
+**《屏幕一代》段**　文章由六件作品转向工具怎样参与感知。人透过屏幕观看，屏幕也在改变哪些东西能被看见、怎样被看见。与[李蔼德（Edward Sanderson）的《屏幕一代》图录文章第 1、3 页](../transcripts/2013-screen-generation-sanderson.md#page-1)对读时要留意单件作品的英文译名差别。例如 UNArt 用 *Repeat* 和 *Still*，图录用 *Repeatedly* 和 *Static*。核对作品时可用同一组中文题名定位。
 
-## 原链接与查找范围
+**《用户、爱、高频交易》段与结尾**　题名里的莫比乌斯带在这里出现。不断重叠的窗口构成一个对话者，它面对另一张仿人的脸，机械地谈论友谊和真实感。文章随即转向观看者对机器的同情，引出社交媒体如何塑造孤独感和亲密关系。UNArt 用展览名引出这段对话。要定位具体影像，可对读[《艺术世界》剪报第 4 页](../transcripts/2017-07_artworld-desert.md#page-4)，该处明列《我憎恨人但我爱你》。[作品档案](https://eventstructure.com/I-hate-people-but-I-love-you)将 Lolisa 和 Windows 分列署名。作品中的台词不能作为艺术家对记者的回答。
 
-截至 2026 年 12 月 21 日，复查工作室资料、旧在线索引、公开转载与网页存档，仍未取得正文。旧索引只记录以下两个地址。
+## 音访问题与引用边界
 
-- `https://mag.unart.org.cn/magazineManage/static/weapp/article.html?id=31`
-- `https://mag.unart.org.cn/magazineManage/static/weapp/article.html?id=55`
+[英文页的 Audio Interview 栏](https://web.archive.org/web/20220926025031/http://www.unart.org.cn/en/category/article-list/detail!awitsom#block601b64d94424b969421198)依次列出以下问题，按题意转述。
 
-V2_ 目录记录的是 `https://mag.unart.org.cn/magazineManage/static/weapp/article?id=55`。去掉或保留 `.html` 分别核查两个编号，HTTP 均返回 404，HTTPS 证书与主机名不匹配。Internet Archive 没有检出四个网址的存档，Arquivo.pt 对原书目网址没有检出结果。
+1. 你的创作如何跨越不同学科？
+2. 你认为屏幕一代和上一代最主要的区别是什么？
+3. 疫情期间保持社交距离的生活方式对你的创作有什么影响？
 
-**使用范围**　可以按中英文标题、月份及栏目检索。两个编号是否分别对应中英文稿尚待核对。其他文章中也出现了“莫比乌斯带”的作品描述，无法据此重建本文论点或艺术家原话。
+该栏末尾指向微信小程序收听完整录音。两个网页存档都没有提供回答文字。可以据此说明刊物如何解读作品、向艺术家问了什么。若研究艺术家的具体回答，仍需音频或可靠转录。
+
+另见 [2021 年 3 月《未来协作》五问答稿](../transcripts/2021-03_unart-future-collaboration.md)。[UNArt 第 5 期英文目录](https://web.archive.org/web/20211019095605/http://www.unart.org.cn/en/index/UNArt2020/unart5)题名也为 *Future Collaboration*，所列三位受访者中没有 aaajiao。现有证据不能确认五问的最终刊发情况。
+
+## 目录和旧链接
+
+[同期 V2_ 合作目录](https://v2.nl/blog/v2_-and-unart/)的 Labs 栏第四项列出该英文题名，指向旧链接编号 55。2022 年 12 月 27 日作品集单页本第 310 页（跨页本第 156 页）与 2024 年在线汇编第 9 页列出中文题名和两条旧链接。作品集月份、项目展期和英文页面日期各有依据，不能互相代替。
+
+- 旧地址 `mag.unart.org.cn/magazineManage/static/weapp/article.html?id=55` 与 V2_ 所列地址的编号一致。
+- 同一目录另有编号 31。未见可靠证据说明它的语种、版本或与 55 的关系。查阅正文请优先使用上面的 UNArt 英文存档。

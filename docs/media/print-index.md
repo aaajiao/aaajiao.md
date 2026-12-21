@@ -127,7 +127,7 @@ Repo: `docs/media/pdf/AAAJIAO_WKLY_Aaajiao-The-biggest-characteristic-of-our-gen
 
 Text: `docs/media/transcripts/2017-06_wkly-generation.md`
 
-宋敏，2017-06-11，第 3–8 页共 17 问。旧网文标 2016，所列五问内容不同，不能混引。末页省去带个人参数的分享网址。
+宋敏，2017-06-11，第 3–8 页共 17 问。[旧题录与页码对照](articles/2016-06_wechat_users-love-hft.md)说明五问撤下的原因。末页省去带个人参数的分享网址。
 
 ## 2017 · 云图 · 在飞速变迁的时代中或许我们已经成了一个“用户”
 
@@ -319,7 +319,7 @@ Repo: `docs/media/pdf/aaajiao_K11Artoid_pp12-13_2015_Issue7_EN.pdf`
 
 Text: `docs/media/transcripts/2015_k11-artoid-basel.md`
 
-文件名标第 12–13 页，画廊原件、网页存档和本地备份均只收第 12 页。中英文第三段均完整提及 aaajiao。尚未核到第 13 页有无其他相关内容。
+画廊单页是印刷第 12 页，中英文各第 3 段提及 aaajiao。已对照[全刊第 12 页](https://web.archive.org/web/20160817134222id_/http://hk.k11.com/getmedia/dd49ffa7-c640-443a-9e4e-5aca64eb7d7a/Artoid-fullbook_TC001.pdf?ext=.pdf#page=14)和[第 13 页](https://web.archive.org/web/20160817134222id_/http://hk.k11.com/getmedia/dd49ffa7-c640-443a-9e4e-5aca64eb7d7a/Artoid-fullbook_TC001.pdf?ext=.pdf#page=15)，图版及五项图注见逐页稿末尾。第 13 页无续文。[画廊展讯](articles/2015-03_leoxu_tell-tale-heart.md)列明《Meta》和《不规则》。
 
 ## 2015 · 芭莎艺术 · 是艺术家，也是互联网原住民
 

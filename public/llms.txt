@@ -26,7 +26,7 @@ This site is the canonical works archive plus a portable agent skill. The same U
 - [Archive](https://github.com/aaajiao/aaajiao.md/tree/main/docs/archive): a dated letter, an exhibition application, and superseded project formulations (including *Symbiosis*) — provenance, not current position
 - [Practice timeline, 2007–2026](https://raw.githubusercontent.com/aaajiao/aaajiao.md/main/skills/aaajiao/references/practice-timeline.md) — dated accounts, edition differences and evidence for changes over time
 - [Interview and work guide](https://raw.githubusercontent.com/aaajiao/aaajiao.md/main/skills/aaajiao/references/media-guide.md) — speakers, topics, source editions and PDF page references
-- [Media articles](https://github.com/aaajiao/aaajiao.md/tree/main/docs/media/articles): 58 web records including excerpts and summaries, plus [22 reading, listening and bibliographic notes](https://github.com/aaajiao/aaajiao.md/tree/main/docs/media/notes)
+- [Media articles](https://github.com/aaajiao/aaajiao.md/tree/main/docs/media/articles): 59 web records including excerpts and summaries, plus [22 reading and listening guides](https://github.com/aaajiao/aaajiao.md/tree/main/docs/media/notes)
 - [Media PDFs](https://github.com/aaajiao/aaajiao.md/tree/main/docs/media/pdf): 70 PDFs with [paginated Markdown](https://github.com/aaajiao/aaajiao.md/tree/main/docs/media/transcripts). Check quotations against the scan.
 - [Print index](https://github.com/aaajiao/aaajiao.md/blob/main/docs/media/print-index.md) | [Online index](https://github.com/aaajiao/aaajiao.md/blob/main/docs/media/online-index.md)
 

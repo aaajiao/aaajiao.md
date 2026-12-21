@@ -48,7 +48,7 @@ This index distinguishes active working knowledge from revision material, histor
 | [Practice timeline, 2007–2026](../skills/aaajiao/references/practice-timeline.md) | Dated statements on collaboration, simulation, screens, players and conservation, with pointers to conflicting accounts |
 | [Interview and work guide](../skills/aaajiao/references/media-guide.md) | Questions, outlets, works, page numbers and edition differences, including interviews filed under media |
 | [PDF and transcript index](media/print-index.md) | 70 PDF files, 322 pages. Each record links to the PDF and its page-by-page Markdown. Check the scan before quoting. |
-| [Online index](media/online-index.md) | 82 Markdown records. The July 2020 UNArt article still has only bibliographic evidence. |
+| [Online index](media/online-index.md) | 83 Markdown records, including published articles, excerpts, version notes and listening guides. |
 | [Cybernetics, 2010](media/transcripts/2010-cybernetics.md) | aaajiao questions Régine Debatty in 2007, then answers Davide Quadrio in 2010. Includes five critical essays. |
 | [Turritopsis nutricula](interview/turritopsis-cn.md) | Chinese audio on real-time simulation and the scale of the installation. Recording date unknown. |
 | [The Creators Project film](interview/creators-project-film.md) · [English clipping](interview/creators-project-clipping.md) | Chinese audio, English subtitles and five additional exchanges from a 2013 press kit. The clipping disagrees with the film on the year of first computer use. |
@@ -56,13 +56,16 @@ This index distinguishes active working knowledge from revision material, histor
 | [I ART, 2014, page 92](media/transcripts/2014-01_iart-screen-90-93.md#page-3) | Eight questions from Wang Zhen on *The Screen Generation*. Only the studio copy includes this interview page. |
 | [Talk to Lei, 2015](interview/2015_talk-to-lei-ics.md) | Ten time-coded excerpts on websites, collaboration, exhibitions and creative blocks. |
 | [Artron, 2015](media/transcripts/2015-02_artron-virtual-and-finite.md) · [Xinshixian](media/transcripts/2015-04_xinshixian-meridian.md#page-2) | Eleven exchanges with Peng Fei and 26 with Zou Yang. |
+| [The Tell-Tale Heart, 2015](media/articles/2015-03_leoxu_tell-tale-heart.md) · [K11 Artoid](media/transcripts/2015_k11-artoid-basel.md) | The gallery announcement identifies Meta and Anomaly. The magazine’s p. 13 captions refer to five images across pp. 12–13. |
 | [Hack Space, 2016](interview/2016_hack-space-cn.md) | Group film, artist’s segment only, 04:06–04:51. |
+| [WKLY, 11 June 2017](media/transcripts/2017-06_wkly-generation.md#page-3) · [Edition note](media/articles/2016-06_wechat_users-love-hft.md) | Song Min’s 17 exchanges. The unverified five-question text has been withdrawn. |
 | [刻画, 2017](interview/2017_users.md) | The artist on users, interfaces and machine training. |
 | [ART SHARD, 2020](interview/2020_art-fragments.md) | Berlin interview on distribution and online exhibitions. Narration identified separately. |
 | [Discussion with Ag and Chen Yun, 2021](interview/2021-08-28_deep-simulator-talk-cn.md) | Edited studio record of the 28 August event. Twelve sections including audience questions as relayed by the speakers and the original notes. |
 | [Hi Art, February 2015](media/transcripts/2015-02_hiart-real-and-virtual.md#page-4) · [VICE, December 2015](media/transcripts/2015-12_vice-totem-tattoos.md#page-4) | Six exchanges on screens and interpretation, then five on Meta, identity and prediction. |
 | [NTU, April 2018](media/transcripts/2018-04_ntu-hyperessay.md) | JP’s final essay and two earlier posts, with the same author and separate dates on pages 1, 6 and 8. |
-| [UNArt2020, Future Collaboration](media/transcripts/2021-03_unart-future-collaboration.md) | Five written responses from 24 March 2021. Publication unverified. Separate from the missing 2020 article. |
+| [UNArt 2020, issue 1](media/notes/2020-07_unart_wander-in-the-screen-of-mobius.md) | Two captures of the same English article dated 4 February 2021. Three interview prompts appear at the end. The audio and spoken responses remain unavailable. |
+| [UNArt2020, Future Collaboration](media/transcripts/2021-03_unart-future-collaboration.md) | Five written responses from 24 March 2021. Publication unverified. Separate from the three prompts in issue 1. |
 | [LEAP, Fall/Winter 2021](media/transcripts/2021-fw_leap-internet.md) | Three spreads, pp. 202–207. xindi’s review with Hu Tianxiu’s English translation. The [edition note](media/articles/2021-09_leap_internet-death.md) identifies the earlier excerpt. |
 | [Avatar.fm, May 2025](media/notes/2025-05_avatar-fm_cpdp.md) | Listening guide for the CPDP.ai interview, approx. 36:36–56:39 in Content Cluster 1. |
 | [Ocula, 2021](interview/2021_ocula_metagame_full.md) · [Chinese excerpts](interview/2021_ocula_metagame.md) | Stephanie Bailey’s 17 published questions and answers. The three Chinese excerpts also appear in the media directory. |

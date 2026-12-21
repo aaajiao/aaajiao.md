@@ -2,7 +2,7 @@
 
 [PDF 原页](../pdf/2021-03_unart-future-collaboration.pdf) · 2 页 · 2021 年 3 月 24 日 · aaajiao 的书面答稿
 
-> 原题 Interview with UNArt2020。工作室文字稿与当日交付的 PDF 对读，五组问答均保留。公开阅读版只取问答区域，省去附带简历、联系信息与归档标签。网页首发日期和最终刊本未核实。另见 [2020 年《漫步在莫比乌斯带的屏幕中》书目](../notes/2020-07_unart_wander-in-the-screen-of-mobius.md)，两篇题名和时间均不同。
+> 原题 Interview with UNArt2020。工作室文字稿与当日交付的 PDF 对读，五组问答均保留。公开阅读版只取问答区域，省去附带简历、联系信息与归档标签。[第 5 期英文目录](https://web.archive.org/web/20211019095605/http://www.unart.org.cn/en/index/UNArt2020/unart5)未列这份答稿，刊发情况未核实。另见 [第 1 期《漫步在莫比乌斯带的屏幕中》英文刊文导读](../notes/2020-07_unart_wander-in-the-screen-of-mobius.md)，两篇题名和时间均不同。
 
 ## Page 1
 

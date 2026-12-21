@@ -2,9 +2,9 @@
 
 WKLY, "Aaajiao: The biggest characteristic of our generation is cowardice", by Song Min, Jun, 2017
 
-[PDF 原页](../pdf/AAAJIAO_WKLY_Aaajiao-The-biggest-characteristic-of-our-generation-is-cowardice_2017_EN4.pdf) · 9 页 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_WKLY_Aaajiao-The-biggest-characteristic-of-our-generation-is-cowardice_2017_EN4.pdf) · [同题异稿](../articles/2016-06_wechat_users-love-hft.md)
+[PDF 原页](../pdf/AAAJIAO_WKLY_Aaajiao-The-biggest-characteristic-of-our-generation-is-cowardice_2017_EN4.pdf) · 9 页 · [LEO XU PROJECTS](https://leoxuprojects.com/wp-content/upload/AAAJIAO_WKLY_Aaajiao-The-biggest-characteristic-of-our-generation-is-cowardice_2017_EN4.pdf) · [版本说明与 17 问定位](../articles/2016-06_wechat_users-love-hft.md)
 
-> 宋敏，2017-06-11，第 3–8 页共 17 问。旧网文标 2016，所列五问内容不同，不能混引。末页省去带个人参数的分享网址。
+> 宋敏，2017-06-11，第 3–8 页共 17 问。第 9 页是视频图注，未收对应口述。旧五问稿已撤下。末页省去带个人参数的分享网址。
 >
 > 2019 年 Arthub 的[中文转载](https://arthubasia.org/zh/screening/aaajiao-i-hate-people-but-i-love-you)及[英文译介](https://arthubasia.org/screening/aaajiao-i-hate-people-but-i-love-you)注明原载 WKLY，按同次访谈处理。
 >

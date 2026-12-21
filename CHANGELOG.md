@@ -2,6 +2,18 @@
 
 All notable changes to the aaajiao skill are documented here.
 
+## 1.22.2 — 2026-12-21
+
+### Added
+
+- Recovered the [UNArt issue 1 English article](docs/media/notes/2020-07_unart_wander-in-the-screen-of-mobius.md) in two matching web captures. The Chinese guide records the publication dates, editorial credits, works and three audio interview prompts. The recording and answers remain unavailable.
+- Verified [K11 Artoid pp. 12–13](docs/media/transcripts/2015_k11-artoid-basel.md) against the publisher’s full issue. Added a guide to all five photographs and the [gallery’s exhibition announcement](docs/media/articles/2015-03_leoxu_tell-tale-heart.md) from the studio archive. The repository retains the original one-page clipping and links to the publisher’s complete issue.
+
+### Changed
+
+- Withdrew the unverified five-question text from the current knowledge base. The legacy link now provides a [page map and edition note](docs/media/articles/2016-06_wechat_users-love-hft.md) for Song Min’s 17 published exchanges dated 11 June 2017. The destination of the old WeChat link remains unconfirmed.
+- Updated the guides and indexes. All 83 online entries have Markdown records, including 22 editorial guides. The 70 PDF pairs cover 322 pages. No new interpretation was confirmed. Nothing enters Core. Voice, Key Works and the Growth Log are unchanged.
+
 ## 1.22.1 — 2026-12-21
 
 ### Added

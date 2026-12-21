@@ -1,8 +1,8 @@
 # Online media / 在线资料
 
-82 条索引各有独立 Markdown。58 条为网文记录（含节选或摘要），2 条以 PDF 逐页稿为主，21 条为编辑导读（含按录音核听的时间表），1 条仅有书目证据。部分导读和旧网文已配有可查原页的逐页稿。保留旧索引顺序，新条目列在末尾。网页、剪报、译本及节选可能来自同一篇。
+83 条索引各有独立 Markdown。59 条为网文记录（含节选、摘要和版本核验），2 条以 PDF 逐页稿为主，22 条为编辑导读（含按录音核听的时间表）。部分导读和旧网文已配有可查原页的逐页稿。保留旧索引顺序，新条目列在末尾。网页、剪报、译本及节选可能来自同一篇。
 
-从[实践时间线](../../skills/aaajiao/references/practice-timeline.md)按年份回查，从[采访与作品导读](../../skills/aaajiao/references/media-guide.md)按主题选读，或查[剪报与原页](print-index.md)。`Repo:` 后为仓库相对路径。网文中的外部图片链接可能失效。引用前请查原文。书目记录只能用于确认条目和检索线索。
+从[实践时间线](../../skills/aaajiao/references/practice-timeline.md)按年份回查，从[采访与作品导读](../../skills/aaajiao/references/media-guide.md)按主题选读，或查[剪报与原页](print-index.md)。`Repo:` 后为仓库相对路径。网文中的外部图片链接可能失效。引用前请查原文。提问提纲和节目导读不能代作受访者原话。
 
 ## aaajiao and the Management of Meaning, Sep 2010
 
@@ -133,6 +133,14 @@ https://news.artron.net/20150209/n713038.html
 Repo: `docs/media/notes/2015-02_hiart_real-and-virtual.md`
 
 http://www.hiart.cn/feature/detail/e92foBp.html
+
+## The Tell-Tale Heart · 洩密的心，2015 年 3–4 月
+
+[画廊展讯与展期核对](articles/2015-03_leoxu_tell-tale-heart.md) · [K11 Artoid 剪报与跨页图注](transcripts/2015_k11-artoid-basel.md) · [基金会展览档案](https://kaf-arts.com/en/article/the-tell-tale-heart)
+
+Repo: `docs/media/articles/2015-03_leoxu_tell-tale-heart.md`
+
+https://leoxuprojects.com/?p=3154
 
 ## 徐文恺：经络傍身 （新视线）2015 年 4 月，第 155 期（据原刊文件名）
 
@@ -330,13 +338,14 @@ Repo: `docs/media/articles/2017-05_jiemian_questions-of-human.md`
 
 http://www.jiemian.com/article/1356132.html
 
-## Aaajiao：我们这代人最大的特点就是怂, Jun 2016
+## WKLY · Aaajiao：我们这代人最大的特点就是怂，2017-06-11
 
-[网文记录](articles/2016-06_wechat_users-love-hft.md) · [同题异稿](transcripts/2017-06_wkly-generation.md) · [PDF](pdf/AAAJIAO_WKLY_Aaajiao-The-biggest-characteristic-of-our-generation-is-cowardice_2017_EN4.pdf) · 旧稿标为 2016 年，五问内容与 2017 年 WKLY 同题采访不同。出处待核，不作逐字引文。
+[宋敏采访 · 17 问](transcripts/2017-06_wkly-generation.md#page-3) · [PDF](pdf/AAAJIAO_WKLY_Aaajiao-The-biggest-characteristic-of-our-generation-is-cowardice_2017_EN4.pdf) · [问题定位与旧题录核验](articles/2016-06_wechat_users-love-hft.md)。只计这一次采访，旧五问已撤下。
 
 Repo: `docs/media/articles/2016-06_wechat_users-love-hft.md`
+Repo: `docs/media/transcripts/2017-06_wkly-generation.md`
 
-https://mp.weixin.qq.com/s/VbNxd9s-nZdiNcalA50rtA
+[Arthub 授权转载](https://arthubasia.org/zh/screening/aaajiao-i-hate-people-but-i-love-you)
 
 ## art asia pacific: HACK SPACE, Apr 2016
 
@@ -534,17 +543,13 @@ https://www.artforum.com.cn/interviews/12838
 
 https://telegra.ph/aaajiao%E8%B0%88%E7%8E%B0%E5%AE%9E%E7%9A%84%E6%A8%A1%E6%8B%9F%E4%B8%8E%E8%A7%86%E8%A7%89%E8%85%90%E8%B4%A5-06-10
 
-## aaajiao：漫步在莫比乌斯带的屏幕中 - unart, July 2020
+## UNArt 2020 第 1 期 · aaajiao：漫步在莫比乌斯带的屏幕中
 
-[书目与查证记录](notes/2020-07_unart_wander-in-the-screen-of-mobius.md) · 未取得正文。
+[中文导读与音访三问](notes/2020-07_unart_wander-in-the-screen-of-mobius.md) · [UNArt 英文刊文存档](https://web.archive.org/web/20220926025031/http://www.unart.org.cn/en/category/article-list/detail!awitsom)。项目始于 2020 年 7 月，英文页面标 2021-02-04，未取得音访答词。
 
 Repo: `docs/media/notes/2020-07_unart_wander-in-the-screen-of-mobius.md`
 
-https://mag.unart.org.cn/magazineManage/static/weapp/article.html?id=31
-
-https://mag.unart.org.cn/magazineManage/static/weapp/article.html?id=55
-
-- - -
+[第一期目录](https://web.archive.org/web/20230330075235/http://www.unart.org.cn/en/index/UNArt2020/agapefromviruses)
 
 ## Aaajiao on Clubhouse, Censorship, and Becoming a Player July 2021
 

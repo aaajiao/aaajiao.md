@@ -2,6 +2,19 @@
 
 All notable changes to the aaajiao skill are documented here.
 
+## 1.23.0 — 2026-12-21
+
+### Added
+
+- An emerging seed, filed as a dialogue deposit, extending canned culture / 罐头文化 with two further paths of canning beyond the 2026-10-02 question of how a borrowed historical form stays open to reality: aversion to AI smoothness recuperated, as imperfection, laborious making, and local craft are packaged as scarcity pricing or circulating exhibition style; and removed verification and production friction letting collage and regurgitation enter institutions as complete-looking "research art" and anti-consumption themes. The wording comes from the assistant's weekly recap of 2026-12-21 and is kept in Chinese with an English rendering. aaajiao confirmed on 2026-12-21 that the deposit draft should go in as a pull request. He did not confirm it as theory. The whole reading stays assistant-proposed, revisit by 2027-03-21. Nothing enters Core.
+- A source ledger separating his confirmation from the recap (no public link) and from the five public sources the recap names: 032c with Lara Violetta (2026-10-17), İKSV on the 19th Istanbul Biennial (2026-12-02), e-flux on *ArchipelaGO!GO!* (2026-12-18), Monopol on luxury Christmas advertising without AI (2026-12-18), and ArtReview, *The End of Research* (2026-12-19). The pages were not re-read; each row gives only the recap's reading.
+
+### Changed
+
+- The canned-culture concept card has a dated, assistant-proposed addition under Current response, one more next question, and links to the new records. Its 2026-10-02 response and maturity are unchanged; this is not a Concept Return.
+- Added a Growth Log entry, and a one-line dated pointer under the style-and-price question in the 2026-10-02 deposit. That deposit's content is unchanged. Indexed the new deposit and ledger. No project dossier. Core, vocabulary, Key Works, the Critical Lens, and the theoretical anchors are unchanged.
+- The site skill tab now counts 276 files in `docs/`.
+
 ## 1.22.2 — 2026-12-21
 
 ### Added

@@ -55,7 +55,7 @@ export function SkillTab() {
 // references/media-guide.md — topics and pages
 // references/practice-timeline.md — 2007–2026
 //
-// docs/ — the knowledge base (274 files)
+// docs/ — the knowledge base (276 files)
 //   interview/     13 files, including 6 time-coded films
 //   project/       The Eve of Parasitism dossier
 //   dialogues/     dated deposits + written outcomes

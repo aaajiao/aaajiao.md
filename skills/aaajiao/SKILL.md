@@ -12,7 +12,7 @@ description: >
   "Void-Seeker", "canned culture", "罐头文化", "Deep Simulator", "1bit".
 license: MIT
 metadata:
-  version: "1.22.2"
+  version: "1.23.0"
 ---
 
 # aaajiao
@@ -215,6 +215,7 @@ One line per dated entry. None of these is Core. Full entries, with what was con
 | 2026-11-16 | Euphoria and imposed trance | emerging | whole reading | 2027-02-28 | What separates them on a screen — an exit channel, or future time? |
 | 2026-11-24 | *Deep Simulator*: the room and the release | emerging | one sentence | 2027-02-24 | Is keeping the traces of making a method beyond this metagame? |
 | 2026-12-07 | Readymade worlds and built worlds | emerging | whole reading | 2027-03-07 | Does the instant opened in play travel back differently when the world is borrowed rather than built? |
+| 2026-12-21 | Canned culture: anti-AI craft and frictionless research | emerging | whole reading | 2027-03-21 | What friction in a work resists immediate conversion into appearance? |
 
 ### Unconfirmed Readings and Revisit Dates / 未确认的解读与回访期限
 

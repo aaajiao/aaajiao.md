@@ -13,11 +13,18 @@ const JSON_LD_MARKER = '<!--json-ld-->'
 const INTRO =
   'aaajiao (徐文恺, Xu Wenkai) is a media artist based between Berlin and Shanghai. Born 1984 in Xi’an; studied computer science at Wuhan University. His practice uses concepts from technology as filters to reveal patterns in society — algorithmic governance, platform politics, digital identity, trade infrastructure.'
 
+// Agents often read only the first 100,000 characters of a page, so the whole
+// text has to stay below that. Every work is in it with all its facts, but a
+// long description is cut to about this many characters.
+const EXCERPT_EN = 300
+const EXCERPT_ZH = 150
+
 // Readers of this version cannot open the four views, so it links to what
 // the views show.
 const LINKS: [href: string, text: string, note: string][] = [
-  ['/api/works', 'All works as JSON', 'add ?year=2024 or ?type=Installation to filter; /api/works/{slug} is a single work'],
-  ['/llms-full.txt', 'All works as Markdown', 'the full archive in one file'],
+  ['/docs.md', 'API documentation', 'how to read a single work, a year or everything, as JSON or Markdown'],
+  ['/api/works', 'All works as JSON', 'more than 300,000 characters; add ?year=2024 or ?type=Installation for a part of it'],
+  ['/llms-full.txt', 'All works as Markdown', 'the full archive in one file, about the same size'],
   ['/openapi.json', 'OpenAPI description', 'every endpoint of the API, with its parameters and responses'],
   ['/api', 'API index', 'endpoints and formats at a glance'],
   ['/llms.txt', 'llms.txt', 'site index: API, agent skill, interviews and documents'],
@@ -47,21 +54,19 @@ function field(label: string, html: string): string {
   return html ? `<p><strong>${label}</strong>: ${html}</p>` : ''
 }
 
-// Descriptions are plain text with blank lines between paragraphs.
-function description(label: string, text: string, lang: string): string {
-  if (!text.trim()) return ''
-  const [first, ...rest] = text.trim().split(/\n\s*\n/).map((p) => escapeHtml(p).replace(/\n/g, '<br>'))
-  return [
-    `<p lang="${lang}"><strong>${label}</strong>: ${first}</p>`,
-    ...rest.map((p) => `<p lang="${lang}">${p}</p>`),
-  ].join('\n')
+/** The start of a text, up to the last sentence or word that fits; `[…]` marks a cut. */
+function excerpt(text: string, max: number): string {
+  const chars = [...text.trim().replace(/\s+/g, ' ')]
+  if (chars.length <= max) return chars.join('')
+  const start = chars.slice(0, max).join('')
+  const sentence = /^.*(?:[.!?](?= )|[。！？])/.exec(start)?.[0] ?? ''
+  const kept = sentence.length >= max / 2 ? sentence : start.replace(/ [^ ]*$/, '')
+  return `${kept} […]`
 }
 
-// Images are links, not <img>: without JavaScript a browser ignores
-// loading="lazy" and would fetch every full-size original at once.
-function images(work: Work): string {
-  if (work.images.length === 0) return ''
-  return field('Images', link(work.images[0], `1 of ${work.images.length}`))
+function description(label: string, text: string, lang: string, max: number): string {
+  if (!text.trim()) return ''
+  return `<p lang="${lang}"><strong>${label}</strong>: ${escapeHtml(excerpt(text, max))}</p>`
 }
 
 function workHtml(work: Work): string {
@@ -76,12 +81,22 @@ function workHtml(work: Work): string {
     field('Size', escapeHtml(work.size)),
     field('Duration', escapeHtml(work.duration)),
     field('Credits', escapeHtml(work.credits)),
-    description('中文描述', work.description_cn, 'zh'),
-    description('Description', work.description_en, 'en'),
-    images(work),
+    description('中文描述', work.description_cn, 'zh', EXCERPT_ZH),
+    description('Description', work.description_en, 'en', EXCERPT_EN),
     work.video_link ? field('Video', link(work.video_link)) : '',
-    field('Page', link(work.url)),
-    field('Data', link(`/api/works/${slug}`)),
+    // Images are only counted. The record has their URLs, and an <img> would
+    // be fetched at full size: without JavaScript a browser ignores
+    // loading="lazy".
+    field(
+      'More',
+      [
+        link(`/api/works/${slug}`, 'full record'),
+        link(work.url, 'page'),
+        work.images.length > 0 ? `${work.images.length} ${work.images.length === 1 ? 'image' : 'images'}` : '',
+      ]
+        .filter(Boolean)
+        .join(' · '),
+    ),
     '</article>',
   ]
     .filter(Boolean)
@@ -96,7 +111,15 @@ function archiveHtml(works: Work[]): string {
   }
   const years = [...byYear.keys()].filter((year) => year > 0)
   const summary = works.length > 0 ? `<p>${works.length} works · ${years[years.length - 1]}–${years[0]}</p>` : ''
-  const contents = years.map((year) => `<a href="#${year}">${year}</a> (${byYear.get(year)!.length})`).join('\n')
+  // With the titles, a reader that gets only the start of the page still
+  // learns of every work
+  const contents = years
+    .map((year) => {
+      const ofYear = byYear.get(year)!
+      const titles = ofYear.map((work) => escapeHtml(work.title)).join('; ')
+      return `<p><a href="#${year}">${year}</a> (${link(`/api/works?year=${year}`, String(ofYear.length))}): ${titles}</p>`
+    })
+    .join('\n')
 
   return [
     '<div id="archive">',
@@ -107,7 +130,7 @@ function archiveHtml(works: Work[]): string {
     '<main>',
     `<p>${escapeHtml(INTRO)}</p>`,
     `<ul>\n${LINKS.map(([href, text, note]) => `<li>${link(href, text)}: ${escapeHtml(note)}</li>`).join('\n')}\n</ul>`,
-    '<p>This is the text of the archive. With JavaScript, the page shows it in four views: .md, curl, bin and skill.</p>',
+    '<p>This is the text of the archive. A description that ends in […] is cut; the full record of the work has all of it, and the image URLs. With JavaScript, the page shows the archive in four views: .md, curl, bin and skill.</p>',
     summary,
     contents && `<nav aria-label="Years">\n${contents}\n</nav>`,
     ...[...byYear].map(([year, ofYear]) =>
@@ -141,7 +164,7 @@ function jsonLd(works: Work[]): object {
           { '@type': 'Place', name: 'Shanghai' },
         ],
         url: `${ORIGIN}/`,
-        sameAs: ['https://eventstructure.com', 'https://github.com/aaajiao'],
+        sameAs: ['https://eventstructure.com', 'https://en.wikipedia.org/wiki/Aaajiao', 'https://github.com/aaajiao'],
       },
       {
         '@type': 'WebSite',

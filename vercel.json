@@ -10,7 +10,14 @@
     { "source": "/api/works/:slug/", "destination": "/api/works/[slug]" },
     { "source": "/llms-full.txt", "destination": "/api/llms-full" },
     { "source": "/.well-known/api-catalog", "destination": "/api/api-catalog" },
-    { "source": "/.well-known/agent-skills/index.json", "destination": "/api/agent-skills" }
+    { "source": "/.well-known/agent-skills/index.json", "destination": "/api/agent-skills" },
+    { "source": "/docs", "destination": "/docs.md" },
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "header", "key": "accept", "value": ".*text/markdown.*" }],
+      "destination": "/api/not-found"
+    },
+    { "source": "/api/(.*)", "destination": "/api/not-found" }
   ],
   "headers": [
     {
@@ -18,13 +25,13 @@
       "headers": [
         {
           "key": "Link",
-          "value": "</.well-known/api-catalog>; rel=\"api-catalog\"; type=\"application/linkset+json\", </.well-known/agent-skills/index.json>; rel=\"https://agentskills.io/rels/skills-index\"; type=\"application/json\", </openapi.json>; rel=\"service-desc\"; type=\"application/json\", </api>; rel=\"service-doc\"; type=\"application/json\", </llms.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"llms.txt site index\", </llms-full.txt>; rel=\"alternate\"; type=\"text/markdown\"; title=\"Full works archive\""
+          "value": "</.well-known/api-catalog>; rel=\"api-catalog\"; type=\"application/linkset+json\", </.well-known/agent-skills/index.json>; rel=\"https://agentskills.io/rels/skills-index\"; type=\"application/json\", </openapi.json>; rel=\"service-desc\"; type=\"application/json\", </docs.md>; rel=\"service-doc\"; type=\"text/markdown\", </api>; rel=\"service-doc\"; type=\"application/json\", </llms.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"llms.txt site index\", </llms-full.txt>; rel=\"alternate\"; type=\"text/markdown\"; title=\"Full works archive\""
         },
         { "key": "Vary", "value": "Accept" }
       ]
     },
     {
-      "source": "/openapi.json",
+      "source": "/(openapi.json|docs.md|docs)",
       "headers": [
         { "key": "Access-Control-Allow-Origin", "value": "*" },
         { "key": "Content-Signal", "value": "ai-input=yes, ai-train=yes, search=yes" }

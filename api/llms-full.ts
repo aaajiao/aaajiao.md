@@ -5,6 +5,13 @@ import { handleOptions } from '../shared/respond.js'
 
 const CONTENT_SIGNAL = 'ai-input=yes, ai-train=yes, search=yes'
 
+// Many agents get this file for `Accept: text/markdown` on the homepage and
+// read only its first 100,000 characters, about a third.
+const SIZE_NOTE = `
+> The full archive, more than 300,000 characters. If your copy is cut off, read one year (https://aaajiao.md/api/works?year=2019) or one work (https://aaajiao.md/api/works/guard-i) at a time; https://aaajiao.md/docs.md explains how.
+
+`
+
 export default async function handler(req: ApiRequest, res: ApiResponse) {
   if (handleOptions(req, res)) return
 
@@ -15,8 +22,7 @@ export default async function handler(req: ApiRequest, res: ApiResponse) {
 
   try {
     const works = await fetchWorks()
-    const md = buildFrontMatter(works.length) + jsonToMarkdown(works)
-    res.send(md)
+    res.send(buildFrontMatter(works.length) + SIZE_NOTE + jsonToMarkdown(works))
   } catch {
     res.status(500).send('# Error\n\nFailed to fetch works.\n')
   }

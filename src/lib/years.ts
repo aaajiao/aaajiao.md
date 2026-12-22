@@ -1,8 +1,8 @@
 import { slugFromUrl } from '../../shared/slug'
-import { endYear } from '../../shared/years'
+import { endYear, newestFirst } from '../../shared/years'
 import type { Work } from '../../shared/types'
 
-export { endYear }
+export { endYear, newestFirst }
 
 export interface YearIndex {
   /** End years that have works, in the order the works are listed */

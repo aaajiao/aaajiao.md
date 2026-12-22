@@ -1,0 +1,208 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "aaajiao works archive API",
+    "version": "1.0.0",
+    "summary": "The works of contemporary artist aaajiao (徐文恺, Xu Wenkai) as JSON, Markdown or raw bytes.",
+    "description": "Read-only and public: no key, no sign-in. The works endpoints choose the format from the `Accept` header: `application/json` (default), `text/markdown`, or `application/octet-stream`. Every response declares how its content may be used in the `Content-Signal` header: `ai-input=yes, ai-train=yes, search=yes`. Responses are cached for five minutes."
+  },
+  "servers": [{ "url": "https://aaajiao.md" }],
+  "security": [],
+  "externalDocs": {
+    "description": "Site index for AI agents",
+    "url": "https://aaajiao.md/llms.txt"
+  },
+  "tags": [
+    { "name": "works", "description": "The archive" },
+    { "name": "discovery", "description": "What the site offers" }
+  ],
+  "paths": {
+    "/api/works": {
+      "get": {
+        "operationId": "listWorks",
+        "tags": ["works"],
+        "summary": "List the works",
+        "description": "All works, or those that match both filters. A filter that matches nothing returns an empty list.",
+        "parameters": [
+          {
+            "name": "year",
+            "in": "query",
+            "description": "Works finished in this year. The end of a range counts and the start does not: a work of `2017-2019` is in 2019 only.",
+            "schema": { "type": "integer" },
+            "example": 2019
+          },
+          {
+            "name": "type",
+            "in": "query",
+            "description": "Works of this type. The whole value has to match; case does not matter.",
+            "schema": { "type": "string" },
+            "example": "Installation"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The works, in the format the `Accept` header asks for",
+            "headers": {
+              "x-markdown-tokens": { "$ref": "#/components/headers/MarkdownTokens" },
+              "x-content-bytes": { "$ref": "#/components/headers/ContentBytes" }
+            },
+            "content": {
+              "application/json": {
+                "schema": { "type": "array", "items": { "$ref": "#/components/schemas/Work" } }
+              },
+              "text/markdown": {
+                "schema": { "type": "string", "description": "YAML front matter, then one section per work" }
+              },
+              "application/octet-stream": {
+                "schema": { "description": "The JSON representation as raw UTF-8 bytes" }
+              }
+            }
+          },
+          "500": { "$ref": "#/components/responses/ServerError" }
+        }
+      }
+    },
+    "/api/works/{slug}": {
+      "get": {
+        "operationId": "getWork",
+        "tags": ["works"],
+        "summary": "Get one work",
+        "parameters": [
+          {
+            "name": "slug",
+            "in": "path",
+            "required": true,
+            "description": "The last segment of the work's `url`. Case does not matter: `https://eventstructure.com/Guard-I` is `guard-i`.",
+            "schema": { "type": "string" },
+            "example": "guard-i"
+          }
+        ],
+        "responses": {
+          "200": {
+            "description": "The work, in the format the `Accept` header asks for",
+            "headers": {
+              "x-markdown-tokens": { "$ref": "#/components/headers/MarkdownTokens" },
+              "x-content-bytes": { "$ref": "#/components/headers/ContentBytes" }
+            },
+            "content": {
+              "application/json": { "schema": { "$ref": "#/components/schemas/Work" } },
+              "text/markdown": {
+                "schema": { "type": "string", "description": "YAML front matter, then the work" }
+              },
+              "application/octet-stream": {
+                "schema": { "description": "The JSON representation as raw UTF-8 bytes" }
+              }
+            }
+          },
+          "404": {
+            "description": "No work has this slug",
+            "content": {
+              "application/json": {
+                "schema": { "$ref": "#/components/schemas/Error" },
+                "example": { "error": "Work \"nope\" not found" }
+              }
+            }
+          },
+          "500": { "$ref": "#/components/responses/ServerError" }
+        }
+      }
+    },
+    "/llms-full.txt": {
+      "get": {
+        "operationId": "getArchiveMarkdown",
+        "tags": ["works"],
+        "summary": "Get the whole archive as one Markdown file",
+        "responses": {
+          "200": {
+            "description": "Every work, with YAML front matter",
+            "content": { "text/markdown": { "schema": { "type": "string" } } }
+          },
+          "500": {
+            "description": "The works could not be read",
+            "content": { "text/markdown": { "schema": { "type": "string" } } }
+          }
+        }
+      }
+    },
+    "/api": {
+      "get": {
+        "operationId": "getApiIndex",
+        "tags": ["discovery"],
+        "summary": "Get the API index",
+        "description": "Endpoints, filters, formats and discovery files, as a short JSON document.",
+        "responses": {
+          "200": {
+            "description": "The index",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "object",
+                  "required": ["name", "endpoints"],
+                  "properties": {
+                    "name": { "type": "string" },
+                    "endpoints": { "type": "object", "additionalProperties": { "type": "string" } }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "components": {
+    "headers": {
+      "MarkdownTokens": {
+        "description": "Markdown responses only: the number of whitespace-separated words, a rough guide to the size",
+        "schema": { "type": "integer" }
+      },
+      "ContentBytes": {
+        "description": "Byte responses only: the length of the body",
+        "schema": { "type": "integer" }
+      }
+    },
+    "responses": {
+      "ServerError": {
+        "description": "The works could not be read",
+        "content": {
+          "application/json": {
+            "schema": { "$ref": "#/components/schemas/Error" },
+            "example": { "error": "Internal server error" }
+          }
+        }
+      }
+    },
+    "schemas": {
+      "Error": {
+        "type": "object",
+        "required": ["error"],
+        "properties": { "error": { "type": "string" } }
+      },
+      "Work": {
+        "type": "object",
+        "description": "One work. Every field is present; one without a value is an empty string or an empty list.",
+        "required": [
+          "url", "title", "title_cn", "year", "type", "materials", "size", "duration", "credits",
+          "description_en", "description_cn", "images", "high_res_images", "video_link", "source"
+        ],
+        "properties": {
+          "url": { "type": "string", "format": "uri", "description": "The work's page on eventstructure.com. Its last segment is the slug." },
+          "title": { "type": "string" },
+          "title_cn": { "type": "string", "description": "Chinese title. It repeats `title` when the work has no separate one." },
+          "year": { "type": "string", "description": "A year, or a range such as `2018-2021`", "examples": ["2024", "2018-2021"] },
+          "type": { "type": "string", "examples": ["Installation", "Video", "Website"] },
+          "materials": { "type": "string" },
+          "size": { "type": "string" },
+          "duration": { "type": "string" },
+          "credits": { "type": "string" },
+          "description_en": { "type": "string", "description": "Plain text" },
+          "description_cn": { "type": "string", "description": "Plain text" },
+          "images": { "type": "array", "items": { "type": "string" }, "description": "Image URLs. A few contain spaces, which have to be percent-encoded." },
+          "high_res_images": { "type": "array", "items": { "type": "string" }, "description": "The same list as `images`, kept for compatibility." },
+          "video_link": { "type": "string", "description": "URL of a video of the work" },
+          "source": { "type": "string", "description": "How the record was collected. Internal to the scraper." }
+        }
+      }
+    }
+  }
+}

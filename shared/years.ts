@@ -7,3 +7,8 @@
 export function endYear(year: string): number {
   return parseInt(year.split('-').pop()!) || 0
 }
+
+/** The order of the archive: by the year a work was finished, newest first. */
+export function newestFirst<T extends { year: string }>(works: T[]): T[] {
+  return [...works].sort((a, b) => endYear(b.year) - endYear(a.year))
+}

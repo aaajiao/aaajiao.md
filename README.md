@@ -123,6 +123,12 @@ curl https://aaajiao.md/.well-known/api-catalog
 # Agent Skills Discovery v0.2.0 index
 curl https://aaajiao.md/.well-known/agent-skills/index.json
 
+# OpenAPI description of the API
+curl https://aaajiao.md/openapi.json
+
+# Homepage HTML: every work as text, readable without JavaScript, plus schema.org JSON-LD
+curl https://aaajiao.md/
+
 # Homepage Markdown content negotiation
 curl -H "Accept: text/markdown" https://aaajiao.md/
 ```

@@ -31,7 +31,20 @@
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource/dm-mono/files/dm-mono-latin-500-normal.woff2" />
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource/dm-mono/files/dm-mono-latin-400-normal.woff2" />
     <link rel="preload" as="font" type="font/woff2" crossorigin href="/node_modules/@fontsource/ibm-plex-sans/files/ibm-plex-sans-latin-400-normal.woff2" />
+    <link rel="service-desc" type="application/json" href="/openapi.json" title="OpenAPI description" />
+    <link rel="alternate" type="text/markdown" href="/llms-full.txt" title="Full works archive" />
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="llms.txt site index" />
+    <!-- The body holds the archive as text for readers without JavaScript. With it, that text
+         stays hidden until the app takes its place, unless the app's script fails to load. -->
+    <style>[data-js] #archive { display: none; }</style>
     <script>
+      (function() {
+        var root = document.documentElement;
+        root.setAttribute('data-js', '');
+        window.addEventListener('error', function(e) {
+          if (e.target && e.target.tagName === 'SCRIPT') root.removeAttribute('data-js');
+        }, true);
+      })();
       (function() {
         var t = localStorage.getItem('aaajiao-theme');
         if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
@@ -40,7 +53,9 @@
     </script>
   </head>
   <body>
-    <div id="root"></div>
+    <!-- api/home.ts fills the two markers with every work: as text, and as schema.org data -->
+    <div id="root"><!--archive--></div>
+    <!--json-ld-->
     <script type="module" src="/src/main.tsx"></script>
   </body>
 </html>

@@ -68,6 +68,8 @@ Installed copies include the interview guide and growth log. The guide links to 
 
 ## API
 
+Documentation with examples, errors, limits and the version policy: [aaajiao.md/docs.md](https://aaajiao.md/docs.md).
+
 ```bash
 # Index / navigation
 curl https://aaajiao.md/api
@@ -126,7 +128,7 @@ curl https://aaajiao.md/.well-known/agent-skills/index.json
 # OpenAPI description of the API
 curl https://aaajiao.md/openapi.json
 
-# Homepage HTML: every work as text, readable without JavaScript, plus schema.org JSON-LD
+# Homepage HTML: every work as text (long descriptions cut), readable without JavaScript, plus schema.org JSON-LD
 curl https://aaajiao.md/
 
 # Homepage Markdown content negotiation

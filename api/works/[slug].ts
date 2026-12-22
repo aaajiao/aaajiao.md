@@ -1,6 +1,6 @@
 import type { ApiRequest, ApiResponse } from '../../shared/http.js'
 import { fetchWorks } from '../../shared/fetchWorks.js'
-import { sendNegotiated, handleOptions } from '../../shared/respond.js'
+import { sendNegotiated, sendNotFound, handleOptions } from '../../shared/respond.js'
 import { slugFromUrl } from '../../shared/slug.js'
 
 export default async function handler(req: ApiRequest, res: ApiResponse) {
@@ -20,7 +20,7 @@ export default async function handler(req: ApiRequest, res: ApiResponse) {
     const work = works.find((w) => slugFromUrl(w.url) === target)
 
     if (!work) {
-      res.status(404).json({ error: `Work "${slug}" not found` })
+      sendNotFound({ res, acceptHeader: req.headers.accept, message: 'No work has this slug.' })
       return
     }
 

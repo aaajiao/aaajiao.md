@@ -2,15 +2,15 @@
   "openapi": "3.1.0",
   "info": {
     "title": "aaajiao works archive API",
-    "version": "1.0.0",
+    "version": "1.1.0",
     "summary": "The works of contemporary artist aaajiao (徐文恺, Xu Wenkai) as JSON, Markdown or raw bytes.",
-    "description": "Read-only and public: no key, no sign-in. The works endpoints choose the format from the `Accept` header: `application/json` (default), `text/markdown`, or `application/octet-stream`. Every response declares how its content may be used in the `Content-Signal` header: `ai-input=yes, ai-train=yes, search=yes`. Responses are cached for five minutes."
+    "description": "Read-only and public: no key, no sign-in. The works endpoints choose the format from the `Accept` header: `application/json` (default), `text/markdown`, or `application/octet-stream`. Every response declares how its content may be used in the `Content-Signal` header: `ai-input=yes, ai-train=yes, search=yes`. Responses are cached for five minutes, and there is no limit on the number of requests.\n\nVersions: the addresses carry no version. Fields, parameters and endpoints can be added at any time; those that exist keep their name and meaning. If a change has to break clients, the new form gets a new address, and the old one keeps answering for a time with the `Deprecation` and `Sunset` headers."
   },
   "servers": [{ "url": "https://aaajiao.md" }],
   "security": [],
   "externalDocs": {
-    "description": "Site index for AI agents",
-    "url": "https://aaajiao.md/llms.txt"
+    "description": "API documentation with examples, limits and the version policy",
+    "url": "https://aaajiao.md/docs.md"
   },
   "tags": [
     { "name": "works", "description": "The archive" },
@@ -67,6 +67,7 @@
         "operationId": "getWork",
         "tags": ["works"],
         "summary": "Get one work",
+        "description": "The full record of a work, by its slug.",
         "parameters": [
           {
             "name": "slug",
@@ -99,7 +100,10 @@
             "content": {
               "application/json": {
                 "schema": { "$ref": "#/components/schemas/Error" },
-                "example": { "error": "Work \"nope\" not found" }
+                "example": { "error": "No work has this slug.", "documentation": "https://aaajiao.md/docs.md" }
+              },
+              "text/markdown": {
+                "schema": { "type": "string", "description": "The error, and links to go on from" }
               }
             }
           },
@@ -112,6 +116,7 @@
         "operationId": "getArchiveMarkdown",
         "tags": ["works"],
         "summary": "Get the whole archive as one Markdown file",
+        "description": "More than 300,000 characters. For a part of it, use `listWorks` with a `year`, or `getWork`.",
         "responses": {
           "200": {
             "description": "Every work, with YAML front matter",
@@ -137,10 +142,22 @@
               "application/json": {
                 "schema": {
                   "type": "object",
-                  "required": ["name", "endpoints"],
+                  "required": ["name", "source", "endpoints", "filters", "documentation", "openapi"],
                   "properties": {
                     "name": { "type": "string" },
-                    "endpoints": { "type": "object", "additionalProperties": { "type": "string" } }
+                    "source": { "type": "string", "format": "uri", "description": "The repository the data comes from" },
+                    "endpoints": {
+                      "type": "object",
+                      "description": "Name of an endpoint to its path",
+                      "additionalProperties": { "type": "string" }
+                    },
+                    "filters": {
+                      "type": "object",
+                      "description": "Name of a query parameter to what it does",
+                      "additionalProperties": { "type": "string" }
+                    },
+                    "documentation": { "type": "string", "description": "Path of the API documentation" },
+                    "openapi": { "type": "string", "description": "Path of this description" }
                   }
                 }
               }
@@ -176,7 +193,10 @@
       "Error": {
         "type": "object",
         "required": ["error"],
-        "properties": { "error": { "type": "string" } }
+        "properties": {
+          "error": { "type": "string", "description": "What went wrong, in one sentence" },
+          "documentation": { "type": "string", "format": "uri", "description": "On a 404: where the API is described" }
+        }
       },
       "Work": {
         "type": "object",

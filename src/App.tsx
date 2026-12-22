@@ -1,7 +1,7 @@
 import { lazy, Suspense, useEffect, useLayoutEffect, useMemo, useState } from 'react'
 import type { Work } from './lib/jsonToMarkdown'
 import { jsonToMarkdown } from './lib/jsonToMarkdown'
-import { buildYearIndex, endYear } from './lib/years'
+import { buildYearIndex, endYear, newestFirst } from './lib/years'
 import { MdTab } from './components/MdTab'
 import { SiteHeader } from './components/SiteHeader'
 import { useCurrentYear } from './hooks/useCurrentYear'
@@ -52,8 +52,7 @@ export default function App() {
         return res.json()
       })
       .then((data: Work[]) => {
-        data.sort((a, b) => endYear(b.year) - endYear(a.year))
-        setWorks(data)
+        setWorks(newestFirst(data))
         setLoading(false)
       })
       .catch((err) => {

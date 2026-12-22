@@ -19,7 +19,7 @@ export default function handler(req: ApiRequest, res: ApiResponse) {
           { href: `${ORIGIN}/api`, type: 'application/json' },
           { href: `${ORIGIN}/llms.txt`, type: 'text/plain' },
         ],
-        'service-desc': [{ href: `${ORIGIN}/api`, type: 'application/json' }],
+        'service-desc': [{ href: `${ORIGIN}/openapi.json`, type: 'application/json' }],
         author: [{ href: `${ORIGIN}/`, type: 'text/html' }],
       },
       {

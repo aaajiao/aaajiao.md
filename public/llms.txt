@@ -7,6 +7,7 @@ This site is the canonical works archive plus a portable agent skill. The same U
 ## API
 
 - [API index](https://aaajiao.md/api): JSON map of all endpoints and content-negotiation formats
+- [OpenAPI description](https://aaajiao.md/openapi.json): every endpoint with its parameters, formats and errors
 - [All works (JSON)](https://aaajiao.md/api/works): default `Accept: application/json`
 - [All works (Markdown)](https://aaajiao.md/api/works): use `Accept: text/markdown`
 - [Single work](https://aaajiao.md/api/works/guard-i): pattern is `/api/works/{slug}` where slug is the last segment of the work URL, lowercased
@@ -34,7 +35,8 @@ This site is the canonical works archive plus a portable agent skill. The same U
 
 - [API catalog](https://aaajiao.md/.well-known/api-catalog): RFC 9727 / 9264 linkset of all API endpoints (`application/linkset+json`)
 - [Agent Skills index](https://aaajiao.md/.well-known/agent-skills/index.json): Agent Skills Discovery v0.2.0 index, sha256-pinned to the canonical SKILL.md
-- Homepage `Link` headers (`/`): RFC 8288 entries pointing to the above plus `/api`, `/llms.txt`, `/llms-full.txt`
+- [Homepage HTML](https://aaajiao.md/): every work as text without running JavaScript, plus schema.org JSON-LD for the artist and the works
+- Homepage `Link` headers (`/`): RFC 8288 entries pointing to the above plus `/openapi.json`, `/api`, `/llms.txt`, `/llms-full.txt`
 - Homepage Markdown: `curl -H "Accept: text/markdown" https://aaajiao.md/` returns the full Markdown archive
 
 ## Optional

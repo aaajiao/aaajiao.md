@@ -285,3 +285,52 @@ body {
 [data-theme="dark"] .md-meta-val     { color: #34D399; }
 [data-theme="dark"] .md-link-text    { color: #4D7FFF; }
 [data-theme="dark"] .md-link-url     { color: #34D399; }
+
+/* ===== The archive as text ===== */
+
+/* The homepage as the server sends it (shared/home.ts), before the app takes
+   its place. Seen only without JavaScript; it follows the .md view. */
+#archive {
+  max-width: 56rem;
+  margin: 0 auto;
+  padding: 3rem 1.5rem;
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+}
+
+#archive h1,
+#archive h2,
+#archive h3 {
+  font-family: var(--font-display);
+  font-weight: 500;
+  line-height: 1.2;
+  color: var(--text-primary);
+}
+
+#archive h1 { font-size: 2.5rem; }
+#archive h2 { font-size: 1.75rem; margin-top: 5rem; }
+
+#archive h3 {
+  font-size: 1.1rem;
+  margin: 2.5rem 0 0.75rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 1px solid var(--border);
+}
+
+#archive header {
+  margin-bottom: 2rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid var(--border);
+}
+
+#archive p,
+#archive li { max-width: 35rem; margin-bottom: 0.35rem; }
+#archive ul,
+#archive nav { margin: 1.25rem 0; }
+#archive strong { font-weight: 400; color: var(--text-tertiary); }
+
+#archive a {
+  color: var(--accent);
+  overflow-wrap: anywhere;
+}

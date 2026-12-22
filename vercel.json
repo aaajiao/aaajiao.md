@@ -1,5 +1,8 @@
 {
   "framework": "vite",
+  "functions": {
+    "api/home.ts": { "includeFiles": "dist/index.html" }
+  },
   "rewrites": [
     { "source": "/api", "destination": "/api/index" },
     { "source": "/api/works", "destination": "/api/works/index" },
@@ -15,9 +18,16 @@
       "headers": [
         {
           "key": "Link",
-          "value": "</.well-known/api-catalog>; rel=\"api-catalog\"; type=\"application/linkset+json\", </.well-known/agent-skills/index.json>; rel=\"https://agentskills.io/rels/skills-index\"; type=\"application/json\", </api>; rel=\"service-doc\"; type=\"application/json\", </llms.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"llms.txt site index\", </llms-full.txt>; rel=\"alternate\"; type=\"text/markdown\"; title=\"Full works archive\""
+          "value": "</.well-known/api-catalog>; rel=\"api-catalog\"; type=\"application/linkset+json\", </.well-known/agent-skills/index.json>; rel=\"https://agentskills.io/rels/skills-index\"; type=\"application/json\", </openapi.json>; rel=\"service-desc\"; type=\"application/json\", </api>; rel=\"service-doc\"; type=\"application/json\", </llms.txt>; rel=\"alternate\"; type=\"text/plain\"; title=\"llms.txt site index\", </llms-full.txt>; rel=\"alternate\"; type=\"text/markdown\"; title=\"Full works archive\""
         },
         { "key": "Vary", "value": "Accept" }
+      ]
+    },
+    {
+      "source": "/openapi.json",
+      "headers": [
+        { "key": "Access-Control-Allow-Origin", "value": "*" },
+        { "key": "Content-Signal", "value": "ai-input=yes, ai-train=yes, search=yes" }
       ]
     }
   ]

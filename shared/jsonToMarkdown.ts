@@ -17,7 +17,7 @@ function escapeInline(text: string): string {
 
 // A Markdown link destination ends at the first space or unbalanced
 // parenthesis, so "…/a copy1_o.jpg" would otherwise show up as literal text.
-function escapeUrl(url: string): string {
+export function escapeUrl(url: string): string {
   return url.replace(/[\s()]/g, (ch) =>
     ch === '(' ? '%28' : ch === ')' ? '%29' : encodeURIComponent(ch),
   )

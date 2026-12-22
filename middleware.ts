@@ -11,9 +11,12 @@ export const config = {
 export default function middleware(request: Request) {
   const accept = request.headers.get('accept') || ''
 
-  if (!prefersMarkdown(accept)) {
-    return next()
+  if (prefersMarkdown(accept)) {
+    return rewrite(new URL('/llms-full.txt', request.url))
   }
 
-  return rewrite(new URL('/llms-full.txt', request.url))
+  // `vercel dev` has no built index.html to fill; Vite serves its own
+  if (process.env.VERCEL_ENV === 'development') return next()
+
+  return rewrite(new URL('/api/home', request.url))
 }

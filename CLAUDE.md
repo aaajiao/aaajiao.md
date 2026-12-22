@@ -14,6 +14,8 @@ One URL, four views of the same data:
 - **`skill` tab** — agent skill install/quick-start cards (`npx skills add`, direct SKILL.md read, knowledge base overview)
 - **AI agents** hit `/api/*` endpoints and get raw JSON
 
+The homepage's HTML holds the whole archive as text, so an agent that does not run JavaScript reads the same works (`api/home.ts`). The requirements this follows are at [agentready.org](https://www.agentready.org).
+
 The view is kept in the URL fragment, so the site is still one URL: `#curl`, `#bin` and `#skill` open that view, `#2019` opens the `.md` view at the heading of 2019, `#guard-i` at that work (the slug `/api/works/guard-i` takes), and no fragment is the `.md` view from the top.
 
 The API supports HTTP content negotiation — the same URL returns JSON, Markdown, or raw bytes depending on the `Accept` header. A `Content-Signal` header declares data usage rights (`ai-input=yes, ai-train=yes, search=yes`).
@@ -128,6 +130,7 @@ Styling: Tailwind CSS v4 via `@tailwindcss/vite` plugin. Streamdown requires `@s
 
 Vercel Node.js functions (not part of the Vite build; `tsconfig.json` only covers `src/`).
 
+- `api/home.ts` — `GET /` (via `middleware.ts`) → the built `dist/index.html` with every work in it: as text inside `#root`, and as schema.org JSON-LD at the end of the body (`shared/home.ts`). Always current, like the API, because it is rendered from `fetchWorks()` and not at build time. If the works cannot be read it sends the page with the introduction and links only, uncached; if the template is missing from its bundle it redirects to the static `/index.html`
 - `api/index.ts` — `GET /api` → API index/navigation JSON with `content_negotiation` and `llms_txt` fields describing supported formats and AI-discovery endpoints
 - `api/works/index.ts` — `GET /api/works` → all works, supports `?year=` (by end year: a work of `2017-2019` is in 2019 only, as on the site) and `?type=` query filters. Uses `sendNegotiated()` for content negotiation
 - `api/works/[slug].ts` — `GET /api/works/:slug` → single work lookup by URL slug. Uses `sendNegotiated()` for content negotiation
@@ -135,9 +138,10 @@ Vercel Node.js functions (not part of the Vite build; `tsconfig.json` only cover
 - `api/api-catalog.ts` — `GET /.well-known/api-catalog` (via vercel.json rewrite) → linkset (RFC 9264) describing all API endpoints, their service-doc, and alternate representations. Returns `application/linkset+json` per RFC 9727
 - `api/agent-skills.ts` — `GET /.well-known/agent-skills/index.json` (via vercel.json rewrite) → Agent Skills Discovery v0.2.0 index. Fetches `skills/aaajiao/SKILL.md` from GitHub raw, computes the `digest` (`sha256:{hex}`) and parses `name`/`description`/`metadata.version` from its frontmatter (5-min cache, no hardcoded copy), returns `{$schema, skills: [{name, type: "skill-md", description, version, url, digest}]}`. `$schema` must be the exact URI `https://schemas.agentskills.io/discovery/0.2.0/schema.json` and `type` must be `"skill-md"` or `"archive"` — clients reject/skip unrecognized values; `version` is an extension field (clients ignore unknown fields)
 
-All 6 handlers set `Access-Control-Allow-Origin: *` and `Content-Signal: ai-input=yes, ai-train=yes, search=yes`, and call `handleOptions(req, res)` first to short-circuit CORS preflight (`OPTIONS` → 204 + `Access-Control-Allow-Methods: GET, HEAD, OPTIONS` + `Access-Control-Allow-Headers: Accept, Content-Type`) before any other handler logic runs. `Cache-Control` and `Vary` differ per endpoint:
+All 7 handlers set `Access-Control-Allow-Origin: *` and `Content-Signal: ai-input=yes, ai-train=yes, search=yes`, and call `handleOptions(req, res)` first to short-circuit CORS preflight (`OPTIONS` → 204 + `Access-Control-Allow-Methods: GET, HEAD, OPTIONS` + `Access-Control-Allow-Headers: Accept, Content-Type`) before any other handler logic runs. `Cache-Control` and `Vary` differ per endpoint:
 - `api/works/index.ts`, `api/works/[slug].ts` (via `sendNegotiated`): `Cache-Control: s-maxage=300, stale-while-revalidate=600`, `Vary: Accept`, `Content-Type` per negotiated format
-- `api/index.ts`: same `Cache-Control` as above, no `Vary` (it doesn't negotiate), `Content-Type: application/json`
+- `api/home.ts`: `Cache-Control: s-maxage=300, stale-while-revalidate=86400`, `Vary: Accept`, `Content-Type: text/html; charset=utf-8`
+- `api/index.ts`: same `Cache-Control` as `/api/works`, no `Vary` (it doesn't negotiate), `Content-Type: application/json`
 - `api/llms-full.ts`: same `Cache-Control`, no `Vary` (always Markdown), `Content-Type: text/markdown; charset=utf-8`
 - `api/api-catalog.ts`: `Cache-Control: s-maxage=86400, stale-while-revalidate=604800` (intentionally longer — the catalog changes rarely), no `Vary`, `Content-Type: application/linkset+json`
 - `api/agent-skills.ts`: `Cache-Control: s-maxage=300, stale-while-revalidate=86400`, no `Vary`, `Content-Type: application/json`
@@ -153,7 +157,8 @@ Slug derivation: last segment of the eventstructure.com URL, lowercased (e.g. `h
 
 - `shared/types.ts` — `Work` interface (canonical type) and `GITHUB_RAW_URL` constant, used by both frontend and API
 - `shared/slug.ts` — `slugFromUrl(url)`, the work slug used by `/api/works/:slug` and the `#slug` fragment
-- `shared/years.ts` — `endYear(year)`: the year a work was finished. The site sorts and groups by it and `?year=` filters by it, so a year's chapter and its query hold the same works
+- `shared/years.ts` — `endYear(year)`: the year a work was finished. The site sorts and groups by it and `?year=` filters by it, so a year's chapter and its query hold the same works. `newestFirst(works)` is the archive's order, used by the site and by the homepage's text
+- `shared/home.ts` — `renderHome(template, works)`: fills the `<!--archive-->` and `<!--json-ld-->` markers of `index.html`. The text version has the introduction from `public/llms.txt`, links to the API and discovery files, a year index, and every field of every work under an `id` equal to its slug, so `#2019` and `#guard-i` also work without JavaScript. The JSON-LD has the artist (`Person`), the site, and an `ItemList` of `VisualArtwork`
 - `shared/http.ts` — `ApiRequest` / `ApiResponse`: the request and response types of the `api/` handlers (Node's `IncomingMessage` / `ServerResponse` plus the `query`, `status`, `json`, and `send` members Vercel adds). Declared locally so the project does not install `@vercel/node` for types — see Gotchas
 - `shared/fetchWorks.ts` — cached data fetcher used by all API handlers. In-memory cache with 60s TTL; uses ETag (`If-None-Match`) for conditional requests so GitHub returns 304 when data hasn't changed. Falls back to stale cache if GitHub is unreachable. Concurrent callers hitting a stale/empty cache share a single in-flight promise instead of issuing duplicate GitHub fetches
 - `shared/negotiate.ts` — `Accept` header parser: `negotiateFormat(header) → 'json' | 'markdown' | 'binary'`, matching exact types, partial wildcards (`text/*` → markdown, `application/*` → json), and `*/*` (→ json); sorted by quality then RFC 9110 specificity (exact > partial wildcard > `*/*`). Also exports `prefersMarkdown(header)` — true only when `text/markdown`'s effective quality is >0 and strictly greater than `text/html`'s; used by `middleware.ts`
@@ -164,17 +169,17 @@ Slug derivation: last segment of the eventstructure.com URL, lowercased (e.g. `h
   - `jsonToMarkdown(works)` — full markdown (header + all works), used for download
   - `buildFrontMatter(worksCount)` — YAML front-matter block
   - `workToMarkdownWithFrontMatter(work)` — single work markdown with YAML front-matter
-- `shared/respond.ts` — `sendNegotiated({ res, acceptHeader, data })`: dispatches response based on negotiated format. Sets `Content-Signal`, `Vary: Accept`, CORS, and Cache-Control headers on all responses. Also exports `handleOptions(req, res)` — short-circuits CORS preflight; called first in all six `api/` handlers
+- `shared/respond.ts` — `sendNegotiated({ res, acceptHeader, data })`: dispatches response based on negotiated format. Sets `Content-Signal`, `Vary: Accept`, CORS, and Cache-Control headers on all responses. Also exports `handleOptions(req, res)` — short-circuits CORS preflight; called first in all seven `api/` handlers
 
 ### Vercel Config
 
-`vercel.json` maps routes: `/api` → `api/index`, `/api/works` → `api/works/index`, `/api/works/:slug` → `api/works/[slug]` (plus a trailing-slash variant `/api/works/:slug/`), `/llms-full.txt` → `api/llms-full`, `/.well-known/api-catalog` → `api/api-catalog`, `/.well-known/agent-skills/index.json` → `api/agent-skills`. Framework is set to `vite`.
+`vercel.json` maps routes: `/api` → `api/index`, `/api/works` → `api/works/index`, `/api/works/:slug` → `api/works/[slug]` (plus a trailing-slash variant `/api/works/:slug/`), `/llms-full.txt` → `api/llms-full`, `/.well-known/api-catalog` → `api/api-catalog`, `/.well-known/agent-skills/index.json` → `api/agent-skills`. Framework is set to `vite`. `functions` adds `dist/index.html` to the bundle of `api/home.ts`; Vercel builds the frontend before the functions, so the file is there. `/openapi.json` is static and gets its CORS and `Content-Signal` headers here.
 
-A `headers` block on `/` adds an RFC 8288 `Link` response header pointing to `/.well-known/api-catalog`, `/.well-known/agent-skills/index.json`, `/api`, `/llms.txt`, and `/llms-full.txt`, plus `Vary: Accept`. This is what agent-readiness scanners look for as the entry point.
+A `headers` block on `/` adds an RFC 8288 `Link` response header pointing to `/.well-known/api-catalog`, `/.well-known/agent-skills/index.json`, `/openapi.json`, `/api`, `/llms.txt`, and `/llms-full.txt`, plus `Vary: Accept`. This is what agent-readiness scanners look for as the entry point.
 
 ### Routing Middleware (`middleware.ts`)
 
-Vercel rewrites with `has` (header conditions) **don't fire when a static file matches `/`** — the SPA's `index.html` is served before the conditional rewrite is evaluated. To negotiate Markdown on the homepage, `middleware.ts` runs before static serving, calling `prefersMarkdown()` (`shared/negotiate.ts`) — quality-aware, so it rewrites `/` to `/llms-full.txt` only when `text/markdown`'s effective quality is >0 and strictly greater than `text/html`'s. Browsers (which send `Accept: text/html,...`) fall through to `next()` and get the SPA.
+Vercel rewrites with `has` (header conditions) **don't fire when a static file matches `/`** — the SPA's `index.html` is served before the conditional rewrite is evaluated. To negotiate Markdown on the homepage, `middleware.ts` runs before static serving, calling `prefersMarkdown()` (`shared/negotiate.ts`) — quality-aware, so it rewrites `/` to `/llms-full.txt` only when `text/markdown`'s effective quality is >0 and strictly greater than `text/html`'s. Every other request for `/`, browsers included, is rewritten to `/api/home`. Under `vercel dev` it calls `next()` instead, because Vite serves its own `index.html` there.
 
 The middleware runs on the Node.js runtime (`config.runtime: 'nodejs'`), the same Node version as the API functions; Vercel has deprecated the edge runtime for middleware and warns about it at build time. `next()` and `rewrite()` still come from `@vercel/edge`, which has no dependencies and works on either runtime (`@vercel/functions` exports the same two helpers but installs about two dozen packages).
 
@@ -182,6 +187,7 @@ The middleware runs on the Node.js runtime (`config.runtime: 'nodejs'`), the sam
 
 - `public/llms.txt` — static curated site index (navigation, what's where). Built into `dist/` and served as `text/plain` by Vercel.
 - `/llms-full.txt` — dynamic full Markdown dump (handled by `api/llms-full.ts` via vercel.json rewrite). Stays in sync with scraper data; never becomes a stale snapshot.
+- `public/openapi.json` — OpenAPI 3.1 description of `/api`, `/api/works`, `/api/works/{slug}`, and `/llms-full.txt`. Written by hand: change it together with a handler's parameters, responses or the `Work` type. Linked from the homepage (head, text and `Link` header), `/api`, the API catalog (`service-desc`), and `llms.txt`.
 - `public/robots.txt` — declares `Content-Signal: ai-train=yes, search=yes, ai-input=yes`, sitemap, and points to llms.txt / llms-full.txt in comments.
 
 Rule of thumb: **`llms.txt` static, `llms-full.txt` dynamic.** Static index almost never changes; full content must reflect current data or it rots.
@@ -193,6 +199,7 @@ Endpoints aimed at automated discovery by AI agents and scanners (e.g. [isitagen
 - `/.well-known/api-catalog` — RFC 9727 / RFC 9264 linkset of all API endpoints
 - `/.well-known/agent-skills/index.json` — Agent Skills Discovery v0.2.0 index pointing to `skills/aaajiao/SKILL.md` with digest and version
 - Homepage `Link` response header lists the entries above so agents can discover them without crawling
+- Homepage HTML: the whole archive as text, plus JSON-LD, without running JavaScript
 - Homepage content negotiation: `curl -H "Accept: text/markdown" https://aaajiao.md/` returns the full Markdown archive (rewrites to `/llms-full.txt`)
 
 ### Agent Skill (`skills/aaajiao/`)
@@ -238,6 +245,8 @@ When the scraper pushes new data, the site reflects it within ~60s (in-memory TT
 - **Touch on the bin tab**: React registers `touchstart` as a passive listener, so `preventDefault()` there does nothing and the tap's emulated `mousemove`/`click` still arrive. `BitGrid` decides on `touchend` (tap vs swipe) and its mouse handlers ignore events within `TOUCH_GHOST_MS` of a touch. Locking on `touchstart` made every tap lock and immediately unlock, and every scroll gesture toggle the lock.
 - **Markdown links**: Use standard markdown link syntax `[text](url)` and `[![](img)](img)` instead of raw HTML `<a>` tags. The site imports `Streamdown` from `streamdown/core`, which leaves `rehype-raw` and `parse5` out of the bundle and shows raw HTML as escaped text. If work data ever needs raw HTML rendered, import from `streamdown` instead (about 50 kB gzipped more).
 - **Pretext is pinned to 0.0.5 on purpose**: `BitGrid` reveals and wraps the breathing decode one Pretext segment at a time and never breaks inside a segment. Up to 0.0.6, Pretext splits a URL at its punctuation (`"https:`, `//`, `payload.`, …), as the GitHub commit the site was built on did. From 0.0.8 on (1.0.0 included) a whole URL is one segment: on the current data that is 2,136 segments wider than a 343px phone canvas instead of 7, and image URLs appear in one step. 0.0.5 is the oldest release without the text-analysis DoS advisory (GHSA-5478-66c3-rhxr, `<=0.0.4`) and segments 2,543 of the 2,550 fields exactly as before. Upgrading past 0.0.6 needs `BitGrid` to split wide segments first, then a check of the decode on a narrow viewport.
+- **The archive text in the homepage**: a browser with JavaScript must never show it. The script in `index.html`'s head sets `data-js` on `<html>` before the body is parsed, the `<style>` beside it hides `#archive`, and React clears `#root` when it mounts, so the page looks as it did when `#root` was empty. If the app's script fails to load, `data-js` is removed and the text appears. Images are links there and not `<img>`: without JavaScript a browser ignores `loading="lazy"` and would fetch every full-size original at once. In `bun run dev` the markers stay empty.
+- **No preload for `/api/works`**: a `<link rel="preload" as="fetch">` for it was tried to make up for the larger HTML. In Chromium the page then never reached `networkidle`, which browser agents and test scripts wait for.
 - **Fragment routes**: the views are not separate paths, so nothing in `vercel.json` or `middleware.ts` knows about them, and `/` keeps its Markdown negotiation and `Link` header. `writeRoute` uses `pushState`/`replaceState`, which fire neither `popstate` nor `hashchange`; `useRoute` handles those two events only for Back/Forward and hand-edited fragments, and ignores the second of the pair by comparing the hash. `history.scrollRestoration` is `'manual'`: every navigation sets its own scroll position (top, a year, or a work), and the browser's restoring would run against the previous view's height. Back from another view therefore returns to the start of the year that was being read, not to the exact pixel.
 - **Pinned bar offsets**: `PINNED_BAR_HEIGHT` (48) and `SCROLL_OFFSET` (64) in `src/lib/layout.ts` must match the bar's `h-12` in `PinnedBar.tsx` and `scroll-padding-top: 4rem` on `html` in `src/index.css`. The scroll padding is what puts a jump target, and an element focused with the keyboard, below the bar instead of under it.
 - **IntersectionObserver callbacks get batches**: after a jump right at load, the header's observer and the chunk sentinel's observer can each deliver two entries in one call, the first of them stale. Read `entries[entries.length - 1]`. Reading `entries[0]` left the pinned bar hidden after opening `/#2019` directly.
